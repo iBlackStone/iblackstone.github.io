@@ -112,3 +112,11 @@ In Hem, a short dashed line marks the body’s reference waistline. Tap **View b
 <!-- bernat-debug-tryon-2026-11-10 -->
 Open 3D to try the sample on a synthetic reference body. When simulation finishes, use Share to save an engineering preview image. Only results that pass quality checks can be saved and reopened as try-on results.
 <!-- /bernat-debug-tryon-2026-11-10 -->
+
+## Pattern sheet and four-layer checks
+
+- Editor → More → Pattern Sheet shows pieces, boundaries, connections, four-layer checks and export in one screen.
+- Pieces can be freely named/typed; boundaries can be marked cast-on, seam, armhole, neckline, pickup, fold or live stitches.
+- Four checks: shape (closure/edge semantics), size (body + ease = garment), knit (gauge/stitch plan/complex segments), assembly (connection length/scope).
+- Red/amber items are tappable: size/knit opens Quick Edit; shape/assembly jumps to boundaries/connections. Boundaries can be re-labeled; connections can be deleted.
+- Complex contours are listed by piece, edge, row range and count as candidates. Fit still needs a swatch and try-on; this version does not guarantee fit.

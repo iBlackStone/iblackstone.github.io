@@ -112,3 +112,11 @@ En Bajo, una línea discontinua corta señala la cintura de referencia del cuerp
 <!-- bernat-debug-tryon-2026-11-10 -->
 La vista 3D usa un cuerpo de referencia sintético. Al terminar el cálculo, usa Compartir para guardar una imagen de vista previa técnica. Solo los resultados que superen los controles de calidad pueden guardarse y volver a abrirse como pruebas.
 <!-- /bernat-debug-tryon-2026-11-10 -->
+
+## Ficha de patrón y controles en cuatro capas
+
+- Editor → Más → Ficha de patrón muestra piezas, bordes, uniones, controles y exportación en una pantalla.
+- Las piezas se pueden nombrar/tipar libremente; los bordes se pueden marcar como montaje, costura, sisa, escote, recogida, pliegue o puntos en espera.
+- Cuatro controles: forma (cierre/semántica de bordes), medidas (cuerpo + holgura = prenda), tejido (tensión/plan de puntos/segmentos complejos), ensamblaje (longitud de uniones/alcance).
+- Las filas rojas/ámbar se pueden tocar: medidas/tejido abren «Editar una prenda»; forma/ensamblaje llevan a bordes/uniones. Los bordes se pueden reetiquetar; las uniones, eliminar.
+- Los contornos complejos se listan por pieza, borde, rango de vueltas y número como candidatos. El ajuste requiere muestra y prueba; esta versión no lo garantiza.

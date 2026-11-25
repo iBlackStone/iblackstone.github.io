@@ -112,3 +112,11 @@ Im Bereich Saum markiert eine kurze gestrichelte Linie die Referenztaillenlinie.
 <!-- bernat-debug-tryon-2026-11-10 -->
 Die 3D-Ansicht verwendet einen synthetischen Referenzkörper. Nach der Berechnung lässt sich über Teilen ein technisches Vorschaubild speichern. Nur Ergebnisse mit bestandener Qualitätsprüfung lassen sich als Anprobe speichern und wieder öffnen.
 <!-- /bernat-debug-tryon-2026-11-10 -->
+
+## Schnittblatt und Vier-Ebenen-Prüfung
+
+- Editor → Mehr → Schnittblatt zeigt Teile, Kanten, Verbindungen, Prüfungen und Export auf einem Bildschirm.
+- Teile können frei benannt/typisiert werden; Kanten lassen sich als Anschlag, Naht, Armausschnitt, Halsausschnitt, Aufnahme, Falte oder stillgelegte Maschen markieren.
+- Vier Prüfungen: Form (Geschlossenheit/Kantenbedeutung), Maße (Körper + Zugabe = Kleidungsstück), Strickbarkeit (Maschenprobe/Maschenplan/komplexe Abschnitte), Zusammenbau (Verbindungslänge/Umfang).
+- Rote/amber Zeilen sind antippbar: Maße/Strickbarkeit öffnen „Ein Teil ändern“; Form/Zusammenbau springen zu Kanten/Verbindungen. Kanten umbenennen, Verbindungen löschen.
+- Komplexe Konturen werden nach Teil, Kante, Reihenbereich und Anzahl als Kandidaten gelistet. Passform braucht Maschenprobe und Anprobe; diese Version garantiert sie nicht.

@@ -112,3 +112,11 @@ In Orlo, un breve tratteggio indica la vita di riferimento del corpo. Tocca **Mo
 <!-- bernat-debug-tryon-2026-11-10 -->
 La vista 3D usa un corpo di riferimento sintetico. Al termine del calcolo, usa Condividi per salvare un’immagine di anteprima tecnica. Solo i risultati che superano i controlli di qualità possono essere salvati e riaperti come prove.
 <!-- /bernat-debug-tryon-2026-11-10 -->
+
+## Scheda cartamodello e controlli a quattro livelli
+
+- Editor → Altro → Scheda cartamodello mostra pezzi, bordi, collegamenti, controlli ed esportazione in una schermata.
+- I pezzi si possono nominare/tipizzare liberamente; i bordi si possono marcare come avvio, cucitura, giromanica, scollo, ripresa, piega o maglie in attesa.
+- Quattro controlli: forma (chiusura/semantica bordi), dimensioni (corpo + facilità = capo), lavorazione (tensione/piano punti/segmenti complessi), assemblaggio (lunghezza collegamenti/ambito).
+- Le righe rosse/ambra sono toccabili: dimensioni/lavorazione aprono "Modifica un capo"; forma/assemblaggio portano a bordi/collegamenti. I bordi si possono rietichettare, i collegamenti eliminare.
+- I contorni complessi sono elencati per pezzo, bordo, intervallo ferri e numero come candidati. La vestibilità richiede campione e prova; questa versione non la garantisce.

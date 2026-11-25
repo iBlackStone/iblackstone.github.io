@@ -74,14 +74,14 @@ En el iPad y cuando el iPhone Duo está desplegado, el banner superior mantiene 
 
 Descubrir muestra cuatro canales en este orden: Destacado, Punto, Ganchillo y Patronaje. Destacado puede mostrar contenidos de los demás canales. Punto también incluye gráficos integrados gratuitos, y Patronaje ofrece estrategias de patronaje incluidas. Las tarjetas muestran acceso gratuito, precio o estado adquirido. Toca el texto o Ver detalles para abrir primero la ficha de Descubrir y después elegir añadir, usar, importar o ver la fuente. Las portadas siguen abriendo una vista previa de las imágenes grandes.
 
-Los 37 gráficos de punto integrados existentes se pueden obtener gratis. Ver los detalles no añade ningún registro. Añadir a Mis gráficos crea una copia editable que cuenta para el límite actual de gráficos, incluido el de los usuarios gratuitos. Si ya existe una copia, Abrir mi gráfico la abre sin sobrescribir tus cambios. Tras borrar la copia, puedes volver a añadir el gráfico.
+Los 28 gráficos de punto integrados existentes se pueden obtener gratis. Ver los detalles no añade ningún registro. Añadir a Mis gráficos crea una copia editable que cuenta para el límite actual de gráficos, incluido el de los usuarios gratuitos. Si ya existe una copia, Abrir mi gráfico la abre sin sobrescribir tus cambios. Tras borrar la copia, puedes volver a añadir el gráfico.
 
 <!-- discover-detail-2026-11-09 -->
 Toca el texto, un espacio vacío o el botón de detalles de una tarjeta en Discover, Favoritos o Me gusta para abrir los detalles. La portada sigue mostrando las imágenes y el corazón cambia el estado de favorito. Los detalles de los gráficos de punto integrados aparecen primero; Añadir o Abrir se activa tras buscar una copia guardada en segundo plano. La comprobación se repite al volver del editor.
 <!-- /discover-detail-2026-11-09 -->
 
 <!-- discover-recommendations-2026-11-08 -->
-Inicio muestra tres contenidos públicos locales antes de las recomendaciones operativas: un gráfico de punto, uno de ganchillo y una estrategia de patronaje. El total está limitado a 15. En las secciones Tejido y Ganchillo de Inicio rápido, «Descubrir gráficos» cambia la pestaña principal Descubrir al canal correspondiente; «Descubrir patrones» en Dibujo de patrones abre el canal de patrones.
+Inicio muestra primero los gráficos de Ravelry y las recomendaciones operativas, y después tres contenidos públicos locales: un gráfico de punto, uno de ganchillo y una estrategia de patronaje. El total está limitado a 15. En las secciones Tejido y Ganchillo de Inicio rápido, «Descubrir gráficos» cambia la pestaña principal Descubrir al canal correspondiente; «Descubrir patrones» en Dibujo de patrones abre el canal de patrones.
 
 El Hero de Descubrir muestra hasta cinco elementos: al menos tres contenidos públicos locales y hasta dos recomendaciones operativas existentes. El contenido local ocupa los espacios operativos que falten. Los tres destacados fijos siempre incluyen uno local y dos operativos; el contenido local completa los que falten. La selección rota de forma estable según el día y el dispositivo y, cuando es posible, varía entre entradas. Un elemento integrado abre primero su ficha nativa, donde puedes añadirlo, abrirlo o usarlo. Las recomendaciones locales aparecen antes del diseño y la actualización en segundo plano mantiene visible el contenido actual.
 <!-- /discover-recommendations-2026-11-08 -->
@@ -205,9 +205,9 @@ Los miembros pueden exportar un proyecto junto con hilos vinculados, contadores,
 <a id="counter"></a>
 ### tiempo invertido
 
-El contador de tejido, las notas de tejido, el editor de gráficos de tejido y el editor de gráficos de crochet incluyen cada uno una entrada de Temporizador. Inícielo manualmente. Cerrar la hoja del temporizador no la detiene, mientras que salir del módulo o enviar la aplicación a segundo plano detiene y guarda la sesión. Sólo se puede ejecutar un temporizador a la vez; iniciar otra finaliza primero la sesión anterior.
+El contador de tejido, las notas de tejido, el editor de gráficos de tejido y el editor de gráficos de crochet incluyen cada uno una entrada de Temporizador. Inícielo manualmente. Cerrar la hoja del temporizador no la detiene, mientras que salir del módulo o enviar la aplicación a segundo plano detiene y guarda la sesión. Sólo se puede ejecutar un temporizador a la vez; iniciar otra finaliza primero la sesión anterior. Cada 45 minutos de temporizador activo, un aviso en la hoja del temporizador o un banner en la ventana sugiere mover manos, muñecas y hombros; puedes desactivarlo en Ajustes.
 
-Cuando se abre un módulo desde un proyecto, la sesión se asigna a ese proyecto automáticamente. Un recurso abierto por sí solo mantiene un historial de solo recursos y no se asigna retroactivamente. En los detalles del proyecto, Notes & Time muestra el total, el desglose del módulo y las sesiones recientes; pase una sesión para eliminar un registro incorrecto. Las sesiones completadas se incluyen en las exportaciones `.lineopus`.
+Cuando se abre un módulo desde un proyecto, la sesión se asigna a ese proyecto automáticamente. Un recurso abierto por sí solo mantiene un historial de solo recursos y no se asigna retroactivamente. En los detalles del proyecto, Notes & Time muestra el total, el desglose del módulo y las sesiones recientes. Si olvidaste iniciar el temporizador, añade una entrada manualmente en la parte superior de las sesiones recientes eligiendo módulo, minutos y fecha; desliza una sesión existente para editar su duración o eliminarla. Las sesiones completadas se incluyen en las exportaciones `.lineopus`.
 
 ## contador de tejido
 

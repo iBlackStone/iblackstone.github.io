@@ -72,14 +72,14 @@ On iPad and when an iPhone Duo is unfolded, the top banner keeps a maximum heigh
 
 Discover shows four channels in this order: Featured, Knitting, Crochet, and Pattern drafting. Featured can highlight content from the other channels. Knitting also includes free built-in charts, and Pattern drafting includes built-in drafting strategies. Cards show free access, price, or owned status. Tap the card text or View details to open Discover details first, then choose to add, use, import, or view the source. Covers still open full-size image previews.
 
-All 37 existing built-in knitting charts are free to obtain. Browsing details adds no record. Add to My Charts creates an editable copy that counts toward your existing chart limit, including the free-user limit. If a copy already exists, Open my chart opens it without overwriting your edits. You can add the chart again after deleting the copy.
+All 28 existing built-in knitting charts are free to obtain. Browsing details adds no record. Add to My Charts creates an editable copy that counts toward your existing chart limit, including the free-user limit. If a copy already exists, Open my chart opens it without overwriting your edits. You can add the chart again after deleting the copy.
 
 <!-- discover-detail-2026-11-09 -->
 Tap the text, blank area or View Details on a card in Discover, Favorites or Likes to open details. The cover still previews images, and the heart toggles favorites. Built-in knitting chart details appear first; Add or Open becomes available after a background check for a saved copy. Returning from the editor checks again.
 <!-- /discover-detail-2026-11-09 -->
 
 <!-- discover-recommendations-2026-11-08 -->
-Home shows three public local items before operational recommendations: one knitting chart, one crochet chart and one pattern strategy. The total is capped at 15. In the Knitting and Crochet sections of Quick Start, **Discover Charts** switches the main Discover tab to the matching channel; **Discover Patterns** in Pattern Drafting opens the pattern channel.
+Home shows Ravelry charts and operational recommendations first, followed by three public local items: one knitting chart, one crochet chart and one pattern strategy. The total is capped at 15. In the Knitting and Crochet sections of Quick Start, **Discover Charts** switches the main Discover tab to the matching channel; **Discover Patterns** in Pattern Drafting opens the pattern channel.
 
 The Discover Hero shows up to five items: at least three public local items and up to two existing operational picks. Local items fill any missing operational slots. The fixed three highlights always contain one local and two operational items, with local items filling any gaps. Picks rotate consistently by day and device and vary across entry points where possible. A built-in item opens its native detail first, where you can add, open or use it. Local recommendations appear before layout, and background refreshes keep visible content in place.
 <!-- /discover-recommendations-2026-11-08 -->
@@ -203,9 +203,9 @@ Members can export a project together with linked yarn, counters, charts, PDFs, 
 <a id="counter"></a>
 ### Time spent
 
-The knitting counter, Knitting Notes, knitting chart editor, and crochet chart editor each include a Timer entry. Start it manually. Dismissing the timer sheet does not stop it, while leaving the module or sending the app to the background stops and saves the session. Only one timer can run at a time; starting another ends the previous session first.
+The knitting counter, Knitting Notes, knitting chart editor, and crochet chart editor each include a Timer entry. Start it manually. Dismissing the timer sheet does not stop it, while leaving the module or sending the app to the background stops and saves the session. Only one timer can run at a time; starting another ends the previous session first. Every 45 minutes of active tracking, a gentle prompt in the timer sheet or a window banner suggests moving your hands, wrists and shoulders; you can turn it off in Settings.
 
-When a module is opened from a project, the session is assigned to that project automatically. A resource opened on its own keeps a resource-only history and is not assigned retroactively. In project details, Notes & Time shows the total, module breakdown, and recent sessions; swipe a session to delete an incorrect record. Completed sessions are included in `.lineopus` exports.
+When a module is opened from a project, the session is assigned to that project automatically. A resource opened on its own keeps a resource-only history and is not assigned retroactively. In project details, Notes & Time shows the total, module breakdown, and recent sessions. If you forgot to start the timer, add an entry manually at the top of Recent Sessions by choosing a module, minutes, and date; swipe an existing session to edit its duration or delete it. Completed sessions are included in `.lineopus` exports.
 
 ## Knitting counter
 

@@ -112,3 +112,11 @@ Dans Bas, de courts pointillés marquent la taille de référence du corps. Touc
 <!-- bernat-debug-tryon-2026-11-10 -->
 Ouvrez la vue 3D pour utiliser le corps de référence synthétique. Une fois le calcul terminé, utilisez Partager pour enregistrer l’aperçu technique. Seuls les résultats ayant passé les contrôles qualité peuvent être enregistrés et rouverts comme essayages.
 <!-- /bernat-debug-tryon-2026-11-10 -->
+
+## Fiche patron et contrôles en quatre couches
+
+- Éditeur → Plus → Fiche patron affiche pièces, bords, assemblages, contrôles et export sur un écran.
+- Les pièces peuvent être nommées/typées librement ; les bords peuvent être marqués montage, couture, emmanchure, encolure, relevage, pli ou mailles en attente.
+- Quatre contrôles : forme (fermeture/sémantique des bords), dimensions (corps + aisance = vêtement), tricot (jauge/plan de mailles/segments complexes), assemblage (longueur des assemblages/portée).
+- Les lignes rouges/orange sont cliquables : dimensions/tricot ouvrent « Modifier une pièce » ; forme/assemblage mènent aux bords/assemblages. Les bords peuvent être renommés, les assemblages supprimés.
+- Les contours complexes sont listés par pièce, bord, plage de rangs et nombre, en candidats. L'ajustement exige un échantillon et un essayage ; cette version ne le garantit pas.

@@ -64,14 +64,14 @@ Le deuxième bouton en haut à gauche de l’accueil, avec une icône de bulles,
 
   Découvrir affiche quatre canaux dans cet ordre : Sélection, Tricot, Crochet et Patrons. Sélection peut mettre en avant du contenu des autres canaux. Tricot propose aussi des grilles intégrées gratuites, et Patrons des stratégies de patron intégrées. Les cartes indiquent la gratuité, le prix ou le statut acquis. Touchez le texte ou Voir les détails pour ouvrir d’abord la fiche Découvrir, puis choisir d’ajouter, d’utiliser, d’importer ou de consulter la source. Les couvertures permettent toujours de voir les images en grand.
 
-  Les 37 grilles de tricot intégrées existantes sont gratuites. Consulter une fiche ne crée aucun enregistrement. Ajouter à mes grilles crée une copie modifiable qui compte dans la limite actuelle de grilles, y compris celle des utilisateurs gratuits. Si une copie existe, Ouvrir ma grille la retrouve sans écraser vos modifications. Après suppression de la copie, vous pouvez ajouter la grille de nouveau.
+  Les 28 grilles de tricot intégrées existantes sont gratuites. Consulter une fiche ne crée aucun enregistrement. Ajouter à mes grilles crée une copie modifiable qui compte dans la limite actuelle de grilles, y compris celle des utilisateurs gratuits. Si une copie existe, Ouvrir ma grille la retrouve sans écraser vos modifications. Après suppression de la copie, vous pouvez ajouter la grille de nouveau.
 
 <!-- discover-detail-2026-11-09 -->
 Touchez le texte, une zone vide ou le bouton de détails d’une carte dans Discover, Favoris ou J’aime pour ouvrir les détails. La couverture affiche toujours les images et le cœur gère les favoris. Les détails des grilles de tricot intégrées s’affichent d’abord ; Ajouter ou Ouvrir devient disponible après la recherche en arrière-plan d’une copie enregistrée. La vérification se répète au retour de l’éditeur.
 <!-- /discover-detail-2026-11-09 -->
 
 <!-- discover-recommendations-2026-11-08 -->
-Accueil affiche trois contenus publics locaux avant les recommandations de l’équipe : une grille de tricot, une grille de crochet et une stratégie de patron. Le total est limité à 15. Dans les sections Tricot et Crochet de Démarrage rapide, « Découvrir les grilles » bascule l’onglet principal Découvrir vers le canal correspondant ; « Découvrir les patrons » dans Patrons ouvre le canal des patrons.
+Accueil affiche d’abord les grilles Ravelry et les recommandations de l’équipe, puis trois contenus publics locaux : une grille de tricot, une grille de crochet et une stratégie de patron. Le total est limité à 15. Dans les sections Tricot et Crochet de Démarrage rapide, « Découvrir les grilles » bascule l’onglet principal Découvrir vers le canal correspondant ; « Découvrir les patrons » dans Patrons ouvre le canal des patrons.
 
 Le Hero de Découvrir affiche jusqu’à cinq éléments : au moins trois contenus publics locaux et jusqu’à deux sélections opérationnelles existantes. Les contenus locaux complètent les places opérationnelles manquantes. Les trois sélections fixes comprennent toujours un contenu local et deux sélections opérationnelles ; les contenus locaux complètent les places manquantes. La sélection alterne de façon stable selon le jour et l’appareil et varie entre les entrées lorsque c’est possible. Un contenu intégré ouvre d’abord sa fiche native, où vous pouvez l’ajouter, l’ouvrir ou l’utiliser. Les recommandations locales s’affichent avant la mise en page, et l’actualisation en arrière-plan conserve le contenu visible.
 <!-- /discover-recommendations-2026-11-08 -->
@@ -164,9 +164,9 @@ Les membres peuvent exporter un projet avec ses fils, compteurs, grilles, PDF, i
 <a id="counter"></a>
 ### Temps consacré
 
-Le compteur de tricot, les notes de projet et les éditeurs de grilles tricot et crochet proposent une entrée Chronomètre. Le démarrage est manuel. Fermer la feuille ne l’arrête pas ; quitter le module ou passer l’App en arrière-plan arrête et enregistre la session. Un seul chronomètre peut fonctionner à la fois : en démarrer un autre termine d’abord la session précédente.
+Le compteur de tricot, les notes de projet et les éditeurs de grilles tricot et crochet proposent une entrée Chronomètre. Le démarrage est manuel. Fermer la feuille ne l’arrête pas ; quitter le module ou passer l’App en arrière-plan arrête et enregistre la session. Un seul chronomètre peut fonctionner à la fois : en démarrer un autre termine d’abord la session précédente. Toutes les 45 minutes de suivi actif, une invitation dans la feuille du chronomètre ou une bannière suggère de bouger les mains, les poignets et les épaules ; vous pouvez la désactiver dans les réglages.
 
-Lorsqu’un module est ouvert depuis un projet, la session lui est attribuée automatiquement. L’historique d’une ressource ouverte seule reste indépendant et n’est pas rattaché rétroactivement. Dans les détails du projet, Notes et temps affiche le total, la répartition par module et les sessions récentes ; faites glisser une session pour supprimer une erreur. Les sessions terminées sont incluses dans l’export `.lineopus`.
+Lorsqu’un module est ouvert depuis un projet, la session lui est attribuée automatiquement. L’historique d’une ressource ouverte seule reste indépendant et n’est pas rattaché rétroactivement. Dans les détails du projet, Notes et temps affiche le total, la répartition par module et les sessions récentes. Si vous avez oublié de lancer le minuteur, ajoutez une entrée manuellement en haut des sessions récentes en choisissant le module, les minutes et la date ; faites glisser une session existante pour modifier sa durée ou la supprimer. Les sessions terminées sont incluses dans l’export `.lineopus`.
 
 ## Compteur de tricot
 

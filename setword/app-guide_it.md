@@ -72,14 +72,14 @@ Su iPad e quando iPhone Duo è aperto, il banner superiore mantiene un’altezza
 
 Scoprire mostra quattro canali in questo ordine: In primo piano, Lavoro a maglia, Uncinetto e Cartamodelli. In primo piano può proporre contenuti degli altri canali. Lavoro a maglia include anche schemi gratuiti integrati, e Cartamodelli le strategie di creazione incluse. Le schede mostrano lo stato gratuito, il prezzo o l’acquisto già effettuato. Tocca il testo o Vedi dettagli per aprire prima la scheda di dettaglio e poi scegliere se aggiungere, usare, importare o consultare la fonte. Le copertine continuano ad aprire l’anteprima delle immagini grandi.
 
-Tutti i 37 schemi a maglia integrati esistenti sono gratuiti. Consultare i dettagli non aggiunge record. Aggiungi ai miei schemi crea una copia modificabile che rientra nel limite attuale di schemi, compreso quello degli utenti gratuiti. Se esiste già una copia, Apri il mio schema la apre senza sovrascrivere le modifiche. Dopo aver eliminato la copia puoi aggiungere di nuovo lo schema.
+Tutti i 28 schemi a maglia integrati esistenti sono gratuiti. Consultare i dettagli non aggiunge record. Aggiungi ai miei schemi crea una copia modificabile che rientra nel limite attuale di schemi, compreso quello degli utenti gratuiti. Se esiste già una copia, Apri il mio schema la apre senza sovrascrivere le modifiche. Dopo aver eliminato la copia puoi aggiungere di nuovo lo schema.
 
 <!-- discover-detail-2026-11-09 -->
 Tocca il testo, un’area vuota o il pulsante dei dettagli di una scheda in Discover, Preferiti o Mi piace per aprire i dettagli. La copertina mostra le immagini e il cuore gestisce i preferiti. I dettagli degli schemi a maglia integrati appaiono subito; Aggiungi o Apri diventa disponibile dopo la ricerca in background di una copia salvata. Il controllo si ripete tornando dall’editor.
 <!-- /discover-detail-2026-11-09 -->
 
 <!-- discover-recommendations-2026-11-08 -->
-Home mostra tre contenuti pubblici locali prima dei consigli operativi: uno schema a maglia, uno all’uncinetto e una strategia per modelli. Il totale è limitato a 15. Nelle sezioni Maglia e Uncinetto di Avvio rapido, «Scopri gli schemi» passa la scheda principale Scopri al canale corrispondente; «Scopri i modelli» in Modelli apre il canale dei modelli.
+Home mostra prima gli schemi Ravelry e i consigli operativi, poi tre contenuti pubblici locali: uno schema a maglia, uno all’uncinetto e una strategia per modelli. Il totale è limitato a 15. Nelle sezioni Maglia e Uncinetto di Avvio rapido, «Scopri gli schemi» passa la scheda principale Scopri al canale corrispondente; «Scopri i modelli» in Modelli apre il canale dei modelli.
 
 L’Hero di Scopri mostra fino a cinque elementi: almeno tre contenuti pubblici locali e fino a due selezioni operative esistenti. I contenuti locali occupano gli eventuali posti operativi mancanti. I tre contenuti in evidenza sono sempre uno locale e due operativi, con integrazione locale se necessario. La selezione ruota in modo stabile in base al giorno e al dispositivo e varia tra gli ingressi quando possibile. Un elemento integrato apre prima la scheda nativa, dove puoi aggiungerlo, aprirlo o usarlo. I consigli locali appaiono prima del layout e l’aggiornamento in background mantiene visibili i contenuti correnti.
 <!-- /discover-recommendations-2026-11-08 -->
@@ -203,9 +203,9 @@ I membri possono esportare un progetto insieme a filati collegati, contatori, gr
 <a id="counter"></a>
 ### Tempo trascorso
 
-Il contatore per maglieria, le note di lavoro a maglia, l'editor di grafici per maglieria e l'editor di grafici all'uncinetto includono ciascuno una voce Timer. Avvialo manualmente. L'espulsione del foglio del timer non lo ferma, mentre lascia il modulo o l'invio dell'app in background si ferma e salva la sessione. Solo un timer può funzionare alla volta; l'avvio di un altro termina prima la sessione precedente.
+Il contatore per maglieria, le note di lavoro a maglia, l'editor di grafici per maglieria e l'editor di grafici all'uncinetto includono ciascuno una voce Timer. Avvialo manualmente. L'espulsione del foglio del timer non lo ferma, mentre lascia il modulo o l'invio dell'app in background si ferma e salva la sessione. Solo un timer può funzionare alla volta; l'avvio di un altro termina prima la sessione precedente. Ogni 45 minuti di timer attivo, un invito nel pannello del timer o un banner nella finestra suggerisce di muovere mani, polsi e spalle; puoi disattivarlo nelle impostazioni.
 
-Quando un modulo viene aperto da un progetto, la sessione viene assegnata automaticamente a quel progetto. Una risorsa aperta da sola mantiene una cronologia di sole risorse e non viene assegnata retroattivamente. Nei dettagli del progetto, Note e tempo mostra il totale, la ripartizione del modulo e le sessioni recenti; scorri una sessione per eliminare un record errato. Le sessioni completate sono incluse nelle esportazioni `.lineopus`.
+Quando un modulo viene aperto da un progetto, la sessione viene assegnata automaticamente a quel progetto. Una risorsa aperta da sola mantiene una cronologia di sole risorse e non viene assegnata retroattivamente. Nei dettagli del progetto, Note e tempo mostra il totale, la ripartizione del modulo e le sessioni recenti. Se hai dimenticato di avviare il timer, aggiungi una voce manualmente in cima alle sessioni recenti scegliendo modulo, minuti e data; scorri una sessione esistente per modificarne la durata o eliminarla. Le sessioni completate sono incluse nelle esportazioni `.lineopus`.
 
 ## Bancone per maglieria
 
