@@ -511,3 +511,15 @@ Schnittmuster umfasst neue Entwürfe, Dateien, Einträge, Vorlagen, Voreinstellu
 
 "My Pattern Strategies" erstellt eingeschränkte Kopien von integrierten. Sie können den Namen, die Version, die Abmessungen und die kompatible Rund-/V-Ausschnittkomponente ändern und dann `.linepatternstrategy`-Pakete importieren oder exportieren. Pakete können keine Skripte oder Netzwerkcode ausführen und werden für Größe, Schema, Wissensversion, Konstruktionsdiagramm und registrierte Fabrik validiert. Bestehende Projekte behalten ihre Erstellungs-Snapshot bei; Strategie-Upgrades erstellen eine Kopie, anstatt das Original zu überschreiben. Die CloudKit-Freigabe ist in dieser Version nicht enthalten.
 
+### Beispielprojekte
+
+Beim ersten Start ohne Projekte erscheint unter „Schnellstart → Projekte“ eine Karte **Beispielprojekte** mit dem Untertitel „Zwei Techniken, ein Untersetzer-Paar“. Von dort erreichst du:
+
+- **Stricken testen**: Reihenzähler und natives Strickdiagramm;
+- **Häkeln testen**: Häkeleditor und eigener Rundenzähler.
+
+Das Projekt enthält beide nativen Diagramme, zehnsprachige PDF-Notizen sowie zwei Beispielgarne (Elfenbein und Nebelblau) mit ihrem Verbrauch. Beispiele zählen nicht zum kostenlosen Projektlimit und lassen sich bearbeiten oder löschen. Die festen Einstiege auf dem Startbildschirm, im „+“-Menü und in der Hilfe erstellen sie bei Bedarf neu, ohne Duplikate.
+
+### Warum erscheinen die Beispiele nach dem Löschen nicht erneut?
+
+Beispiele werden nur beim ersten Start ohne Projekte erstellt. Über den Eintrag „Beispielprojekte“ auf dem Startbildschirm oder im „+“-Menü lassen sie sich bei Bedarf neu anlegen, ohne Duplikate.

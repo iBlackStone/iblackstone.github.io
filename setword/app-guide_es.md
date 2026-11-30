@@ -512,3 +512,16 @@ Mantén pulsado un elemento dentro de su grupo y arrástralo para reordenarlo. L
 Patrones incluye creación, archivos, registros, plantillas, ajustes, muestras y personas. Elige dos agujas o ganchillo y después dibujo libre, patrón base corporal, estrategia o plantilla. Dibujo libre abre una cuadrícula vacía sin exigir persona ni tensión. Todos los métodos llevan al mismo lienzo. Se mantienen vínculos con proyectos y carpetas. Mantén pulsado un registro para borrarlo tras confirmación.
 
 “Mis estrategias de patrón” crea copias restringidas de elementos integrados. Puede cambiar el nombre, la versión, las dimensiones y el componente compatible con cuello redondo/en V y luego importar o exportar paquetes `.linepatternstrategy`. Los paquetes no pueden ejecutar scripts ni código de red y se validan en cuanto a tamaño, esquema, versión de conocimiento, gráfico de construcción y fábrica registrada. Los proyectos existentes conservan su instantánea de creación; Las actualizaciones de estrategia crean una copia en lugar de sobrescribir el original. El uso compartido de CloudKit no está incluido en esta versión.
+
+### Ejemplos iniciales
+
+En el primer inicio sin proyectos aparece una tarjeta **Ejemplos iniciales** en Inicio rápido → Proyectos, con el subtítulo «Dos técnicas, un par de posavasos». Desde ella puedes entrar en:
+
+- **Probar punto**: contador de vueltas y gráfico de punto nativo;
+- **Probar ganchillo**: editor de ganchillo y su propio contador de rondas.
+
+El proyecto también incluye los dos gráficos nativos, notas PDF en diez idiomas y dos hilos de ejemplo (marfil y azul niebla) con su consumo. Los ejemplos no cuentan para el límite gratuito y se pueden editar o eliminar. Las entradas fijas de la pantalla de inicio, el menú «+» y la ayuda los recrean cuando hace falta, sin duplicados.
+
+### ¿Por qué los ejemplos no vuelven tras eliminarlos?
+
+Los ejemplos solo se crean en el primer inicio, cuando no hay proyectos. La entrada «Ejemplos iniciales» del inicio o del menú «+» permite recrearlos cuando haga falta, sin duplicados.

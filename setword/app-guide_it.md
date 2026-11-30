@@ -510,3 +510,16 @@ Tieni premuto un elemento nel gruppo e trascinalo per riordinarlo. Le modifiche 
 Cartamodelli include creazione, file, registrazioni, modelli, preimpostazioni, campioni e persone. Scegli ferri o uncinetto, poi disegno libero, modello base, strategia o modello salvato. Il disegno libero apre subito una griglia vuota; persona e tensione si aggiungono in seguito. Tutti i percorsi arrivano alla stessa tela. Restano i collegamenti a lavori e cartelle. Tieni premuta una voce della libreria per eliminarla dopo conferma.
 
 "My Pattern Strategies" crea copie limitate di built-in. È possibile modificare il nome, la versione, le dimensioni e il componente compatibile con collo rotondo/V, quindi importare o esportare i pacchetti `.linepatternstrategy`. I pacchetti non possono eseguire script o codice di rete e sono convalidati per dimensioni, schema, versione di conoscenza, grafico di costruzione e fabbrica registrata. I progetti esistenti mantengono la loro istantanea di creazione; gli aggiornamenti della strategia creano una copia invece di sovrascrivere l'originale. La condivisione di CloudKit non è inclusa in questa versione.
+
+### Esempi iniziali
+
+Al primo avvio senza progetti appare una scheda **Esempi iniziali** in Avvio rapido → Progetti, con il sottotitolo «Due tecniche, un paio di sottobicchieri». Da lì puoi aprire:
+
+- **Prova a maglia**: contatore ferri e schema a maglia nativo;
+- **Prova all’uncinetto**: editor uncinetto e contatore giri dedicato.
+
+Il progetto include anche i due schemi nativi, note PDF in dieci lingue e due filati di esempio (avorio e blu nebbia) con il relativo consumo. Gli esempi non contano nel limite gratuito e si possono modificare o eliminare. Gli ingressi fissi nella home, nel menu «+» e nella guida li ricreano su richiesta, senza duplicati.
+
+### Perché gli esempi non ritornano dopo l’eliminazione?
+
+Gli esempi vengono creati solo al primo avvio, senza progetti. L’ingresso «Esempi iniziali» nella home o nel menu «+» permette di ricrearli su richiesta, senza duplicati.

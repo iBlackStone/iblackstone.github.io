@@ -426,3 +426,16 @@ Maintenez un élément dans son groupe et faites-le glisser pour le réordonner.
 Patrons regroupe création, fichiers, historique, modèles, préréglages, échantillons et personnes. Choisissez tricot ou crochet, puis dessin libre, patron de base, stratégie ou modèle. Le dessin libre ouvre immédiatement une grille vide ; personne et tension peuvent être ajoutées plus tard. Tous les départs mènent au même canevas. Les liens aux ouvrages et dossiers sont conservés. Un appui long sur une entrée permet sa suppression après confirmation.
 
 « Mes stratégies de patron » crée des copies limitées des stratégies intégrées. Vous pouvez modifier nom, version, dimensions et composant d’encolure ronde/V compatible, puis importer ou exporter des paquets `.linepatternstrategy`. Aucun script ni code réseau n’est exécuté ; taille, schema, version de connaissances, graphe et fabrique enregistrée sont validés. Les projets existants conservent leur instantané et une mise à niveau crée une copie. Le partage CloudKit n’est pas inclus dans cette version.
+
+### Exemples de démarrage
+
+Lors du premier lancement sans projet, une carte **Exemples de démarrage** apparaît sous Démarrage rapide → Projets, avec le sous-titre « Deux techniques, une paire de dessous de verre ». Elle mène à :
+
+- **Essayer le tricot** : compteur de rangs et grille de tricot native ;
+- **Essayer le crochet** : éditeur crochet et compteur de tours dédié.
+
+Le projet contient aussi les deux grilles natives, des notes PDF en dix langues, et deux laines d’exemple (ivoire et bleu brume) avec leur consommation. Les exemples ne comptent pas dans la limite gratuite et peuvent être modifiés ou supprimés. Les entrées fixes de l’accueil, du menu « + » et de l’aide les recréent à la demande, sans doublon.
+
+### Pourquoi les exemples ne reviennent-ils pas après suppression ?
+
+Les exemples ne sont créés qu’au premier lancement, sans projet. L’entrée « Exemples de démarrage » de l’accueil ou du menu « + » permet de les recréer à la demande, sans doublon.

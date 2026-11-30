@@ -510,3 +510,16 @@ Press and hold within a group, then drag to reorder. Changes save automatically 
 Pattern Design includes New Pattern, files, records, templates, presets, gauges and people. Choose knitting or crochet, then Free Draw, Body Block, Strategy or Template. Free Draw opens an empty grid immediately; a person, strategy and gauge are optional. Every starting method leads to the same editable canvas. Files retain project and folder links. Touch and hold a library record to delete it with confirmation.
 
 “My Pattern Strategies” creates restricted copies of built-ins. You can change the name, version, dimensions, and compatible round/V-neck component, then import or export `.linepatternstrategy` packages. Packages cannot run scripts or network code and are validated for size, schema, knowledge version, construction graph, and registered factory. Existing projects retain their creation snapshot; strategy upgrades create a copy instead of overwriting the original. CloudKit sharing is not included in this release.
+
+### Starter samples
+
+On first launch with no projects, a **Starter samples** card appears under Quick start → Projects, subtitled “Two crafts, one pair of coasters.” Open it to reach:
+
+- **Try knitting**: a row counter plus the native knitting chart;
+- **Try crochet**: the crochet editor plus its own round counter.
+
+The project also includes both native charts, ten-language PDF notes, and two sample yarns (ivory and fog blue) with their usage. Samples do not count toward the free project limit and can be edited or deleted. The fixed entry points on the home screen, in the project “+” menu, and in Help recreate them on demand without duplicates.
+
+### Why do the starter samples not return after deletion?
+
+Samples are created only on first launch when there are no projects. Use the Starter samples entry on the home screen or in the project “+” menu to recreate them on demand; duplicates are never created.
