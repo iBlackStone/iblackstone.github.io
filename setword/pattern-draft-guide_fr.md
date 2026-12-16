@@ -18,6 +18,38 @@ Patrons regroupe création, fichiers, historique, modèles, préréglages, écha
 
 Un doigt ou le stylet utilise l’outil actif ; deux doigts déplacent et zooment. Sélectionnez avant de glisser ; un appui long ou le panneau choisit un objet superposé. Dessiner → Géométrie propose points enregistrés, droites par deux points ou glissement, polylignes, rectangles et cercles depuis leur centre. Gardez un tracé ouvert, poursuivez-le ou fermez-le explicitement. Modifier → Nœuds permet de courber au milieu avec extrémités fixes et d’affiner par poignées carrées. Pinceau et gomme concernent les croquis. Un trait peut devenir une pièce indépendante après aperçu confirmé, en gardant l’original. Relier des tracés ouverts crée une copie continue et conserve originaux et annotations. Une action continue peut être annulée.
 
+Dans les outils géométriques, choisissez Relier les points. Depuis le bas à gauche, saisissez x et y en cm séparés par un espace, ou collez deux colonnes, au moins 3 points. Les droites conservent les paliers. Les courbes peuvent changer le nombre de mailles par rang. Vérifiez puis fermez la pièce. Vous pouvez modifier les points ou annuler. Les pièces libres figurent à la même échelle. Les notes de la fiche technique ajoutent au PDF les emplacements des poches et boutonnières sans influer sur les calculs.
+
+Avant de fermer le contour, annulez ou rétablissez un trait à la fois avec le Crayon de contour ou un point à la fois avec Polyligne. Tout nouveau trait ou point efface les rétablissements possibles pour ce tracé. Touchez Fermer en pièce en bas du canevas, puis Modifier les nœuds pour affiner le contour.
+
+Sélectionnez une pièce et ouvrez « Précis » dans le menu d’édition. Si vous modifiez seulement la largeur, la hauteur et l’angle de placement restent inchangés. Corrigez la saisie dans la même fenêtre, puis touchez « Appliquer » une fois l’avertissement disparu.
+
+Un cercle jaune indique le premier croisement du contour sélectionné. Déplacez un nœud avant de vérifier les mailles et les rangs. Si vous changez d’échantillon, les calculs automatiques sont mis à jour et les corrections manuelles sont conservées pour vérification.
+
+Pour une seule pièce, ouvrez Plus → Propriétés → Sens du tricot. La flèche près du nom indique le sens. Les pièces en miroir se règlent séparément. Le réglage général du patron s’applique à toutes les pièces.
+
+Passez des mesures du vêtement à celles du corps pour afficher le tour de poitrine correspondant. Modifier seulement la longueur conserve ces deux mesures et l’aisance. Vérifiez les pièces concernées. Les tracés manuels sont conservés. Dans le PDF, les pointillés délimitent les sections du tableau. Mesurez depuis le bord de départ dans le sens de la flèche. Sans échantillon, seuls les centimètres sont affichés.
+
+Vous pouvez aussi modifier la position et les dimensions dans Propriétés → Largeur et hauteur. Corrigez les valeurs saisies avant de toucher Appliquer. Le canevas et la fiche technique affichent jusqu’à deux décimales. Si vous modifiez seulement la largeur, la hauteur conserve sa précision d’origine.
+
+Pour plusieurs pièces, activez les références dans Calques et consultez les coutures dans Structure. En cas de différence de version, modifiez le brouillon ou mettez à jour une copie si possible. L’original est conservé.
+
+Dans les mesures, estimez séparément le relevage avec la longueur mesurée et les mailles sur 10 cm. Comparez les diminutions symétriques. Les nouvelles manches montées utilisent la largeur dépliée. Comparez les courbes avant validation et vérifiez l’aisance et les coutures.
+
+Pendant la maintenance de l’essayage, le patron 2D, les grilles et les compteurs restent disponibles. Vérifiez séparément les coutures, les mensurations et les intersections.
+
+Pour une pièce dessinée et confirmée, choisissez Reprendre le tricot dans le tableau des mesures. Indiquez les rangs tricotés, la longueur et la densité restante. Vérifiez puis enregistrez une copie. L’original et le journal restent intacts. S’il manque des rangs, ajustez la longueur ou revenez en arrière.
+
+Au premier suivi, le diagramme définit le sens. Si le rang 1 est en bas, + fait monter d’un rang. Annulez le changement de sens pour conserver votre progression.
+
+Choisissez le dessin libre à la création. Tracez les courbes en glissant et les côtés droits avec la ligne brisée. Fermez le contour, ajustez les points et enregistrez en cm. Ajoutez l’échantillon pour calculer les mailles et les rangs.
+
+Sur un tracé libre, changez la densité sans mensurations. Pour un tricot vertical, indiquez la hauteur des côtes du bas et les rangs après lavage dans le tableau. Les rangs du corps et des côtes sont arrondis séparément. Touchez le montage pour comparer les choix et écarts. Zéro signifie tricoter droit.
+
+Sur la fiche, vérifiez la tête de manche à épaule tombante de l’aisselle à l’épaule devant, puis de l’épaule à l’aisselle au dos. Contrôlez séparément longueur, sens et couverture. Un sens inversé est signalé même à longueur égale.
+
+Pour une manche en une pièce générée pour un pull à épaules tombantes, le canevas indique la largeur pliée. Le plan et la fiche donnent aussi la largeur dépliée utilisée pour les mailles et le fil. Une manche dessinée à la main garde son tracé.
+
 <a id="tools"></a>
 ## Outils
 
@@ -93,6 +125,12 @@ Actualisez la 3D après modification des tracés 2D réels. Comparez avant et ap
 Les devants, dos et manches copiés des patrons de base, y compris les tracés revenant explicitement au point de départ avant fermeture, sont utilisables en 3D. Si un contour ou un bord est invalide, la simulation du vêtement s’arrête mais le corps actuel reste visible. Le message indique la pièce et la cause ; corrigez-la puis actualisez la 3D. Cet aperçu du corps ne peut pas être exporté comme résultat valide d’essayage du vêtement.
 
 Les aperçus 3D valides peuvent être enregistrés avec un projet et restaurés si le patron, le corps et les conditions de simulation correspondent toujours. Toute modification des données nécessite une nouvelle simulation ; les résultats en échec ou inachevés ne remplacent pas le dernier aperçu valide enregistré.
+
+Après une mise à jour de l’algorithme de simulation, recalculez les anciens aperçus 3D. Les pièces en 2D, les mesures et les nombres de mailles et de rangs restent inchangés.
+
+En mode Debug, saisissez la taille et le tour de poitrine pour l’essayage dans le menu du mannequin. Les pièces libres non cousues apparaissent de part et d’autre du mannequin. Dans l’assemblage, placez les pièces une à une ou passez une pièce. Replacer une pièce efface ses épingles. Les couches extérieures indiquent seulement une position. Distinguez les pièces par les couleurs de contrôle et ajoutez les assemblages avant d’enregistrer le vêtement entier.
+
+Dans un dessin libre, ouvrez les assemblages sous Structure. Sélectionnez deux pièces ou deux fois la même. Touchez le début et la fin de chaque côté. Faites coïncider A avec A et B avec B. Ajoutez avec +. L’application est annulable. Les points commencent à 1. Saisissez 2.5 à mi-chemin entre 2 et 3. Un numéro final inférieur franchit le bord de fermeture. Placez le coin inférieur gauche de l’appliqué sur le fond. Ne sélectionnez pas l’ouverture de poche. Vérifiez les écarts de longueur. Essayage en mode Debug uniquement.
 
 <a id="piece-colorwork"></a>
 ## Jacquard de pièce

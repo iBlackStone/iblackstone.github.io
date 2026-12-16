@@ -18,6 +18,38 @@ Cartamodelli include creazione, file, registrazioni, modelli, preimpostazioni, c
 
 Un dito o la penna usa lo strumento attivo; due dita spostano e ingrandiscono. Seleziona prima di trascinare; pressione lunga o pannello scelgono gli oggetti sovrapposti. Disegna → Geometria offre punti salvati, rette con due tocchi o trascinamento, polilinee, rettangoli e cerchi dal centro. Mantieni aperto, continua o chiudi esplicitamente un tracciato. Modifica → Nodi curva il punto medio con estremi fissi; le maniglie quadrate rifiniscono le curve. Pennello e gomma lavorano sugli schizzi. Un tratto diventa pezzo indipendente dopo anteprima e conferma, conservando l’originale. Collegare tracciati aperti crea una copia continua mantenendo originali e note. Le azioni continue si annullano.
 
+Negli strumenti geometrici scegli Unisci punti. Partendo dal basso a sinistra, inserisci x e y in cm separati da uno spazio oppure incolla due colonne con almeno 3 punti. Le rette mantengono i gradini, le curve possono cambiare le maglie per ferro. Verifica e chiudi il pezzo. Puoi modificare i punti o annullare. La scheda mostra i pezzi liberi nella stessa scala. Le note della scheda tecnica riportano nel PDF tasche e asole senza cambiare i calcoli.
+
+Prima di chiudere il contorno puoi annullare e ripristinare un tratto alla volta con Penna contorno o un punto alla volta con Polilinea. Se aggiungi un tratto o un punto, non puoi più ripristinare le parti annullate. Tocca Chiudi come pezzo in fondo alla tela, poi Modifica nodi per rifinire il contorno.
+
+Seleziona un pezzo e apri «Preciso» nel menu di modifica. Se cambi solo la larghezza, l’altezza e l’angolo di posizionamento restano invariati. Correggi i valori nella stessa finestra e tocca «Applica» quando l’avviso scompare.
+
+Un cerchio giallo indica il primo incrocio del contorno selezionato. Sposta un nodo per correggerlo prima di verificare maglie e ferri. Se cambi il campione, i calcoli automatici si aggiornano e le modifiche manuali restano da verificare.
+
+Per un solo pezzo, apri Di più → Proprietà → Direzione del lavoro a maglia. La freccia accanto al nome mostra la direzione. I pezzi speculari si regolano separatamente. La direzione nelle impostazioni del modello vale per tutti i pezzi.
+
+Passa dalle misure del capo a quelle del corpo per vedere la circonferenza corrispondente. Cambiare solo la lunghezza mantiene entrambe le circonferenze e l’agio. Controlla le parti interessate. I profili modificati a mano vengono conservati. Nel PDF le linee tratteggiate delimitano le sezioni della tabella. Misura dal bordo iniziale seguendo la freccia. Senza campione sono indicati solo i centimetri.
+
+Puoi modificare posizione e dimensioni anche in Proprietà → Larghezza e altezza. Correggi i valori non validi prima di toccare Applica. La tela e la scheda tecnica mostrano fino a due decimali. Se modifichi solo la larghezza, la precisione dell’altezza resta invariata.
+
+Per i nuovi modelli con più pezzi attiva i riferimenti in Livelli e vedi le cuciture in Struttura. Se le versioni differiscono puoi modificare la bozza o aggiornare una copia quando disponibile, mantenendo l’originale.
+
+Nelle misure calcola la ripresa separatamente usando il bordo misurato e le maglie su 10 cm. Confronta le diminuzioni simmetriche. Le nuove maniche a giro usano la larghezza aperta. Prima di confermare confronta le curve e verifica agio e cuciture.
+
+Durante la manutenzione della prova puoi modificare i modelli 2D, creare schemi e usare i contatori. Verifica separatamente verso delle cuciture, misure e intersezioni.
+
+Per un pezzo disegnato e confermato scegli Riprendi il lavoro nella tabella delle misure. Inserisci i ferri lavorati, la lunghezza misurata e la densità per il resto. Controlla e salva una copia. Originale e cronologia restano invariati. Se mancano ferri, modifica la lunghezza o torna indietro.
+
+Alla prima apertura vale la direzione dello schema. Se il ferro 1 è in basso, + sale di un ferro. Annulla il cambio di direzione per mantenere i progressi.
+
+Scegli il disegno libero. Trascina per le curve e usa la polilinea per i lati dritti. Chiudi il contorno, sposta i punti e salva in cm. Inserisci il campione quando vuoi calcolare maglie e ferri.
+
+Nel piano a mano libera puoi cambiare il campione senza misure corporee. In verticale, indica nella tabella altezza e ferri delle coste inferiori dopo il lavaggio. Corpo e coste si arrotondano separatamente. Tocca le maglie iniziali per confrontare alternative e scarti. Zero indica di lavorare senza variazioni.
+
+Nella scheda controlla la manica a spalla scesa dall’ascella alla spalla sul davanti e dalla spalla all’ascella sul dietro. Verifica lunghezza, direzione e copertura. La direzione invertita viene segnalata anche a parità di lunghezza.
+
+Per la manica generata in un pezzo per una maglia a spalla scesa, la tela mostra la larghezza piegata. Il piano e la scheda indicano anche la larghezza aperta usata per le maglie e il filato. Le maniche disegnate a mano seguono il contorno originale.
+
 <a id="tools"></a>
 ## Strumenti
 
@@ -93,6 +125,12 @@ Aggiorna il 3D dopo modifiche ai tracciati 2D reali. Confronta prima e dopo dall
 I pannelli davanti, dietro e delle maniche copiati dai modelli base, compresi i contorni che tornano esplicitamente al punto iniziale prima della chiusura, sono utilizzabili in 3D. Se un contorno o un bordo non è valido, la simulazione del capo si ferma ma il corpo attuale resta visibile. Il messaggio indica il pannello e il motivo: correggilo e aggiorna il 3D. Questa anteprima del corpo non può essere esportata come risultato valido di prova del capo.
 
 Le anteprime 3D valide possono essere salvate con un progetto e ripristinate se il modello, il corpo e le condizioni di simulazione corrispondono ancora. Le modifiche ai dati richiedono una nuova simulazione; i risultati non riusciti o incompleti non sovrascrivono l’ultima anteprima valida salvata.
+
+Dopo un aggiornamento dell’algoritmo di simulazione, ricalcola le anteprime 3D precedenti. I pezzi in 2D, le misure e i conteggi di maglie e ferri restano invariati.
+
+In modalità Debug puoi inserire altezza e circonferenza torace per la prova nel menu della persona. I pezzi liberi non cuciti appaiono ai lati del manichino. Nel montaggio posiziona un pezzo alla volta oppure saltalo. Riposizionare un pezzo ne rimuove gli spilli. Gli strati esterni indicano solo la posizione. Distingui i pezzi con i colori di controllo e uniscili prima di salvare l’anteprima del capo completo.
+
+Nel disegno libero apri i collegamenti in Struttura. Scegli due pezzi o lo stesso due volte. Tocca inizio e fine su ciascuno, abbinando A con A e B con B. Aggiungi con +. Puoi annullare dopo aver applicato. I punti iniziano da 1. Usa 2.5 a metà fra 2 e 3. Un numero finale minore attraversa il bordo di chiusura. Tocca sulla base la posizione in basso a sinistra dell’applicazione. Escludi l’apertura della tasca. Controlla le lunghezze. Prova solo in Debug.
 
 <a id="piece-colorwork"></a>
 ## Jacquard del pezzo

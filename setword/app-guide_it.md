@@ -244,6 +244,38 @@ Disegno → Aggancio usa la griglia visibile in cm e adatta il passo allo zoom. 
 
 Un dito o la penna usa lo strumento attivo; due dita spostano e ingrandiscono. Seleziona prima di trascinare; pressione lunga o pannello scelgono gli oggetti sovrapposti. Disegna → Geometria offre punti salvati, rette con due tocchi o trascinamento, polilinee, rettangoli e cerchi dal centro. Mantieni aperto, continua o chiudi esplicitamente un tracciato. Modifica → Nodi curva il punto medio con estremi fissi; le maniglie quadrate rifiniscono le curve. Pennello e gomma lavorano sugli schizzi. Un tratto diventa pezzo indipendente dopo anteprima e conferma, conservando l’originale. Collegare tracciati aperti crea una copia continua mantenendo originali e note. Le azioni continue si annullano.
 
+Negli strumenti geometrici scegli Unisci punti. Partendo dal basso a sinistra, inserisci x e y in cm separati da uno spazio oppure incolla due colonne con almeno 3 punti. Le rette mantengono i gradini, le curve possono cambiare le maglie per ferro. Verifica e chiudi il pezzo. Puoi modificare i punti o annullare. La scheda mostra i pezzi liberi nella stessa scala. Le note della scheda tecnica riportano nel PDF tasche e asole senza cambiare i calcoli.
+
+Prima di chiudere il contorno puoi annullare e ripristinare un tratto alla volta con Penna contorno o un punto alla volta con Polilinea. Se aggiungi un tratto o un punto, non puoi più ripristinare le parti annullate. Tocca Chiudi come pezzo in fondo alla tela, poi Modifica nodi per rifinire il contorno.
+
+Seleziona un pezzo e apri «Preciso» nel menu di modifica. Se cambi solo la larghezza, l’altezza e l’angolo di posizionamento restano invariati. Correggi i valori nella stessa finestra e tocca «Applica» quando l’avviso scompare.
+
+Un cerchio giallo indica il primo incrocio del contorno selezionato. Sposta un nodo per correggerlo prima di verificare maglie e ferri. Se cambi il campione, i calcoli automatici si aggiornano e le modifiche manuali restano da verificare.
+
+Per un solo pezzo, apri Di più → Proprietà → Direzione del lavoro a maglia. La freccia accanto al nome mostra la direzione. I pezzi speculari si regolano separatamente. La direzione nelle impostazioni del modello vale per tutti i pezzi.
+
+Passa dalle misure del capo a quelle del corpo per vedere la circonferenza corrispondente. Cambiare solo la lunghezza mantiene entrambe le circonferenze e l’agio. Controlla le parti interessate. I profili modificati a mano vengono conservati. Nel PDF le linee tratteggiate delimitano le sezioni della tabella. Misura dal bordo iniziale seguendo la freccia. Senza campione sono indicati solo i centimetri.
+
+Puoi modificare posizione e dimensioni anche in Proprietà → Larghezza e altezza. Correggi i valori non validi prima di toccare Applica. La tela e la scheda tecnica mostrano fino a due decimali. Se modifichi solo la larghezza, la precisione dell’altezza resta invariata.
+
+Per i nuovi modelli con più pezzi attiva i riferimenti in Livelli e vedi le cuciture in Struttura. Se le versioni differiscono puoi modificare la bozza o aggiornare una copia quando disponibile, mantenendo l’originale.
+
+Nelle misure calcola la ripresa separatamente usando il bordo misurato e le maglie su 10 cm. Confronta le diminuzioni simmetriche. Le nuove maniche a giro usano la larghezza aperta. Prima di confermare confronta le curve e verifica agio e cuciture.
+
+Durante la manutenzione della prova puoi modificare i modelli 2D, creare schemi e usare i contatori. Verifica separatamente verso delle cuciture, misure e intersezioni.
+
+Per un pezzo disegnato e confermato scegli Riprendi il lavoro nella tabella delle misure. Inserisci i ferri lavorati, la lunghezza misurata e la densità per il resto. Controlla e salva una copia. Originale e cronologia restano invariati. Se mancano ferri, modifica la lunghezza o torna indietro.
+
+Alla prima apertura vale la direzione dello schema. Se il ferro 1 è in basso, + sale di un ferro. Annulla il cambio di direzione per mantenere i progressi.
+
+Scegli il disegno libero. Trascina per le curve e usa la polilinea per i lati dritti. Chiudi il contorno, sposta i punti e salva in cm. Inserisci il campione quando vuoi calcolare maglie e ferri.
+
+Nel piano a mano libera puoi cambiare il campione senza misure corporee. In verticale, indica nella tabella altezza e ferri delle coste inferiori dopo il lavaggio. Corpo e coste si arrotondano separatamente. Tocca le maglie iniziali per confrontare alternative e scarti. Zero indica di lavorare senza variazioni.
+
+Nella scheda controlla la manica a spalla scesa dall’ascella alla spalla sul davanti e dalla spalla all’ascella sul dietro. Verifica lunghezza, direzione e copertura. La direzione invertita viene segnalata anche a parità di lunghezza.
+
+Per la manica generata in un pezzo per una maglia a spalla scesa, la tela mostra la larghezza piegata. Il piano e la scheda indicano anche la larghezza aperta usata per le maglie e il filato. Le maniche disegnate a mano seguono il contorno originale.
+
 I gruppi sono Disegna, Modifica, Annota, Lavora a maglia, Persona e riferimenti, Anteprima, Oggetti e visualizzazione. Il cambio mostra un breve suggerimento. Gli strumenti frequenti restano visibili; gli altri si espandono al bisogno. Fine, Chiudi, Mantieni aperto e Annulla appaiono solo durante il disegno. Text, Tips, richiami e quote sono in Annota; campione, bordi, unioni, diagrammi e motivi a colori nella maglia. Griglia, agganci e vincoli di direzione sono indipendenti.
 
 Lo strumento di disegno attivo resta evidenziato. Il pulsante geometria indica la forma corrente, ad esempio “Geometria: Cerchio”, evidenziata anche nel menu. Aprire o chiudere il menu non cambia strumento. Tieni premuto per una breve spiegazione. La penna contorno crea contorni modificabili da chiudere o lasciare aperti; il pennello salva schizzi e scrittura, convertibili in un pezzo indipendente solo dopo anteprima e conferma. La simmetria ha un proprio indicatore di attivazione e si applica alla penna contorno e alle polilinee.
@@ -272,8 +304,16 @@ Durante la beta le strategie integrate sono gratuite: gilet base, pull con spall
 
 Nelle versioni Debug, le anteprime 3D valide possono essere salvate con un progetto e ripristinate se il modello, il corpo e le condizioni di simulazione corrispondono ancora. Le modifiche ai dati richiedono una nuova simulazione; i risultati non riusciti o incompleti non sovrascrivono l’ultima anteprima valida salvata.
 
+Dopo un aggiornamento dell’algoritmo di simulazione, ricalcola le anteprime 3D precedenti. I pezzi in 2D, le misure e i conteggi di maglie e ferri restano invariati.
+
+In modalità Debug puoi inserire altezza e circonferenza torace per la prova nel menu della persona. I pezzi liberi non cuciti appaiono ai lati del manichino. Nel montaggio posiziona un pezzo alla volta oppure saltalo. Riposizionare un pezzo ne rimuove gli spilli. Gli strati esterni indicano solo la posizione. Distingui i pezzi con i colori di controllo e uniscili prima di salvare l’anteprima del capo completo.
+
+Nel disegno libero apri i collegamenti in Struttura. Scegli due pezzi o lo stesso due volte. Tocca inizio e fine su ciascuno, abbinando A con A e B con B. Aggiungi con +. Puoi annullare dopo aver applicato. I punti iniziano da 1. Usa 2.5 a metà fra 2 e 3. Un numero finale minore attraversa il bordo di chiusura. Tocca sulla base la posizione in basso a sinistra dell’applicazione. Escludi l’apertura della tasca. Controlla le lunghezze. Prova solo in Debug.
+
 <a id="knitting-chart"></a>
 ## Grafici di lavoro a maglia
+
+Il nome dello schema compare nella parte superiore dell’editor. Per leggere il nome completo o modificarlo, apri Impostazioni → Nome.
 
 Gli utenti gratuiti possono creare fino a 5 grafici a maglia. Dopo aver raggiunto 5, la creazione o l'importazione di un altro grafico richiede un abbonamento; i grafici esistenti rimangono disponibili per l'apertura e la modifica. La regola di adesione esistente per le grandi tele per maglieria è invariata.
 
@@ -342,6 +382,8 @@ Le opzioni di esportazione includono immagini e file di progetto modificabili; u
 
 <a id="crochet-chart"></a>
 ## Grafici all'uncinetto
+
+Il nome dello schema compare nella parte superiore dell’editor. Per leggere il nome completo o modificarlo, apri Impostazioni → Nome.
 
 I diagrammi all’uncinetto integrati in Scopri includono istruzioni passo dopo passo. Nell’editor uncinetto, apri Istruzioni per seguire il modello. Usa Precedente e Successivo per passare da un passaggio all’altro oppure seleziona Vai al diagramma per vedere i simboli del passaggio corrente. Puoi anche toccare un simbolo del diagramma per trovare il passaggio associato. La lettura delle istruzioni è indipendente dai contatori del progetto e non ne modifica i valori. Apri Tutti i passaggi per modificarli. Durante la modifica, tocca o trascina per selezionare gli elementi del diagramma, quindi scegli Completa collegamento. Le note già presenti nei vecchi diagrammi restano consultabili. Se i punti e la disposizione di un diagramma integrato già salvato coincidono con l’originale, quando apri le istruzioni vengono caricati anche i passaggi integrati.
 

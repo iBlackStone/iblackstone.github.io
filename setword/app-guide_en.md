@@ -244,6 +244,38 @@ Draw → Snapping uses the visible centimeter grid, adapting its step with zoom.
 
 One finger or a pen uses the active tool; two fingers pan and pinch to zoom. Select an object before dragging. Hold overlapping objects to choose one, or use the object panel. Draw → Geometry offers saved construction points, two-tap or dragged straight lines, polylines, rectangles and center-to-edge circles. Keep paths open, continue them or explicitly close them. In Edit → Nodes, drag a selected segment’s midpoint to bend it with endpoints fixed; square handles refine curves. Brush and eraser handle sketches. Convert a single sketch through preview and confirmation into an independent piece, retaining the stroke. Connecting open paths creates a previewed continuous copy and retains originals and annotations. Continuous actions can be undone.
 
+Choose Plot points in the geometry tools. Measure from the lower left in cm. Enter x and y separated by a space, or paste two columns, at least 3 points. Straight lines preserve shaping steps. Curves can change stitch counts by row. Preview and close the piece, then edit nodes or undo as usual. A freehand tech pack shows multiple pieces at the same scale. More → Tech pack notes adds pocket, buttonhole or slit details to the PDF without changing calculations.
+
+Before closing the outline, undo or redo one stroke at a time with Outline pen or one point at a time with Polyline. Adding a new stroke or point clears the redo history for that path. Tap Close as piece at the bottom of the canvas, then Edit Nodes to refine the outline.
+
+Select a piece and open More → Precise. Changing only the width preserves the height and layout angle. Correct invalid entries in the same dialog, then tap Apply once the warning clears.
+
+A yellow ring marks the first crossing on the selected outline. Move a node to correct the shape before checking stitch counts. Changing the gauge updates automatic counts and keeps manual edits for review.
+
+Use More → Properties → Knitting Direction on a piece to change that piece alone. The arrow by its name shows the direction. You can adjust mirrored pieces independently. Direction in pattern settings applies to all pieces.
+
+Switch between finished and body measurements to see the corresponding chest value. Changing length alone keeps both chest measurements and ease. Review the affected pieces before applying. Manually edited outlines are preserved. On the PDF, dashed lines mark the sections in the table. Measure from the starting edge in the arrow direction. Without gauge, only centimetres are shown.
+
+You can also edit the position and size under Properties → Width and Height. Correct any invalid input before tapping Apply. The canvas and tech pack show up to two decimal places. Editing only the width preserves the full stored height.
+
+For new multi-piece patterns, enable body references in Layers and view seams in Structure. If rule versions differ, edit the draft or upgrade a copy when a newer version is available. The original stays intact.
+
+In the stitch plan’s measurement ledger, estimate neckband pick-ups separately from the measured edge and stitches per 10 cm. Compare alternatives for repeated symmetric neckline decreases. New set-in sleeves use the full panel width. Compare cap and armhole lengths before confirming, then check ease and seams manually.
+
+During try-on maintenance you can still edit 2D patterns, create charts and use counters. Check seam direction, body measurements and fabric intersections separately.
+
+For a confirmed freehand piece, choose Continue knitting in the measurement ledger. Enter rows worked, measured length and remaining row gauge, then preview and save a copy. The original and logs stay intact. If rows are missing, adjust the length or go back to an earlier row.
+
+The chart sets the initial reading direction. When working from the bottom, row 1 is at the bottom and + moves up. Cancel the direction change to keep your progress.
+
+Choose free drawing when creating a pattern. Drag to draw curves or use the polyline tool for straight edges. Close the outline and drag points to refine it. Save in centimetres and enter your gauge later to calculate stitches and rows.
+
+In a freehand plan, change gauge without entering body measurements. For a vertical piece, tap Rib row gauge in the ledger and enter lower-edge height and washed row gauge. Body and rib rows round separately. Tap the cast-on count to check alternatives and size errors. A zero change means work even.
+
+Check the drop-shoulder joins on the pattern sheet. Match the front half of the sleeve top from underarm to shoulder, then the back half from shoulder to underarm. Check length, direction and coverage separately. Reversed seams are flagged even when lengths match.
+
+For a generated one-piece drop-shoulder sleeve, the canvas shows its folded width. The plan and worksheet also show the full panel width used for stitch counts and yarn estimates. Hand-drawn sleeves use the outline as drawn.
+
 The groups are Draw, Edit, Annotate, Knit, Person & References, Preview, and Objects & Display. Switching groups shows a short hint. Frequent tools stay visible; related actions expand as needed. Finish, Close, Keep Open and Cancel appear only during path drawing. Annotate contains Text, Tips, leaders and dimensions; Knit contains gauge, boundaries, knitting joins, chart placement and colorwork. Grid visibility, grid/endpoint snapping and direction constraints are independent.
 
 The active drawing tool stays highlighted. The geometry entry names the current shape, such as “Geometry: Circle”, and its menu highlights that tool too. Opening or dismissing the menu keeps the tool unchanged. Hold a tool for a short explanation. The contour pen creates editable piece outlines that you can close or keep open; the brush stores sketches and handwriting, converted into an independent piece only after preview and confirmation. Symmetry has its own on/off highlight and applies to the contour pen and polylines.
@@ -272,8 +304,16 @@ Built-in strategies are free during Beta: Basic Vest, Basic Drop-Shoulder Pullov
 
 In Debug builds, valid 3D previews can be saved with a project and restored when the pattern, body and simulation conditions still match. Input changes require a new simulation; failed or unfinished results do not overwrite the last saved valid preview.
 
+After a simulation algorithm update, recalculate older 3D previews. Your 2D pieces, measurements, stitch counts and row counts stay unchanged.
+
+In Debug, enter height and chest for try-on separately in the person menu. Unsewn freehand panels start beside the mannequin. In assembly, choose Place panels one by one. Skip panels to keep their positions. Repositioning clears the pins on that panel. Outer layers indicate placement only. Use diagnostic colors to tell panels apart. Add joins before saving a complete garment preview.
+
+In a free draft, open Structure → Knitting connections. Choose two panels or the same one twice. Tap a start and end on each. Match A to A and B to B. Add another seam with +. Apply supports undo. Points start at 1. Use 2.5 for halfway from point 2 to 3. A lower end number crosses the closing edge. For a patch, tap its lower left corner on the base. Only selected edges are sewn, so leave the pocket mouth out. Check mismatched lengths. Try-on remains in Debug.
+
 <a id="knitting-chart"></a>
 ## Knitting charts
+
+The chart name appears at the top of the editor. To see the full name or rename the chart, open Settings → Name.
 
 Free users can create up to 5 knitting charts. After reaching 5, creating or importing another chart requires a subscription; existing charts remain available to open and edit. The existing membership rule for large knitting canvases is unchanged.
 
@@ -342,6 +382,8 @@ Export options include images and editable project files; use project files for 
 
 <a id="crochet-chart"></a>
 ## Crochet charts
+
+The chart name appears at the top of the editor. To see the full name or rename the chart, open Settings → Name.
 
 Built-in crochet charts in Discover come with step-by-step instructions. In the crochet editor, open Instructions to read the pattern. Use Previous and Next to move between steps, or select Locate chart to see the symbols for the current step. You can also tap a chart symbol to find its related step. Reading instructions is separate from the project counters and never changes their counts. Open All steps to edit the steps. In a step, choose Link chart elements, then tap or drag to select chart elements, then choose Finish linking. Existing project notes in older charts remain readable. When a saved built-in chart still matches the original stitches and layout, opening Instructions also loads its built-in steps.
 

@@ -246,6 +246,38 @@ Dibujar → Ajuste utiliza la cuadrícula visible en cm y adapta el paso al zoom
 
 Un dedo o el lápiz usa la herramienta activa; dos dedos desplazan y amplían. Selecciona antes de arrastrar; mantén pulsado o usa el panel para elegir objetos superpuestos. Dibujar → Geometría ofrece puntos guardados, rectas con dos toques o arrastre, polilíneas, rectángulos y círculos desde el centro. Conserva abierto, continúa o cierra explícitamente el trazado. Editar → Nodos permite curvar el punto medio con extremos fijos y afinar con controles cuadrados. Pincel y goma trabajan sobre bocetos. Un trazo se convierte en pieza independiente tras confirmar la vista previa, conservando el original. Unir trazados abiertos crea una copia continua y conserva originales y notas. Las acciones continuas se pueden deshacer.
 
+Elige Unir puntos en las herramientas geométricas. Desde abajo a la izquierda, escribe x e y en cm separados por un espacio o pega dos columnas con al menos 3 puntos. Las rectas conservan los escalones. Las curvas pueden cambiar los puntos por vuelta. Revisa y cierra la pieza. Puedes editar los nodos o deshacer. La ficha muestra las piezas libres a la misma escala. Las notas de la ficha técnica añaden al PDF la posición de bolsillos y ojales sin alterar los cálculos.
+
+Antes de cerrar el contorno puedes deshacer y rehacer trazo a trazo con Lápiz de contorno o punto a punto con Polilínea. Al añadir un trazo o punto nuevo ya no podrás rehacer lo que deshiciste. Toca Cerrar como pieza en la parte inferior del lienzo y luego Editar nodos para ajustar el contorno.
+
+Selecciona una pieza y abre «Preciso» en el menú de edición. Si cambias solo el ancho, se conservan la altura y el ángulo de colocación. Corrige los valores en el mismo cuadro y toca «Aplicar» cuando desaparezca el aviso.
+
+Un círculo amarillo marca el primer cruce del contorno seleccionado. Mueve un nodo para corregirlo antes de revisar los puntos y las vueltas. Al cambiar la muestra, se actualizan los cálculos automáticos y se conservan los ajustes manuales para su revisión.
+
+Para cambiar una sola pieza, abre Más → Propiedades → Dirección de tejido. La flecha junto al nombre indica la dirección. Puedes ajustar las piezas reflejadas por separado. La dirección en los ajustes del patrón se aplica a todas las piezas.
+
+Cambia entre las medidas de la prenda y las del cuerpo para ver el contorno de pecho correspondiente. Cambiar solo el largo conserva ambos contornos y la holgura. Revisa las piezas afectadas. Los contornos editados a mano se conservan. En el PDF, las líneas discontinuas delimitan los tramos de la tabla. Mide desde el borde inicial siguiendo la flecha. Sin muestra solo se indican centímetros.
+
+También puedes editar la posición y las medidas en Propiedades → Ancho y alto. Corrige los valores no válidos antes de tocar Aplicar. El lienzo y la ficha técnica muestran hasta dos decimales. Si solo cambias el ancho, se conserva la precisión original del alto.
+
+En patrones nuevos de varias piezas activa las referencias en Capas y mira las costuras en Estructura. Si las versiones difieren, edita el borrador o actualiza una copia cuando haya una versión nueva. El original se conserva.
+
+En las medidas calcula la recogida por separado con el borde medido y los puntos por 10 cm. Compara menguados simétricos. Las nuevas mangas montadas usan el ancho desplegado. Compara las curvas antes de confirmar y revisa la holgura y las costuras.
+
+Durante el mantenimiento de la prueba puedes editar patrones 2D, crear gráficos y usar contadores. Revisa por separado las costuras, las medidas y los cruces.
+
+En una pieza de dibujo libre confirmada, elige Continuar tejiendo en la tabla de medidas. Introduce las vueltas tejidas, el largo medido y la densidad para el resto. Revisa y guarda una copia. Se conservan el original y el historial. Si faltan vueltas, ajusta el largo o vuelve atrás.
+
+Al empezar se usa la dirección del gráfico. Si la primera vuelta está abajo, + sube una vuelta. Cancela el cambio de dirección para conservar el progreso.
+
+Elige dibujo libre al crear el patrón. Arrastra para trazar curvas y usa la polilínea para bordes rectos. Cierra el contorno, ajusta los puntos y guarda en cm. Añade la muestra al calcular puntos y vueltas.
+
+En el trazado libre puedes cambiar la muestra sin medidas corporales. Al tejer en vertical, introduce la altura del elástico inferior y las vueltas tras el lavado en la tabla. Se redondean por separado las vueltas del cuerpo y las del elástico. Toca el montaje para comparar opciones y diferencias. Cero significa tejer recto.
+
+En la ficha comprueba la manga de hombro caído de la axila al hombro por delante y del hombro a la axila por detrás. Revisa por separado la longitud, el sentido y la cobertura. Se avisa del sentido invertido incluso con longitudes iguales.
+
+En la manga de una pieza de un jersey de hombro caído generado, el lienzo muestra el ancho doblado. El plan y la ficha muestran también el ancho abierto para calcular puntos y lana. Las mangas dibujadas a mano se calculan tal como se trazan.
+
 Los grupos son Dibujar, Editar, Anotar, Tejer, Persona y referencias, Vista previa, Objetos y visualización. Al cambiar aparece una indicación breve. Las herramientas frecuentes quedan visibles; las relacionadas se despliegan según necesidad. Terminar, Cerrar, Mantener abierto y Cancelar solo aparecen al dibujar. Text, Tips, llamadas y medidas están en Anotar; muestra, bordes, uniones, diagramas y color en Tejer. Mostrar cuadrícula, ajustes y restricciones de dirección son independientes.
 
 La herramienta de dibujo activa permanece resaltada. El botón de geometría muestra la forma actual, como “Geometría: Círculo”, también resaltada en el menú. Abrir o cerrar el menú no cambia la herramienta. Mantén pulsado para ver una explicación breve. La pluma de contorno crea contornos editables que puedes cerrar o dejar abiertos; el pincel guarda bocetos y escritura, convertibles en una pieza independiente solo tras previsualizar y confirmar. La simetría tiene su propio indicador y se aplica a la pluma de contorno y a las polilíneas.
@@ -274,8 +306,16 @@ Durante la beta, las estrategias integradas son gratuitas: chaleco básico, jers
 
 En las versiones Debug, las vistas previas 3D válidas se pueden guardar con el proyecto y restaurar si el patrón, el cuerpo y las condiciones de simulación siguen coincidiendo. Los cambios en los datos requieren una nueva simulación; los resultados fallidos o incompletos no sobrescriben la última vista previa válida guardada.
 
+Tras actualizar el algoritmo de simulación, vuelve a calcular las vistas previas 3D anteriores. Se conservan las piezas en 2D, las medidas y las cantidades de puntos y vueltas.
+
+En modo Debug, introduce la estatura y el contorno de pecho para la prueba en el menú de persona. Las piezas libres sin coser aparecen a ambos lados del maniquí. En el montaje, coloca las piezas una a una u omítelas. Al recolocar una pieza se quitan sus alfileres. Las capas exteriores solo indican la posición. Usa los colores de comprobación para distinguir las piezas y únelas antes de guardar la vista previa de la prenda completa.
+
+En el dibujo libre abre las uniones en Estructura. Elige dos piezas o la misma dos veces. Toca inicio y final en ambas y une A con A y B con B. Añade con +. Puedes deshacer después de aplicar. Los puntos empiezan en 1. Usa 2.5 a mitad entre 2 y 3. Un número final menor cruza el borde de cierre. Toca en la base la esquina inferior izquierda del aplique. Excluye la boca del bolsillo. Revisa las longitudes. Prueba solo en Debug.
+
 <a id="knitting-chart"></a>
 ## Tablas de tejido
+
+El nombre del gráfico aparece en la parte superior del editor. Para ver el nombre completo o cambiarlo, abre Ajustes → Nombre.
 
 Los usuarios gratuitos pueden crear hasta 5 tablas de tejido. Después de llegar a 5, crear o importar otro gráfico requiere una suscripción; Los gráficos existentes permanecen disponibles para abrir y editar. La regla de membresía existente para lienzos de tejido grandes no ha cambiado.
 
@@ -344,6 +384,8 @@ Las opciones de exportación incluyen imágenes y archivos de proyecto editables
 
 <a id="crochet-chart"></a>
 ## Diagramas de crochet
+
+El nombre del gráfico aparece en la parte superior del editor. Para ver el nombre completo o cambiarlo, abre Ajustes → Nombre.
 
 Los diagramas de crochet integrados de Descubrir incluyen instrucciones paso a paso. En el editor de crochet, abre Instrucciones para seguir el patrón. Usa Anterior y Siguiente para recorrer los pasos, o selecciona Ver diagrama para consultar los símbolos del paso actual. También puedes tocar un símbolo del diagrama para encontrar el paso relacionado. La lectura de las instrucciones es independiente de los contadores del proyecto y no cambia sus valores. Abre Todos los pasos para editarlos. Durante la edición, toca o arrastra para seleccionar los elementos del diagrama y, después, elige Finalizar vínculo. Las notas existentes en los diagramas antiguos siguen disponibles para leer. Si los puntos y la disposición de un diagrama integrado guardado coinciden con el original, al abrir las instrucciones también se cargan sus pasos.
 

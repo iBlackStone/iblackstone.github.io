@@ -190,6 +190,38 @@ Dessiner → Aimantation utilise la grille visible en cm, avec un pas adapté au
 
 Un doigt ou le stylet utilise l’outil actif ; deux doigts déplacent et zooment. Sélectionnez avant de glisser ; un appui long ou le panneau choisit un objet superposé. Dessiner → Géométrie propose points enregistrés, droites par deux points ou glissement, polylignes, rectangles et cercles depuis leur centre. Gardez un tracé ouvert, poursuivez-le ou fermez-le explicitement. Modifier → Nœuds permet de courber au milieu avec extrémités fixes et d’affiner par poignées carrées. Pinceau et gomme concernent les croquis. Un trait peut devenir une pièce indépendante après aperçu confirmé, en gardant l’original. Relier des tracés ouverts crée une copie continue et conserve originaux et annotations. Une action continue peut être annulée.
 
+Dans les outils géométriques, choisissez Relier les points. Depuis le bas à gauche, saisissez x et y en cm séparés par un espace, ou collez deux colonnes, au moins 3 points. Les droites conservent les paliers. Les courbes peuvent changer le nombre de mailles par rang. Vérifiez puis fermez la pièce. Vous pouvez modifier les points ou annuler. Les pièces libres figurent à la même échelle. Les notes de la fiche technique ajoutent au PDF les emplacements des poches et boutonnières sans influer sur les calculs.
+
+Avant de fermer le contour, annulez ou rétablissez un trait à la fois avec le Crayon de contour ou un point à la fois avec Polyligne. Tout nouveau trait ou point efface les rétablissements possibles pour ce tracé. Touchez Fermer en pièce en bas du canevas, puis Modifier les nœuds pour affiner le contour.
+
+Sélectionnez une pièce et ouvrez « Précis » dans le menu d’édition. Si vous modifiez seulement la largeur, la hauteur et l’angle de placement restent inchangés. Corrigez la saisie dans la même fenêtre, puis touchez « Appliquer » une fois l’avertissement disparu.
+
+Un cercle jaune indique le premier croisement du contour sélectionné. Déplacez un nœud avant de vérifier les mailles et les rangs. Si vous changez d’échantillon, les calculs automatiques sont mis à jour et les corrections manuelles sont conservées pour vérification.
+
+Pour une seule pièce, ouvrez Plus → Propriétés → Sens du tricot. La flèche près du nom indique le sens. Les pièces en miroir se règlent séparément. Le réglage général du patron s’applique à toutes les pièces.
+
+Passez des mesures du vêtement à celles du corps pour afficher le tour de poitrine correspondant. Modifier seulement la longueur conserve ces deux mesures et l’aisance. Vérifiez les pièces concernées. Les tracés manuels sont conservés. Dans le PDF, les pointillés délimitent les sections du tableau. Mesurez depuis le bord de départ dans le sens de la flèche. Sans échantillon, seuls les centimètres sont affichés.
+
+Vous pouvez aussi modifier la position et les dimensions dans Propriétés → Largeur et hauteur. Corrigez les valeurs saisies avant de toucher Appliquer. Le canevas et la fiche technique affichent jusqu’à deux décimales. Si vous modifiez seulement la largeur, la hauteur conserve sa précision d’origine.
+
+Pour plusieurs pièces, activez les références dans Calques et consultez les coutures dans Structure. En cas de différence de version, modifiez le brouillon ou mettez à jour une copie si possible. L’original est conservé.
+
+Dans les mesures, estimez séparément le relevage avec la longueur mesurée et les mailles sur 10 cm. Comparez les diminutions symétriques. Les nouvelles manches montées utilisent la largeur dépliée. Comparez les courbes avant validation et vérifiez l’aisance et les coutures.
+
+Pendant la maintenance de l’essayage, le patron 2D, les grilles et les compteurs restent disponibles. Vérifiez séparément les coutures, les mensurations et les intersections.
+
+Pour une pièce dessinée et confirmée, choisissez Reprendre le tricot dans le tableau des mesures. Indiquez les rangs tricotés, la longueur et la densité restante. Vérifiez puis enregistrez une copie. L’original et le journal restent intacts. S’il manque des rangs, ajustez la longueur ou revenez en arrière.
+
+Au premier suivi, le diagramme définit le sens. Si le rang 1 est en bas, + fait monter d’un rang. Annulez le changement de sens pour conserver votre progression.
+
+Choisissez le dessin libre à la création. Tracez les courbes en glissant et les côtés droits avec la ligne brisée. Fermez le contour, ajustez les points et enregistrez en cm. Ajoutez l’échantillon pour calculer les mailles et les rangs.
+
+Sur un tracé libre, changez la densité sans mensurations. Pour un tricot vertical, indiquez la hauteur des côtes du bas et les rangs après lavage dans le tableau. Les rangs du corps et des côtes sont arrondis séparément. Touchez le montage pour comparer les choix et écarts. Zéro signifie tricoter droit.
+
+Sur la fiche, vérifiez la tête de manche à épaule tombante de l’aisselle à l’épaule devant, puis de l’épaule à l’aisselle au dos. Contrôlez séparément longueur, sens et couverture. Un sens inversé est signalé même à longueur égale.
+
+Pour une manche en une pièce générée pour un pull à épaules tombantes, le canevas indique la largeur pliée. Le plan et la fiche donnent aussi la largeur dépliée utilisée pour les mailles et le fil. Une manche dessinée à la main garde son tracé.
+
 Les groupes sont Dessiner, Modifier, Annoter, Tricoter, Personne et références, Aperçu, Objets et affichage. Le changement affiche un bref conseil. Les outils fréquents restent visibles ; les actions liées se déplient au besoin. Terminer, Fermer, Garder ouvert et Annuler n’apparaissent que pendant le tracé. Text, Tips, repères et dimensions sont dans Annoter ; échantillon, bords, assemblages, diagrammes et jacquard dans Tricoter. Affichage de grille, accrochages et directions sont indépendants.
 
 L’outil de dessin actif reste surligné. L’entrée géométrie nomme la forme actuelle, par exemple « Géométrie : Cercle », également surlignée dans le menu. Ouvrir ou fermer le menu ne change pas d’outil. Un appui long affiche une courte explication. Le stylo de contour crée des contours de pièces modifiables, ouverts ou fermés ; le pinceau conserve croquis et écriture, convertibles en pièce indépendante après aperçu et confirmation. La symétrie possède son propre indicateur et s’applique au stylo de contour et aux polylignes.
@@ -218,8 +250,16 @@ Pendant la bêta, les stratégies intégrées sont gratuites : gilet de base, pu
 
 Dans les versions Debug, les aperçus 3D valides peuvent être enregistrés avec un projet et restaurés si le patron, le corps et les conditions de simulation correspondent toujours. Toute modification des données nécessite une nouvelle simulation ; les résultats en échec ou inachevés ne remplacent pas le dernier aperçu valide enregistré.
 
+Après une mise à jour de l’algorithme de simulation, recalculez les anciens aperçus 3D. Les pièces en 2D, les mesures et les nombres de mailles et de rangs restent inchangés.
+
+En mode Debug, saisissez la taille et le tour de poitrine pour l’essayage dans le menu du mannequin. Les pièces libres non cousues apparaissent de part et d’autre du mannequin. Dans l’assemblage, placez les pièces une à une ou passez une pièce. Replacer une pièce efface ses épingles. Les couches extérieures indiquent seulement une position. Distinguez les pièces par les couleurs de contrôle et ajoutez les assemblages avant d’enregistrer le vêtement entier.
+
+Dans un dessin libre, ouvrez les assemblages sous Structure. Sélectionnez deux pièces ou deux fois la même. Touchez le début et la fin de chaque côté. Faites coïncider A avec A et B avec B. Ajoutez avec +. L’application est annulable. Les points commencent à 1. Saisissez 2.5 à mi-chemin entre 2 et 3. Un numéro final inférieur franchit le bord de fermeture. Placez le coin inférieur gauche de l’appliqué sur le fond. Ne sélectionnez pas l’ouverture de poche. Vérifiez les écarts de longueur. Essayage en mode Debug uniquement.
+
 <a id="knitting-chart"></a>
 ## Grilles de tricot
+
+Le nom de la grille s’affiche en haut de l’éditeur. Pour afficher le nom complet ou le modifier, ouvrez Réglages → Nom.
 
 Les utilisateurs gratuits peuvent créer jusqu’à 5 grilles de tricot. Une fois cette limite atteinte, la création ou l’importation d’une nouvelle grille nécessite un abonnement ; les grilles existantes restent accessibles et modifiables. La règle d’abonnement existante pour les grandes grilles ne change pas.
 
@@ -275,6 +315,8 @@ Les sauvegardes programmées sont désactivées pendant la modification afin de 
 
 <a id="crochet-chart"></a>
 ## Diagrammes de crochet
+
+Le nom du diagramme s’affiche en haut de l’éditeur. Pour afficher le nom complet ou le modifier, ouvrez Réglages → Nom.
 
 Les diagrammes de crochet intégrés de Découverte incluent des instructions étape par étape. Dans l’éditeur de crochet, ouvrez Instructions pour suivre le patron. Utilisez Précédent et Suivant pour parcourir les étapes, ou choisissez Voir le diagramme pour afficher les symboles de l’étape en cours. Vous pouvez aussi toucher un symbole du diagramme pour retrouver l’étape associée. La lecture des instructions est indépendante des compteurs du projet et ne modifie pas leur valeur. Ouvrez Toutes les étapes pour les modifier. Pendant la modification, touchez ou faites glisser pour sélectionner les éléments du diagramme, puis choisissez Terminer l’association. Les notes déjà présentes dans les anciens diagrammes restent consultables. Si les mailles et la disposition d’un diagramme intégré déjà enregistré correspondent à l’original, ses étapes intégrées s’affichent aussi à l’ouverture des instructions.
 

@@ -244,6 +244,38 @@ Zeichnen → Einrasten verwendet das sichtbare cm-Raster und passt die Schrittwe
 
 Ein Finger oder Stift nutzt das aktive Werkzeug; zwei Finger verschieben und zoomen. Vor dem Ziehen ein Objekt wählen; langes Drücken oder die Objektliste wählt Überlappungen. Zeichnen → Geometrie bietet gespeicherte Konstruktionspunkte, Geraden per zwei Punkten oder Ziehen, Linienzüge, Rechtecke und Kreise ab Mittelpunkt. Pfade offen behalten, fortsetzen oder ausdrücklich schließen. Bearbeiten → Knoten biegt am Segmentmittelpunkt bei festen Endpunkten; quadratische Griffe verfeinern Kurven. Pinsel und Radierer bearbeiten Skizzen. Ein einzelner Strich wird nach bestätigter Vorschau zum unabhängigen Teil; das Original bleibt. Offene Pfade verbinden erzeugt eine durchgehende Kopie und erhält Originale und Beschriftungen. Zusammenhängende Aktionen sind rückgängig machbar.
 
+Mit Punkte verbinden in den Geometriewerkzeugen ab links unten x und y in cm mit Leerzeichen eingeben oder zwei Spalten mit mindestens 3 Punkten einfügen. Geraden erhalten die Stufen. Kurven können die Maschenzahl je Reihe ändern. Vorschau prüfen und Teil schließen. Punkte bleiben bearbeitbar, Rückgängig ist möglich. Frei gezeichnete Teile erscheinen im selben Maßstab. Notizen zum Datenblatt ergänzen das PDF um Taschen oder Knopflöcher, ohne die Berechnung zu ändern.
+
+Vor dem Schließen der Kontur kannst du beim Konturstift einzelne Striche und beim Linienzug einzelne Punkte rückgängig machen und wiederherstellen. Nach einem neuen Strich oder Punkt lassen sich die verworfenen Schritte nicht mehr wiederherstellen. Tippe unten auf der Zeichenfläche auf „Als Teil schließen“ und dann auf „Knoten bearbeiten“, um die Kontur anzupassen.
+
+Wähle ein Teil und öffne „Präzise“ im Bearbeitungsmenü. Änderst du nur die Breite, bleiben Höhe und Drehwinkel unverändert. Korrigiere ungültige Werte direkt im Dialog und tippe nach dem Ausblenden der Warnung einmal auf „Anwenden“.
+
+Ein gelber Kreis markiert die erste Kreuzung der ausgewählten Kontur. Verschiebe einen Knoten, bevor du Maschen und Reihen prüfst. Bei einer neuen Maschenprobe werden die Werte neu berechnet. Manuelle Änderungen bleiben zur Prüfung erhalten.
+
+Über Mehr → Eigenschaften → Strickrichtung änderst du nur das gewählte Teil. Der Pfeil am Namen zeigt die Richtung. Gespiegelte Teile lassen sich einzeln anpassen. Die Richtung in den Schnitteinstellungen gilt für alle Teile.
+
+Wechsle zwischen Fertig- und Körpermaßen, um den jeweiligen Brustumfang zu sehen. Änderst du nur die Länge, bleiben beide Maße und die Zugabe erhalten. Prüfe die betroffenen Teile. Von Hand bearbeitete Konturen bleiben erhalten. Im PDF markieren gestrichelte Linien die Tabellenabschnitte. Miss von der Anschlagkante in Pfeilrichtung. Ohne Maschenprobe werden nur Zentimeter angezeigt.
+
+Unter Eigenschaften → Breite und Höhe lassen sich auch Position und Maße ändern. Korrigiere ungültige Eingaben, bevor du auf Anwenden tippst. Zeichenfläche und Datenblatt zeigen bis zu zwei Nachkommastellen. Wenn du nur die Breite änderst, bleibt die gespeicherte Höhe exakt erhalten.
+
+Bei neuen mehrteiligen Schnitten Körperreferenzen in Ebenen einschalten und Nähte unter Struktur ansehen. Bei abweichenden Versionen den Entwurf bearbeiten oder eine Kopie aktualisieren, falls verfügbar. Das Original bleibt erhalten.
+
+In der Maßübersicht die aufgenommenen Maschen mit Kantenlänge und Maschen pro 10 cm separat berechnen. Symmetrische Abnahmen vergleichen. Neue eingesetzte Ärmel verwenden die volle Schnittbreite. Vor Bestätigung Kurven vergleichen und Bewegungsweite sowie Nähte prüfen.
+
+Während der Wartung der Anprobe bleiben 2D-Schnitte, Strickschriften und Zähler verfügbar. Nahtrichtung, Körpermaße und Überschneidungen getrennt prüfen.
+
+Wähle bei einem bestätigten Freihandteil in der Maßtabelle Weiterstricken. Trage gestrickte Reihen, gemessene Länge und die neue Reihendichte ein. Prüfe die Vorschau und speichere eine Kopie. Original und Verlauf bleiben erhalten. Fehlen Reihen, ändere die Länge oder gehe einige Reihen zurück.
+
+Beim ersten Öffnen gilt die Richtung der Strickschrift. Liegt Reihe 1 unten, geht es mit + nach oben. Beim Abbrechen des Richtungswechsels bleibt der Fortschritt erhalten.
+
+Wähle beim Anlegen freies Zeichnen. Ziehe Kurven und nutze den Linienzug für gerade Kanten. Schließe die Kontur, verschiebe die Punkte und speichere in cm. Für die Berechnung der Maschen und Reihen ergänzt du später die Maschenprobe.
+
+Bei freien Entwürfen kannst du die Maschenprobe ohne Körpermaße ändern. Gib bei senkrechter Strickrichtung in der Maßtabelle die Höhe und gewaschene Reihendichte des unteren Bündchens ein. Beide Abschnitte werden getrennt gerundet. Tippe auf den Anschlag, um Varianten und Abweichungen zu vergleichen. Null bedeutet ohne Zu- oder Abnahmen weiterstricken.
+
+Prüfe im Schnittblatt bei überschnittener Schulter die vordere Hälfte von der Achsel zur Schulter und die hintere Hälfte von der Schulter zur Achsel. Länge, Richtung und Abdeckung werden getrennt geprüft. Eine verkehrte Naht wird auch bei gleicher Länge gemeldet.
+
+Bei automatisch erzeugten einteiligen Ärmeln mit überschnittener Schulter zeigt die Zeichenfläche die gefaltete Breite. Plan und Arbeitsblatt nennen auch die offene Breite für Maschenzahl und Garnbedarf. Handgezeichnete Ärmel werden wie gezeichnet berechnet.
+
 Die Gruppen heißen Zeichnen, Bearbeiten, Beschriften, Stricken, Person und Referenzen, Vorschau sowie Objekte und Anzeige. Beim Wechsel erscheint ein kurzer Hinweis. Häufiges bleibt sichtbar, Zusammengehöriges wird bei Bedarf geöffnet. Fertig, Schließen, Offen behalten und Abbrechen erscheinen nur beim Zeichnen. Text, Tips, Hinweise und Maße stehen unter Beschriften; Maschenprobe, Grenzen, Verbindungen, Diagramme und Farbmuster unter Stricken. Gitteranzeige, Einrasten und Richtungsbindung sind getrennt.
 
 Das aktive Zeichenwerkzeug bleibt hervorgehoben. Der Geometrieeintrag nennt die aktuelle Form, etwa „Geometrie: Kreis“, die auch im Menü markiert ist. Öffnen oder Schließen des Menüs wechselt das Werkzeug nicht. Langes Drücken zeigt eine kurze Erklärung. Der Konturstift erstellt bearbeitbare Teilumrisse, die geschlossen oder offen bleiben können. Der Pinsel speichert Skizzen und Handschrift; erst nach Vorschau und Bestätigung entsteht daraus ein unabhängiges Teil. Symmetrie hat eine eigene Aktivmarkierung und gilt für Konturstift und Linienzüge.
@@ -272,8 +304,16 @@ Während der Beta sind alle integrierten Strategien kostenlos: Basisweste, Drop-
 
 In Debug-Builds können gültige 3D-Vorschauen mit einem Projekt gespeichert und wiederhergestellt werden, wenn Schnitt, Körper und Simulationsbedingungen weiterhin übereinstimmen. Geänderte Eingaben erfordern eine neue Simulation; fehlgeschlagene oder unvollständige Ergebnisse überschreiben die zuletzt gespeicherte gültige Vorschau nicht.
 
+Nach einer Änderung des Simulationsverfahrens müssen ältere 3D-Vorschauen neu berechnet werden. Die 2D-Schnittteile, Maße, Maschen- und Reihenzahlen bleiben erhalten.
+
+Im Debug-Modus lassen sich Größe und Brustumfang für die Anprobe separat eingeben. Unvernähte freie Teile liegen zunächst neben der Figur. Bei der Montage lassen sich Teile einzeln platzieren oder überspringen. Beim Umplatzieren werden die Fixierungen des Teils entfernt. Äußere Lagen zeigen nur die Position. Verwende Prüffarben zum Unterscheiden der Teile. Vor dem Speichern der Gesamtvorschau müssen die Teile verbunden werden.
+
+Im freien Entwurf unter Struktur die Verbindungen öffnen. Zwei Teile oder dasselbe Teil zweimal wählen. Anfang und Ende antippen und A mit A sowie B mit B verbinden. Mit + ergänzen. Anwenden lässt sich rückgängig machen. Punkte beginnen bei 1. 2.5 liegt mittig zwischen 2 und 3. Eine kleinere Endnummer führt über die Schlusskante. Die linke untere Ecke des Aufnähers auf dem Grundteil antippen. Taschenöffnung auslassen. Längen prüfen. Anprobe nur in Debug.
+
 <a id="knitting-chart"></a>
 ## Strickdiagramme
+
+Der Name der Strickschrift steht oben im Editor. Unter Einstellungen → Name kannst du den vollständigen Namen sehen oder ändern.
 
 Kostenlose Benutzer können bis zu 5 Strickdiagramme erstellen. Nach Erreichen von 5 erfordert das Erstellen oder Importieren eines weiteren Diagramms ein Abonnement; vorhandene Diagramme können weiterhin geöffnet und bearbeitet werden. Die bestehende Mitgliedschaftsregel für große Strickleinwände bleibt unverändert.
 
@@ -342,6 +382,8 @@ Zu den Exportoptionen gehören Bilder und bearbeitbare Projektdateien; verwenden
 
 <a id="crochet-chart"></a>
 ## Häkeldiagramme
+
+Der Name der Häkelschrift steht oben im Editor. Unter Einstellungen → Name kannst du den vollständigen Namen sehen oder ändern.
 
 In Entdecken enthalten die integrierten Häkeldiagramme eine Schritt-für-Schritt-Anleitung. Öffne im Häkel-Editor die Anleitung, um die Arbeitsschritte zu lesen. Mit Zurück und Weiter wechselst du zwischen den Schritten; über Diagramm anzeigen siehst du die Symbole des aktuellen Schritts. Du kannst auch ein Symbol im Diagramm antippen, um den zugehörigen Schritt zu finden. Das Lesen der Anleitung ist unabhängig von den Projektzählern und ändert deren Werte nicht. Unter Alle Schritte kannst du die Schritte bearbeiten. Tippe oder ziehe beim Bearbeiten, um Diagrammelemente auszuwählen, und wähle anschließend Verknüpfung abschließen. Vorhandene Notizen in älteren Diagrammen bleiben lesbar. Wenn Maschen und Anordnung eines bereits gespeicherten integrierten Diagramms dem Original entsprechen, werden beim Öffnen der Anleitung auch dessen Schritte geladen.
 
