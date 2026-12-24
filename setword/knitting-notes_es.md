@@ -76,7 +76,7 @@ Toca **Páginas** para abrir el panel de miniaturas:
 - Toque `...` en la miniatura seleccionada para agregar, editar o eliminar una etiqueta.
 - Cada página puede tener una etiqueta.
 
-Los usuarios gratuitos pueden crear hasta tres etiquetas de página. Las etiquetas existentes aún se pueden editar o eliminar.
+Los usuarios gratuitos pueden crear hasta dos etiquetas de página. Las etiquetas existentes aún se pueden editar o eliminar.
 
 ## Agregar componentes de página
 
@@ -180,7 +180,7 @@ Cada proyecto de Notas de tejido contiene al menos un contador.
 
 Cada página de contador horizontal muestra hasta tres contadores. Desliza horizontalmente cuando haya más de tres; Aparece un indicador de página en la parte superior. Utilice el botón superior derecho para cambiar entre altura completa y compacta.
 
-Los usuarios gratuitos pueden utilizar hasta tres contadores.
+Los usuarios gratuitos pueden utilizar hasta dos contadores.
 
 En las notas, abre el menú de un contador o mantenlo pulsado y elige Vincular con Apple Watch. Un icono marca el contador vinculado. El menú del reloj arriba a la derecha permite cambiar el destino. El reloj controla solo el contador elegido. Puedes pasar páginas, ocultar el panel o cambiar de app y seguir contando mientras haya conexión. Salir del lector pausa la colaboración. Vuelve a la misma nota para reanudarla. Puedes sumar o restar varias veces seguidas en Apple Watch. Los valores predecibles se muestran al instante y debajo aparece el número de acciones pendientes. El iPhone guarda y confirma las acciones en orden. Si se necesita confirmar en el iPhone, las acciones se pausan hasta que confirmes. Revisa las acciones sin confirmar si cambias de destino o de configuración.
 

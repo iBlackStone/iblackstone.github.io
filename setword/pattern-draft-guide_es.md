@@ -11,7 +11,11 @@ hide_page_title: true
 <a id="create"></a>
 ## Crear
 
-Patrones incluye creación, archivos, registros, plantillas, ajustes, muestras y personas. Elige dos agujas o ganchillo y después dibujo libre, patrón base corporal, estrategia o plantilla. Dibujo libre abre una cuadrícula vacía sin exigir persona ni tensión. Todos los métodos llevan al mismo lienzo. Se mantienen vínculos con proyectos y carpetas. Mantén pulsado un registro para borrarlo tras confirmación.
+Patrones incluye creación, archivos, registros, plantillas, ajustes, muestras y personas. En Inicio, abre Patrones → Nuevo patrón y elige dibujo libre, patrón base corporal, estrategia o plantilla. Dibujo libre abre una cuadrícula vacía sin exigir persona ni tensión. Todos los métodos llevan al mismo lienzo. Se mantienen vínculos con proyectos y carpetas. Mantén pulsado un registro para borrarlo tras confirmación.
+
+Si el contorno se cruza, pulsa **Localizar** y mueve un nodo cerca del círculo amarillo. Comprueba los extremos antes de unirlos. Al editar nodos, toca A, **Medir A–B** y B en la misma pieza. Ajusta la distancia horizontal o vertical según las flechas. Solo se mueve B. Pulsa **Terminar**.
+
+Toca un borde en cada pieza o sus dos extremos en orden. Comprueba las flechas A → B y la diferencia de longitud. Usa **Editar coordenadas** para precisar los tramos.
 
 <a id="canvas"></a>
 ## Lienzo
@@ -36,7 +40,7 @@ En patrones nuevos de varias piezas activa las referencias en Capas y mira las c
 
 En las medidas calcula la recogida por separado con el borde medido y los puntos por 10 cm. Compara menguados simétricos. Las nuevas mangas montadas usan el ancho desplegado. Compara las curvas antes de confirmar y revisa la holgura y las costuras.
 
-Durante el mantenimiento de la prueba puedes editar patrones 2D, crear gráficos y usar contadores. Revisa por separado las costuras, las medidas y los cruces.
+Si falla la comprobación 3D, puedes seguir editando el patrón, creando gráficos y usando contadores.
 
 En una pieza de dibujo libre confirmada, elige Continuar tejiendo en la tabla de medidas. Introduce las vueltas tejidas, el largo medido y la densidad para el resto. Revisa y guarda una copia. Se conservan el original y el historial. Si faltan vueltas, ajusta el largo o vuelve atrás.
 
@@ -87,6 +91,8 @@ Persona y referencias permite elegir medidas, imágenes y copias independientes 
 <a id="membership"></a>
 ## Versión gratuita y membresía.
 
+La versión gratuita permite conservar un patrón a la vez. Los borradores vacíos no cuentan. Para crear un segundo patrón se necesita una membresía. Puedes seguir abriendo, editando, guardando y eliminando los patrones existentes.
+
 Durante la beta, las estrategias integradas son gratuitas: chaleco básico, jersey de hombro caído y pieza en blanco. Las estrategias candidatas (raglán, chaqueta, canesú redondo/cuadrado, manga montada, bies) están ocultas; los proyectos existentes se abren, pero no se crean desde el catálogo. Las estrategias locales/importadas se pueden desbloquear individualmente sin membresía, o usar con una membresía activa; las plantillas y las herramientas de autor siguen siendo para miembros. La preparación es gratuita; crear gráficos y contadores comprueba la suscripción. Exportar la imagen y el PDF de ficha técnica es gratis. Los ajustes múltiples y la importación/exportación de paquetes siguen siendo para miembros.
 
 
@@ -110,9 +116,11 @@ Vista previa → Comparar con patrón base parte de la pieza actual. Elige delan
 <a id="try-on-3d"></a>
 ## Muestras 3D y simulación con material de referencia
 
-En la versión pública, al tocar la muestra 3D del editor de patrones aparece un aviso de mantenimiento. Los pasos de 3D que siguen se aplican a las versiones Debug.
+Abre la muestra 3D en Vista previa. Cuando las piezas unidas superen las comprobaciones de montaje, caída e intersecciones, podrás girar y ampliar la vista estática. Ciérrala para detener el cálculo. La forma mostrada no garantiza el ajuste.
 
-Abre Vista previa → Muestra 3D o el espacio 3D: Persona, Montaje, Caída, Visualización, Cámara y Ajustar. Siguen disponibles todos los patrones base del cuerpo, las comparaciones de dimensiones 2D y las comprobaciones de conexiones. El cuerpo usa una instantánea guardada de las medidas; elige una plantilla neutra, femenina, masculina o infantil en la ficha de persona. La plantilla estima las formas ausentes. La distancia entre puntos del hombro sirve para colocar; las longitudes superficiales no adaptadas conservan sus notas. Cambiar de persona no modifica las piezas.
+Abre Vista previa → Prueba 3D. No se exportan imágenes sin verificar. Si las longitudes difieren, la simulación se pausa. Revisa las uniones en Montaje. Cuando aparezca «Ajustar uniones», podrás ver cómo se acortan los laterales y se profundizan las sisas. Pulsa Aplicar para cambiar las costuras. Puedes deshacerlo. Se siguen comprobando las colisiones y deformaciones. Si solo coses parte de un borde, repite la prueba después de mover los extremos de la costura. Comprueba que las piezas no se atraviesen ni se estiren demasiado en las esquinas. Espera a que el tejido se estabilice y supere las comprobaciones antes de valorar el resultado. Las piezas pueden superponerse brevemente al caer.
+
+Abre Vista previa → Prueba 3D: Persona, Montaje, Caída, Visualización, Cámara y Ajustar. Siguen disponibles todos los patrones base del cuerpo, las comparaciones de dimensiones 2D y las comprobaciones de conexiones. El cuerpo usa una instantánea guardada de las medidas; elige una plantilla neutra, femenina, masculina o infantil en la ficha de persona. La plantilla estima las formas ausentes. La distancia entre puntos del hombro sirve para colocar; las longitudes superficiales no adaptadas conservan sus notas. Cambiar de persona no modifica las piezas.
 
 Basta una pieza cerrada válida, sin muestra de tensión, roles ni costuras previas. En Montaje → Colocación y fijación de piezas, selecciona una pieza, ponla delante del pecho, detrás de la espalda o sobre un hombro y arrástrala con un dedo; dos dedos controlan la vista. Fija dos puntos superiores, añade o quita fijaciones tocando, gira 90° o restablece. Para un chaleco básico, confirma cuatro uniones de hombros y costados, dejando abiertos cuello, sisas y bajo.
 
@@ -128,9 +136,11 @@ Las vistas previas 3D válidas se pueden guardar con el proyecto y restaurar si 
 
 Tras actualizar el algoritmo de simulación, vuelve a calcular las vistas previas 3D anteriores. Se conservan las piezas en 2D, las medidas y las cantidades de puntos y vueltas.
 
-En modo Debug, introduce la estatura y el contorno de pecho para la prueba en el menú de persona. Las piezas libres sin coser aparecen a ambos lados del maniquí. En el montaje, coloca las piezas una a una u omítelas. Al recolocar una pieza se quitan sus alfileres. Las capas exteriores solo indican la posición. Usa los colores de comprobación para distinguir las piezas y únelas antes de guardar la vista previa de la prenda completa.
+Introduce la estatura y el contorno de pecho para la prueba en el menú de persona. Las piezas libres sin coser aparecen a ambos lados del maniquí. En el montaje, coloca las piezas una a una u omítelas. Al recolocar una pieza se quitan sus alfileres. Las capas exteriores solo indican la posición. Usa los colores de comprobación para distinguir las piezas y únelas antes de guardar la vista previa de la prenda completa.
 
-En el dibujo libre abre las uniones en Estructura. Elige dos piezas o la misma dos veces. Toca inicio y final en ambas y une A con A y B con B. Añade con +. Puedes deshacer después de aplicar. Los puntos empiezan en 1. Usa 2.5 a mitad entre 2 y 3. Un número final menor cruza el borde de cierre. Toca en la base la esquina inferior izquierda del aplique. Excluye la boca del bolsillo. Revisa las longitudes. Prueba solo en Debug.
+En el dibujo libre abre las uniones en Estructura. Elige dos piezas o la misma dos veces. Toca inicio y final en ambas y une A con A y B con B. Añade con +. Puedes deshacer después de aplicar. Los puntos empiezan en 1. Usa 2.5 a mitad entre 2 y 3. Un número final menor cruza el borde de cierre. Toca en la base la esquina inferior izquierda del aplique. Excluye la boca del bolsillo. Revisa las longitudes.
+
+La comprobación de montaje de la ficha del patrón muestra el número de línea y la diferencia de longitud de cada costura desigual. En las uniones, toca «Siguiente» para revisar los pares resaltados. El patrón se conserva y el exceso de longitud no se considera automáticamente holgura de montaje.
 
 <a id="piece-colorwork"></a>
 ## Jacquard de pieza

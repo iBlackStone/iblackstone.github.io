@@ -11,7 +11,11 @@ Hide_page_title: wahr
 <a id="create"></a>
 ## Schaffen
 
-Schnittmuster umfasst neue Entwürfe, Dateien, Einträge, Vorlagen, Voreinstellungen, Maschenproben und Personen. Nach Stricken oder Häkeln folgen freies Zeichnen, Körpergrundschnitt, Strategie oder Vorlage. Freies Zeichnen öffnet sofort ein leeres Raster; Person und Maschenprobe sind optional. Alle Wege führen zur gleichen Zeichenfläche. Projekt- und Ordnerverknüpfungen bleiben erhalten. Einträge lassen sich nach langem Drücken mit Bestätigung löschen.
+Schnittmuster umfasst neue Entwürfe, Dateien, Einträge, Vorlagen, Voreinstellungen, Maschenproben und Personen. Wähle auf der Startseite unter Schnittmuster → Neues Muster freies Zeichnen, Körpergrundschnitt, Strategie oder Vorlage. Freies Zeichnen öffnet sofort ein leeres Raster; Person und Maschenprobe sind optional. Alle Wege führen zur gleichen Zeichenfläche. Projekt- und Ordnerverknüpfungen bleiben erhalten. Einträge lassen sich nach langem Drücken mit Bestätigung löschen.
+
+Kreuzt sich die Kontur, tippe auf **Stelle zeigen** und verschiebe einen Punkt am gelben Kreis. Prüfe offene Enden vor dem Verbinden. Tippe im Punktmodus auf A, **A–B messen** und B am selben Teil. Gib den waagerechten oder senkrechten Abstand in Pfeilrichtung ein. Nur B bewegt sich. Tippe auf **Messung beenden**.
+
+Tippe pro Teil auf eine Kante oder nacheinander auf beide Endpunkte. Prüfe die Pfeile A → B und den Längenunterschied. Mit **Koordinaten ändern** legst du Teilstrecken genau fest.
 
 <a id="canvas"></a>
 ## Leinwand
@@ -36,7 +40,7 @@ Bei neuen mehrteiligen Schnitten Körperreferenzen in Ebenen einschalten und Nä
 
 In der Maßübersicht die aufgenommenen Maschen mit Kantenlänge und Maschen pro 10 cm separat berechnen. Symmetrische Abnahmen vergleichen. Neue eingesetzte Ärmel verwenden die volle Schnittbreite. Vor Bestätigung Kurven vergleichen und Bewegungsweite sowie Nähte prüfen.
 
-Während der Wartung der Anprobe bleiben 2D-Schnitte, Strickschriften und Zähler verfügbar. Nahtrichtung, Körpermaße und Überschneidungen getrennt prüfen.
+Auch bei fehlgeschlagener 3D-Prüfung kannst du Schnitte bearbeiten, Strickschriften erstellen und Zähler nutzen.
 
 Wähle bei einem bestätigten Freihandteil in der Maßtabelle Weiterstricken. Trage gestrickte Reihen, gemessene Länge und die neue Reihendichte ein. Prüfe die Vorschau und speichere eine Kopie. Original und Verlauf bleiben erhalten. Fehlen Reihen, ändere die Länge oder gehe einige Reihen zurück.
 
@@ -87,6 +91,8 @@ Person und Referenzen bietet Maße, Bilder und unabhängige Grundschnittkopien. 
 <a id="membership"></a>
 ## Kostenlose Version und Mitgliedschaft
 
+In der kostenlosen Version können Sie ein Schnittmuster aufbewahren. Leere Entwürfe zählen nicht. Für ein zweites Schnittmuster benötigen Sie eine Mitgliedschaft. Bestehende Schnittmuster können Sie weiterhin öffnen, bearbeiten, speichern und löschen.
+
 Während der Beta sind alle integrierten Strategien kostenlos: Basisweste, Drop-Shoulder-Pullover und leeres Schnittteil. Kandidatenstrategien (Raglan, Cardigan, Rund-/Eckpasse, eingesetzter Ärmel, Bias) sind vorübergehend ausgeblendet; bestehende Projekte bleiben offen, können aber nicht aus dem Katalog neu erstellt werden. Lokale/importierte Strategien können ohne Mitgliedschaft einzeln freigeschaltet oder mit einer aktiven Mitgliedschaft genutzt werden; eigene Vorlagen und Autorenwerkzeuge bleiben Mitgliedsfunktionen. Die Vorbereitung ist kostenlos; beim Erstellen von Schriften und Zählern wird die Mitgliedschaft geprüft. Designbild- und Tech-Pack-PDF-Export sind kostenlos. Mehrere Voreinstellungen sowie Paketimport/-export bleiben Mitgliedsfunktionen.
 
 
@@ -110,9 +116,11 @@ Vorschau → Mit Grundschnitt vergleichen beginnt beim aktuellen Teil. Vorder-/R
 <a id="try-on-3d"></a>
 ## 3D-Muster und Simulation mit Referenzmaterial
 
-In der veröffentlichten Version zeigt die Schaltfläche für das 3D-Muster im Schnitteditor einen Wartungshinweis an. Die folgenden 3D-Schritte gelten für Debug-Builds.
+Öffne das 3D-Muster in der Vorschau. Nach erfolgreicher Prüfung von Nähten, Fall und Überschneidungen kannst du das statische Ergebnis drehen und zoomen. Schließen stoppt die Berechnung. Die Ansicht zeigt die Form und erlaubt keine sichere Aussage zur Passform.
 
-Öffne Vorschau → 3D-Muster oder den 3D-Arbeitsbereich mit Person, Zusammenbau, Stofffall, Anzeige, Kamera und Anpassen. Alle Körpergrundschnitte, 2D-Maßvergleiche und Verbindungsprüfungen bleiben verfügbar. Der Körper nutzt einen gespeicherten Stand der Messwerte. Wähle in den Personendaten eine neutrale, weibliche, männliche oder Kinder-Vorlage. Fehlende Formen werden daraus geschätzt. Der Schulterpunktabstand dient als Positionierungshilfe; nicht angepasste Oberflächenlängen bleiben erläutert. Ein Personenwechsel verändert die Strickteile nicht.
+Öffne Vorschau → Anprobe. Ungeprüfte Bilder sind vom Export ausgeschlossen. Bei abweichenden Nahtlängen pausiert die Simulation. Prüfe die Verbindungen im Zusammenbau. Mit „Nahtpunkte“ kannst du gegebenenfalls kürzere Seitennähte und tiefere Armlöcher vorab prüfen. Erst Anwenden ändert die Nähte. Die Änderung lässt sich rückgängig machen. Kollisionen und Verformungen werden weiterhin geprüft. Wenn du nur einen Teil einer Kante vernähst, starte die Anprobe nach dem Verschieben der Nahtendpunkte erneut. Prüfe an den Ecken, ob sich die Stofflagen durchdringen oder zu stark dehnen. Beurteile das Ergebnis erst, wenn der Stoff zur Ruhe gekommen ist und alle Prüfungen bestanden sind. Beim Fallen können sich Teile kurz überlappen.
+
+Öffne Vorschau → Anprobe mit Person, Zusammenbau, Stofffall, Anzeige, Kamera und Anpassen. Alle Körpergrundschnitte, 2D-Maßvergleiche und Verbindungsprüfungen bleiben verfügbar. Der Körper nutzt einen gespeicherten Stand der Messwerte. Wähle in den Personendaten eine neutrale, weibliche, männliche oder Kinder-Vorlage. Fehlende Formen werden daraus geschätzt. Der Schulterpunktabstand dient als Positionierungshilfe; nicht angepasste Oberflächenlängen bleiben erläutert. Ein Personenwechsel verändert die Strickteile nicht.
 
 Ein gültiges geschlossenes Strickteil genügt, auch ohne Maschenprobe, zugewiesene Rollen oder Nähte. Wähle unter Zusammenbau → Strickteile platzieren und fixieren ein Teil, lege es vor die Brust, hinter den Rücken oder über eine Schulter und ziehe mit einem Finger; zwei Finger steuern die Ansicht. Fixiere zwei obere Randpunkte, setze oder löse Fixierungen durch Tippen, drehe um 90° oder setze zurück. Bestätige bei einer einfachen Weste vier Schulter- und Seitenverbindungen; Hals-, Armausschnitte und Saum bleiben offen.
 
@@ -128,9 +136,11 @@ Gültige 3D-Vorschauen können mit einem Projekt gespeichert und wiederhergestel
 
 Nach einer Änderung des Simulationsverfahrens müssen ältere 3D-Vorschauen neu berechnet werden. Die 2D-Schnittteile, Maße, Maschen- und Reihenzahlen bleiben erhalten.
 
-Im Debug-Modus lassen sich Größe und Brustumfang für die Anprobe separat eingeben. Unvernähte freie Teile liegen zunächst neben der Figur. Bei der Montage lassen sich Teile einzeln platzieren oder überspringen. Beim Umplatzieren werden die Fixierungen des Teils entfernt. Äußere Lagen zeigen nur die Position. Verwende Prüffarben zum Unterscheiden der Teile. Vor dem Speichern der Gesamtvorschau müssen die Teile verbunden werden.
+Größe und Brustumfang lassen sich für die Anprobe separat eingeben. Unvernähte freie Teile liegen zunächst neben der Figur. Bei der Montage lassen sich Teile einzeln platzieren oder überspringen. Beim Umplatzieren werden die Fixierungen des Teils entfernt. Äußere Lagen zeigen nur die Position. Verwende Prüffarben zum Unterscheiden der Teile. Vor dem Speichern der Gesamtvorschau müssen die Teile verbunden werden.
 
-Im freien Entwurf unter Struktur die Verbindungen öffnen. Zwei Teile oder dasselbe Teil zweimal wählen. Anfang und Ende antippen und A mit A sowie B mit B verbinden. Mit + ergänzen. Anwenden lässt sich rückgängig machen. Punkte beginnen bei 1. 2.5 liegt mittig zwischen 2 und 3. Eine kleinere Endnummer führt über die Schlusskante. Die linke untere Ecke des Aufnähers auf dem Grundteil antippen. Taschenöffnung auslassen. Längen prüfen. Anprobe nur in Debug.
+Im freien Entwurf unter Struktur die Verbindungen öffnen. Zwei Teile oder dasselbe Teil zweimal wählen. Anfang und Ende antippen und A mit A sowie B mit B verbinden. Mit + ergänzen. Anwenden lässt sich rückgängig machen. Punkte beginnen bei 1. 2.5 liegt mittig zwischen 2 und 3. Eine kleinere Endnummer führt über die Schlusskante. Die linke untere Ecke des Aufnähers auf dem Grundteil antippen. Taschenöffnung auslassen. Längen prüfen.
+
+Die Montageprüfung auf dem Schnittblatt zeigt die Zeilennummer und die Längendifferenz jeder abweichenden Naht. Tippe bei den Verbindungen auf „Weiter“, um die markierten Kantenpaare zu prüfen. Der Schnitt bleibt unverändert. Mehrlänge wird nicht automatisch als Einhalteweite gewertet.
 
 <a id="piece-colorwork"></a>
 ## Farbmuster im Teil

@@ -262,7 +262,7 @@ For new multi-piece patterns, enable body references in Layers and view seams in
 
 In the stitch plan’s measurement ledger, estimate neckband pick-ups separately from the measured edge and stitches per 10 cm. Compare alternatives for repeated symmetric neckline decreases. New set-in sleeves use the full panel width. Compare cap and armhole lengths before confirming, then check ease and seams manually.
 
-During try-on maintenance you can still edit 2D patterns, create charts and use counters. Check seam direction, body measurements and fabric intersections separately.
+If 3D preview checks fail, you can still edit the pattern, create charts and use counters.
 
 For a confirmed freehand piece, choose Continue knitting in the measurement ledger. Enter rows worked, measured length and remaining row gauge, then preview and save a copy. The original and logs stay intact. If rows are missing, adjust the length or go back to an earlier row.
 
@@ -294,28 +294,32 @@ Person & References selects measurements, reference images or independent copies
 
 Preview → Compare with Body Block starts from the current piece. Choose a front/back block and a full or half piece. Mark its centerline and corresponding chest/waist level, then align at a chosen level and lock the reference at 1:1. One finger moves only the unlocked reference; two fingers navigate. Mark same-side neck/shoulder, shoulder tip, neck center, underarm and hem as needed. Results use actual outlines for widths, planar side differences and shoulder/neck/vertical measurements. Missing marks or multiple intervals do not produce a single width. Tap a result to highlight it. Confirm to save evidence and placement, then edit the piece and resume comparison; Back cancels changes. Rule-derived blocks may include estimates. Differences are not whole-garment ease, body clearance, pressure or a fit verdict.
 
-In the release build, tapping the pattern editor’s 3D sample opens a maintenance notice.
+Open the 3D sample in Preview. Once joined pieces pass assembly, drape and intersection checks, rotate and zoom the static preview. Close it at any time to stop the calculation. Use it to inspect shape only. It cannot predict fit.
 
-In Debug builds, you can place and pin valid closed panels in 3D, choose a reference knit material, then start, pause or resume gravity draping; a single-panel sample needs no seams. Body and material estimates support observing shape and drape without precise fit or pressure conclusions. Update after editing the 2D outline, and save an image only from a current, valid completed result.
+Open Preview → Live try-on to watch the fabric drape. Unverified frames cannot be exported. If lengths differ, the simulation pauses. Under Assembly → Edit connections, Adjust joins can preview shorter side seams and deeper armholes when available. Apply to change the seams or undo to restore them. Collision and distortion checks still apply. If you join only part of an edge, run the try-on again after moving the seam endpoints. Check the corners for intersecting fabric or excessive stretch. Wait until the fabric settles and passes the checks before judging the result. Panels may briefly overlap as they fall.
+
+You can place and pin valid closed panels in 3D, choose a reference knit material, then start, pause or resume gravity draping; a single-panel sample needs no seams. Body and material estimates support observing shape and drape without precise fit or pressure conclusions. Update after editing the 2D outline, and save an image only from a current, valid completed result.
 
 More → Export Design independently controls grids and expanded, numbered or hidden Tips. Saves retain open paths, annotations, stacking and paper. Each document restores its viewport, tool, selection and confirmed comparison without replaying commands or restoring Undo history. Pattern Records and Files share the latest successfully saved full-design preview, independent of the last zoomed or blank viewport. Readable older documents retain identity, geometry, notes and plans; unknown data is not overwritten with a blank project.
 
 Built-in strategies are free during Beta: Basic Vest, Basic Drop-Shoulder Pullover and Blank Custom Piece. Candidate strategies (raglan, cardigan, round/square yoke, fitted set-in and bias) are temporarily hidden; existing projects still open but cannot be created from the catalog. Local/imported strategies can be unlocked individually without membership, or used with an active membership; My Templates and authoring tools still require membership. Generation Prep is free; formal charts and counters check membership. Design-image and tech-pack PDF exports are free. Multiple presets and strategy-package import/export remain membership features.
 
-In Debug builds, valid 3D previews can be saved with a project and restored when the pattern, body and simulation conditions still match. Input changes require a new simulation; failed or unfinished results do not overwrite the last saved valid preview.
+Valid 3D previews can be saved with a project and restored when the pattern, body and simulation conditions still match. Input changes require a new simulation; failed or unfinished results do not overwrite the last saved valid preview.
 
 After a simulation algorithm update, recalculate older 3D previews. Your 2D pieces, measurements, stitch counts and row counts stay unchanged.
 
-In Debug, enter height and chest for try-on separately in the person menu. Unsewn freehand panels start beside the mannequin. In assembly, choose Place panels one by one. Skip panels to keep their positions. Repositioning clears the pins on that panel. Outer layers indicate placement only. Use diagnostic colors to tell panels apart. Add joins before saving a complete garment preview.
+Enter height and chest for try-on separately in the person menu. Unsewn freehand panels start beside the mannequin. In assembly, choose Place panels one by one. Skip panels to keep their positions. Repositioning clears the pins on that panel. Outer layers indicate placement only. Use diagnostic colors to tell panels apart. Add joins before saving a complete garment preview.
 
-In a free draft, open Structure → Knitting connections. Choose two panels or the same one twice. Tap a start and end on each. Match A to A and B to B. Add another seam with +. Apply supports undo. Points start at 1. Use 2.5 for halfway from point 2 to 3. A lower end number crosses the closing edge. For a patch, tap its lower left corner on the base. Only selected edges are sewn, so leave the pocket mouth out. Check mismatched lengths. Try-on remains in Debug.
+In a free draft, open Structure → Knitting connections. Choose two panels or the same one twice. Tap a start and end on each. Match A to A and B to B. Add another seam with +. Apply supports undo. Points start at 1. Use 2.5 for halfway from point 2 to 3. A lower end number crosses the closing edge. For a patch, tap its lower left corner on the base. Only selected edges are sewn, so leave the pocket mouth out. Check mismatched lengths.
+
+The assembly check on the pattern sheet lists each mismatched seam by line number and length difference. In Knitting connections, tap Next to inspect each highlighted pair. This leaves the pattern unchanged and does not automatically treat extra length as ease.
 
 <a id="knitting-chart"></a>
 ## Knitting charts
 
 The chart name appears at the top of the editor. To see the full name or rename the chart, open Settings → Name.
 
-Free users can create up to 5 knitting charts. After reaching 5, creating or importing another chart requires a subscription; existing charts remain available to open and edit. The existing membership rule for large knitting canvases is unchanged.
+Free users can create up to 2 knitting charts. After reaching 2, creating or importing another chart requires a subscription; existing charts remain available to open and edit. The existing membership rule for large knitting canvases is unchanged.
 
 The knitting chart editor stores colors and stitch symbols in grid cells. It is suitable for stitch charts, stranded colorwork, cross-stitch, and pixel art.
 
@@ -387,7 +391,7 @@ The chart name appears at the top of the editor. To see the full name or rename 
 
 Built-in crochet charts in Discover come with step-by-step instructions. In the crochet editor, open Instructions to read the pattern. Use Previous and Next to move between steps, or select Locate chart to see the symbols for the current step. You can also tap a chart symbol to find its related step. Reading instructions is separate from the project counters and never changes their counts. Open All steps to edit the steps. In a step, choose Link chart elements, then tap or drag to select chart elements, then choose Finish linking. Existing project notes in older charts remain readable. When a saved built-in chart still matches the original stitches and layout, opening Instructions also loads its built-in steps.
 
-Free users can create up to 5 crochet charts. After reaching 5, creating or importing another chart requires a subscription, while existing charts remain available to open and edit.
+Free users can create up to 2 crochet charts. After reaching 2, creating or importing another chart requires a subscription, while existing charts remain available to open and edit.
 
 The crochet editor uses a free canvas and is not restricted to the knitting grid.
 
@@ -495,11 +499,16 @@ A complete project package is not a replacement for a full-library backup, and a
 <a id="membership"></a>
 ## Membership
 
-Basic browsing and access to existing content remain available where possible. Batch transfer, complete project packages, higher creation allowances, and some professional editing actions require membership. The message shown at the point of use is the current source of truth.
+You can browse existing content for free. Membership unlocks batch exports, complete project packages, higher limits and advanced editing tools. Check the prompt for details about each feature.
 
-New users can receive a 7-day full-access trial when they first create a project. It does not auto-charge and returns to the free version when it ends.
+- **Start your trial.** If eligible, your 7-day full-access trial starts automatically the first time you open Home. Tap Start trial to continue. You return to the free plan without an automatic charge.
+- 1 project, 1 pattern, 1 knitting note and 10 yarn records. Up to 2 knitting charts and 2 crochet charts. Knitting grids up to 16 × 16. Starter samples don’t count.
+- The free plan includes one pattern at a time. Empty drafts don’t count. You need membership to create a second pattern. You can still open, edit, save and delete existing patterns.
+- **Use a member feature.** Tap a locked feature to start the trial if eligible or view plans. If you dismiss the offer, tap the feature again to reopen it. Some actions resume automatically once your trial or purchase takes effect.
+- **Compare plans.** Membership & Purchases compares free and member features. The annual plan is billed yearly. Its monthly equivalent is shown for comparison only. You can also pay monthly or buy lifetime access once.
+- **Review your trial.** Return to the workspace during the last two days of your trial and after it ends to see which editors you opened on this device during the trial.
 
-After changing devices or reinstalling the app, open the membership page in Settings and use Restore Purchases.
+After switching devices or reinstalling the app, open Membership & Purchases in Settings and tap Restore Purchases.
 
 <a id="settings-help"></a>
 ## Settings and help
@@ -549,7 +558,11 @@ Press and hold within a group, then drag to reorder. Changes save automatically 
 
 ## Pattern strategies and complete pullovers
 
-Pattern Design includes New Pattern, files, records, templates, presets, gauges and people. Choose knitting or crochet, then Free Draw, Body Block, Strategy or Template. Free Draw opens an empty grid immediately; a person, strategy and gauge are optional. Every starting method leads to the same editable canvas. Files retain project and folder links. Touch and hold a library record to delete it with confirmation.
+Pattern Design includes New Pattern, files, records, templates, presets, gauges and people. On Home, open Pattern Design → New Pattern and choose Free Draw, Body Block, Strategy or Template. Free Draw opens an empty grid immediately; a person, strategy and gauge are optional. Every starting method leads to the same editable canvas. Files retain project and folder links. Touch and hold a library record to delete it with confirmation.
+
+If the outline crosses itself, tap **Locate & fix** and move a node near the yellow ring. Check open ends before joining them. While editing nodes, tap A, choose **Measure A–B**, then tap B on the same piece. Set the horizontal or vertical distance in the direction shown. Only B moves. Tap **End measure** to finish.
+
+To join pieces, tap an edge on each piece or pick its endpoints in order. Check the A → B arrows and length difference. Use **Edit coordinates** for precise sections.
 
 “My Pattern Strategies” creates restricted copies of built-ins. You can change the name, version, dimensions, and compatible round/V-neck component, then import or export `.linepatternstrategy` packages. Packages cannot run scripts or network code and are validated for size, schema, knowledge version, construction graph, and registered factory. Existing projects retain their creation snapshot; strategy upgrades create a copy instead of overwriting the original. CloudKit sharing is not included in this release.
 

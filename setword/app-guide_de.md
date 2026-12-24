@@ -262,7 +262,7 @@ Bei neuen mehrteiligen Schnitten Körperreferenzen in Ebenen einschalten und Nä
 
 In der Maßübersicht die aufgenommenen Maschen mit Kantenlänge und Maschen pro 10 cm separat berechnen. Symmetrische Abnahmen vergleichen. Neue eingesetzte Ärmel verwenden die volle Schnittbreite. Vor Bestätigung Kurven vergleichen und Bewegungsweite sowie Nähte prüfen.
 
-Während der Wartung der Anprobe bleiben 2D-Schnitte, Strickschriften und Zähler verfügbar. Nahtrichtung, Körpermaße und Überschneidungen getrennt prüfen.
+Auch bei fehlgeschlagener 3D-Prüfung kannst du Schnitte bearbeiten, Strickschriften erstellen und Zähler nutzen.
 
 Wähle bei einem bestätigten Freihandteil in der Maßtabelle Weiterstricken. Trage gestrickte Reihen, gemessene Länge und die neue Reihendichte ein. Prüfe die Vorschau und speichere eine Kopie. Original und Verlauf bleiben erhalten. Fehlen Reihen, ändere die Länge oder gehe einige Reihen zurück.
 
@@ -294,28 +294,32 @@ Person und Referenzen bietet Maße, Bilder und unabhängige Grundschnittkopien. 
 
 Vorschau → Mit Grundschnitt vergleichen beginnt beim aktuellen Teil. Vorder-/Rückenteil und Ganz-/Halbteil wählen. Mittellinie und zugehörige Brust-/Taillenhöhe markieren, 1:1 ausrichten und Referenz sperren. Ein Finger bewegt nur die entsperrte Referenz, zwei navigieren. Gleichseitigen Hals-/Schulterpunkt, Schulterende, Halsmitte, Achsel und Saum für reale Konturbreiten, seitliche Unterschiede und Abstände markieren. Mehrere Intervalle oder fehlende Marken liefern keine einzelne Breite. Ergebnisse antippen zum Hervorheben; Bestätigen speichert Grundlagen und Position, danach ändern und erneut vergleichen. Zurück verwirft Änderungen. Regelbasierte Schnitte können Schätzwerte enthalten; Abweichungen sind keine Gesamtzugabe, Körperabstände, Druck- oder Passformbewertung.
 
-In der veröffentlichten Version zeigt die Schaltfläche für das 3D-Muster im Schnitteditor einen Wartungshinweis an.
+Öffne das 3D-Muster in der Vorschau. Nach erfolgreicher Prüfung von Nähten, Fall und Überschneidungen kannst du das statische Ergebnis drehen und zoomen. Schließen stoppt die Berechnung. Die Ansicht zeigt die Form und erlaubt keine sichere Aussage zur Passform.
 
-In Debug-Builds kannst du gültige geschlossene Strickteile in 3D platzieren und fixieren. Wähle dann ein Referenz-Strickmaterial und starte, pausiere oder setze den schwerkraftbedingten Stofffall fort. Ein einzelnes Teil benötigt keine Nähte. Körper und Material enthalten Schätzungen: Das Ergebnis zeigt Form und Stofffall ohne präzise Aussagen zu Passform oder Druck. Aktualisiere nach Änderungen der 2D-Kontur und speichere Bilder nur aus einem aktuellen, gültigen, abgeschlossenen Ergebnis.
+Öffne Vorschau → Anprobe. Ungeprüfte Bilder sind vom Export ausgeschlossen. Bei abweichenden Nahtlängen pausiert die Simulation. Prüfe die Verbindungen im Zusammenbau. Mit „Nahtpunkte“ kannst du gegebenenfalls kürzere Seitennähte und tiefere Armlöcher vorab prüfen. Erst Anwenden ändert die Nähte. Die Änderung lässt sich rückgängig machen. Kollisionen und Verformungen werden weiterhin geprüft. Wenn du nur einen Teil einer Kante vernähst, starte die Anprobe nach dem Verschieben der Nahtendpunkte erneut. Prüfe an den Ecken, ob sich die Stofflagen durchdringen oder zu stark dehnen. Beurteile das Ergebnis erst, wenn der Stoff zur Ruhe gekommen ist und alle Prüfungen bestanden sind. Beim Fallen können sich Teile kurz überlappen.
+
+Du kannst gültige geschlossene Strickteile in 3D platzieren und fixieren. Wähle dann ein Referenz-Strickmaterial und starte, pausiere oder setze den schwerkraftbedingten Stofffall fort. Ein einzelnes Teil benötigt keine Nähte. Körper und Material enthalten Schätzungen: Das Ergebnis zeigt Form und Stofffall ohne präzise Aussagen zu Passform oder Druck. Aktualisiere nach Änderungen der 2D-Kontur und speichere Bilder nur aus einem aktuellen, gültigen, abgeschlossenen Ergebnis.
 
 Export stellt Gitter und ausgeklappte, nummerierte oder verborgene Tips separat ein. Speichern erhält offene Pfade, Beschriftungen, Reihenfolge und Papier. Jedes Dokument stellt Ansicht, Werkzeug, Auswahl und bestätigten Vergleich wieder her, ohne Befehle oder Rückgängig-Verlauf zu wiederholen. Schnitt- und Dateiliste teilen die zuletzt erfolgreich gespeicherte Gesamtvorschau, unabhängig vom letzten Zoom oder Leerbereich. Lesbare Altdaten bleiben erhalten; Unbekanntes wird nicht leer überschrieben.
 
 Während der Beta sind alle integrierten Strategien kostenlos: Basisweste, Drop-Shoulder-Pullover und leeres Schnittteil. Kandidatenstrategien (Raglan, Cardigan, Rund-/Eckpasse, eingesetzter Ärmel, Bias) sind vorübergehend ausgeblendet; bestehende Projekte bleiben offen, können aber nicht aus dem Katalog neu erstellt werden. Lokale/importierte Strategien können ohne Mitgliedschaft einzeln freigeschaltet oder mit einer aktiven Mitgliedschaft genutzt werden; eigene Vorlagen und Autorenwerkzeuge bleiben Mitgliedsfunktionen. Die Vorbereitung ist kostenlos; beim Erstellen von Schriften und Zählern wird die Mitgliedschaft geprüft. Designbild- und Tech-Pack-PDF-Export sind kostenlos. Mehrere Voreinstellungen sowie Paketimport/-export bleiben Mitgliedsfunktionen.
 
-In Debug-Builds können gültige 3D-Vorschauen mit einem Projekt gespeichert und wiederhergestellt werden, wenn Schnitt, Körper und Simulationsbedingungen weiterhin übereinstimmen. Geänderte Eingaben erfordern eine neue Simulation; fehlgeschlagene oder unvollständige Ergebnisse überschreiben die zuletzt gespeicherte gültige Vorschau nicht.
+Gültige 3D-Vorschauen können mit einem Projekt gespeichert und wiederhergestellt werden, wenn Schnitt, Körper und Simulationsbedingungen weiterhin übereinstimmen. Geänderte Eingaben erfordern eine neue Simulation; fehlgeschlagene oder unvollständige Ergebnisse überschreiben die zuletzt gespeicherte gültige Vorschau nicht.
 
 Nach einer Änderung des Simulationsverfahrens müssen ältere 3D-Vorschauen neu berechnet werden. Die 2D-Schnittteile, Maße, Maschen- und Reihenzahlen bleiben erhalten.
 
-Im Debug-Modus lassen sich Größe und Brustumfang für die Anprobe separat eingeben. Unvernähte freie Teile liegen zunächst neben der Figur. Bei der Montage lassen sich Teile einzeln platzieren oder überspringen. Beim Umplatzieren werden die Fixierungen des Teils entfernt. Äußere Lagen zeigen nur die Position. Verwende Prüffarben zum Unterscheiden der Teile. Vor dem Speichern der Gesamtvorschau müssen die Teile verbunden werden.
+Größe und Brustumfang lassen sich für die Anprobe separat eingeben. Unvernähte freie Teile liegen zunächst neben der Figur. Bei der Montage lassen sich Teile einzeln platzieren oder überspringen. Beim Umplatzieren werden die Fixierungen des Teils entfernt. Äußere Lagen zeigen nur die Position. Verwende Prüffarben zum Unterscheiden der Teile. Vor dem Speichern der Gesamtvorschau müssen die Teile verbunden werden.
 
-Im freien Entwurf unter Struktur die Verbindungen öffnen. Zwei Teile oder dasselbe Teil zweimal wählen. Anfang und Ende antippen und A mit A sowie B mit B verbinden. Mit + ergänzen. Anwenden lässt sich rückgängig machen. Punkte beginnen bei 1. 2.5 liegt mittig zwischen 2 und 3. Eine kleinere Endnummer führt über die Schlusskante. Die linke untere Ecke des Aufnähers auf dem Grundteil antippen. Taschenöffnung auslassen. Längen prüfen. Anprobe nur in Debug.
+Im freien Entwurf unter Struktur die Verbindungen öffnen. Zwei Teile oder dasselbe Teil zweimal wählen. Anfang und Ende antippen und A mit A sowie B mit B verbinden. Mit + ergänzen. Anwenden lässt sich rückgängig machen. Punkte beginnen bei 1. 2.5 liegt mittig zwischen 2 und 3. Eine kleinere Endnummer führt über die Schlusskante. Die linke untere Ecke des Aufnähers auf dem Grundteil antippen. Taschenöffnung auslassen. Längen prüfen.
+
+Die Montageprüfung auf dem Schnittblatt zeigt die Zeilennummer und die Längendifferenz jeder abweichenden Naht. Tippe bei den Verbindungen auf „Weiter“, um die markierten Kantenpaare zu prüfen. Der Schnitt bleibt unverändert. Mehrlänge wird nicht automatisch als Einhalteweite gewertet.
 
 <a id="knitting-chart"></a>
 ## Strickdiagramme
 
 Der Name der Strickschrift steht oben im Editor. Unter Einstellungen → Name kannst du den vollständigen Namen sehen oder ändern.
 
-Kostenlose Benutzer können bis zu 5 Strickdiagramme erstellen. Nach Erreichen von 5 erfordert das Erstellen oder Importieren eines weiteren Diagramms ein Abonnement; vorhandene Diagramme können weiterhin geöffnet und bearbeitet werden. Die bestehende Mitgliedschaftsregel für große Strickleinwände bleibt unverändert.
+Kostenlose Benutzer können bis zu 2 Strickdiagramme erstellen. Nach Erreichen von 2 erfordert das Erstellen oder Importieren eines weiteren Diagramms ein Abonnement; vorhandene Diagramme können weiterhin geöffnet und bearbeitet werden. Die bestehende Mitgliedschaftsregel für große Strickleinwände bleibt unverändert.
 
 Der Strickdiagrammeditor speichert Farben und Stichsymbole in Rasterzellen. Es eignet sich für Stichdiagramme, Strangfärbung, Kreuzstich und Pixelkunst.
 
@@ -387,7 +391,7 @@ Der Name der Häkelschrift steht oben im Editor. Unter Einstellungen → Name ka
 
 In Entdecken enthalten die integrierten Häkeldiagramme eine Schritt-für-Schritt-Anleitung. Öffne im Häkel-Editor die Anleitung, um die Arbeitsschritte zu lesen. Mit Zurück und Weiter wechselst du zwischen den Schritten; über Diagramm anzeigen siehst du die Symbole des aktuellen Schritts. Du kannst auch ein Symbol im Diagramm antippen, um den zugehörigen Schritt zu finden. Das Lesen der Anleitung ist unabhängig von den Projektzählern und ändert deren Werte nicht. Unter Alle Schritte kannst du die Schritte bearbeiten. Tippe oder ziehe beim Bearbeiten, um Diagrammelemente auszuwählen, und wähle anschließend Verknüpfung abschließen. Vorhandene Notizen in älteren Diagrammen bleiben lesbar. Wenn Maschen und Anordnung eines bereits gespeicherten integrierten Diagramms dem Original entsprechen, werden beim Öffnen der Anleitung auch dessen Schritte geladen.
 
-Kostenlose Benutzer können bis zu 5 Häkeldiagramme erstellen. Nach Erreichen von 5 erfordert das Erstellen oder Importieren eines weiteren Diagramms ein Abonnement, während vorhandene Diagramme zum Öffnen und Bearbeiten verfügbar sind.
+Kostenlose Benutzer können bis zu 2 Häkeldiagramme erstellen. Nach Erreichen von 2 erfordert das Erstellen oder Importieren eines weiteren Diagramms ein Abonnement, während vorhandene Diagramme zum Öffnen und Bearbeiten verfügbar sind.
 
 Der Häkeleditor verwendet eine kostenlose Leinwand und ist nicht auf das Strickraster beschränkt.
 
@@ -497,9 +501,16 @@ Ein vollständiges Projektpaket ist kein Ersatz für ein vollständiges Biblioth
 <a id="membership"></a>
 ## Mitgliedschaft
 
-Grundlegendes Surfen und Zugriff auf bestehende Inhalte bleiben nach Möglichkeit verfügbar. Stapelübertragung, vollständige Projektpakete, höhere Erstellungszulagen und einige professionelle Bearbeitungsaktionen erfordern eine Mitgliedschaft. Die Botschaft, die am Punkt der Verwendung angezeigt wird, ist die aktuelle Quelle der Wahrheit.
+Gespeicherte Inhalte können Sie kostenlos ansehen. Mit einer Mitgliedschaft können Sie mehrere Dateien auf einmal exportieren, ganze Projektpakete übertragen, mehr Projekte anlegen und erweiterte Werkzeuge nutzen. Einzelheiten finden Sie beim Aufrufen der jeweiligen Funktion.
 
-Neue Benutzer erhalten beim Erstellen des ersten Projekts eine 7-tägige Vollzugriffs-Testphase. Es erfolgt keine automatische Abbuchung; nach Ablauf kehrt die App zur kostenlosen Version zurück. Nachdem Sie die Geräte gewechselt oder die App neu installiert haben, öffnen Sie die Mitgliedschaftsseite in den Einstellungen und verwenden Sie "Käufe wiederherstellen".
+- **Testphase beginnen.** Wenn Sie berechtigt sind, beginnt die 7-tägige Testphase mit vollem Funktionsumfang automatisch beim ersten Aufruf der Startseite. Tippen Sie zum Fortfahren auf „Test starten“. Danach kehren Sie ohne automatische Abbuchung zur kostenlosen Version zurück.
+- 1 Projekt, 1 Schnittmuster, 1 Stricknotiz und 10 Garneinträge. Je 2 Strick- und Häkelschriften. Strickraster bis 16 × 16. Einstiegsbeispiele zählen nicht mit.
+- In der kostenlosen Version können Sie ein Schnittmuster aufbewahren. Leere Entwürfe zählen nicht. Für ein zweites Schnittmuster benötigen Sie eine Mitgliedschaft. Bestehende Schnittmuster können Sie weiterhin öffnen, bearbeiten, speichern und löschen.
+- **Mitgliederfunktion nutzen.** Tippen Sie auf eine gesperrte Funktion, um die Testphase zu starten, sofern verfügbar, oder die Tarife anzusehen. Sie können den Hinweis jederzeit durch erneutes Tippen öffnen. Manche Vorgänge werden nach Freischaltung der Testphase oder des Kaufs automatisch fortgesetzt.
+- **Tarife vergleichen.** Unter „Mitgliedschaft & Käufe“ sehen Sie die Unterschiede zur kostenlosen Version. Beim Jahrestarif zahlen Sie einmal im Jahr. Der umgerechnete Monatspreis dient nur zum Vergleich. Sie können auch monatlich zahlen oder den dauerhaften Zugang einmalig kaufen.
+- **Rückblick ansehen.** In den letzten zwei Tagen der Testphase und nach ihrem Ende sehen Sie bei der Rückkehr zum Arbeitsbereich, welche Editoren Sie während der Testphase auf diesem Gerät geöffnet haben.
+
+Öffnen Sie nach Gerätewechsel oder Neuinstallation in den Einstellungen „Mitgliedschaft & Käufe“ und tippen Sie auf „Käufe wiederherstellen“.
 
 <a id="settings-help"></a>
 ## Einstellungen und Hilfe
@@ -549,7 +560,11 @@ Halte ein Element innerhalb seiner Gruppe gedrückt und ziehe es an die gewünsc
 
 ## Musterstrategien und komplette Pullover
 
-Schnittmuster umfasst neue Entwürfe, Dateien, Einträge, Vorlagen, Voreinstellungen, Maschenproben und Personen. Nach Stricken oder Häkeln folgen freies Zeichnen, Körpergrundschnitt, Strategie oder Vorlage. Freies Zeichnen öffnet sofort ein leeres Raster; Person und Maschenprobe sind optional. Alle Wege führen zur gleichen Zeichenfläche. Projekt- und Ordnerverknüpfungen bleiben erhalten. Einträge lassen sich nach langem Drücken mit Bestätigung löschen.
+Schnittmuster umfasst neue Entwürfe, Dateien, Einträge, Vorlagen, Voreinstellungen, Maschenproben und Personen. Wähle auf der Startseite unter Schnittmuster → Neues Muster freies Zeichnen, Körpergrundschnitt, Strategie oder Vorlage. Freies Zeichnen öffnet sofort ein leeres Raster; Person und Maschenprobe sind optional. Alle Wege führen zur gleichen Zeichenfläche. Projekt- und Ordnerverknüpfungen bleiben erhalten. Einträge lassen sich nach langem Drücken mit Bestätigung löschen.
+
+Kreuzt sich die Kontur, tippe auf **Stelle zeigen** und verschiebe einen Punkt am gelben Kreis. Prüfe offene Enden vor dem Verbinden. Tippe im Punktmodus auf A, **A–B messen** und B am selben Teil. Gib den waagerechten oder senkrechten Abstand in Pfeilrichtung ein. Nur B bewegt sich. Tippe auf **Messung beenden**.
+
+Tippe pro Teil auf eine Kante oder nacheinander auf beide Endpunkte. Prüfe die Pfeile A → B und den Längenunterschied. Mit **Koordinaten ändern** legst du Teilstrecken genau fest.
 
 "My Pattern Strategies" erstellt eingeschränkte Kopien von integrierten. Sie können den Namen, die Version, die Abmessungen und die kompatible Rund-/V-Ausschnittkomponente ändern und dann `.linepatternstrategy`-Pakete importieren oder exportieren. Pakete können keine Skripte oder Netzwerkcode ausführen und werden für Größe, Schema, Wissensversion, Konstruktionsdiagramm und registrierte Fabrik validiert. Bestehende Projekte behalten ihre Erstellungs-Snapshot bei; Strategie-Upgrades erstellen eine Kopie, anstatt das Original zu überschreiben. Die CloudKit-Freigabe ist in dieser Version nicht enthalten.
 

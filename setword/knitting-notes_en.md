@@ -76,7 +76,7 @@ Tap **Pages** to open the thumbnail panel:
 - Tap `...` on the selected thumbnail to add, edit, or delete a label.
 - Each page can have one label.
 
-Free users can create up to three page labels. Existing labels can still be edited or deleted.
+Free users can create up to two page labels. Existing labels can still be edited or deleted.
 
 ## Add Page Components
 
@@ -180,7 +180,7 @@ Every Knitting Notes project contains at least one counter.
 
 Each horizontal counter page displays up to three counters. Swipe horizontally when there are more than three; a page indicator appears at the top. Use the upper-right button to switch between full and compact height.
 
-Free users can use up to three counters.
+Free users can use up to two counters.
 
 In Knitting Notes, open a counter’s More menu or touch and hold the counter, then choose Link with Apple Watch. A watch icon marks the linked counter. You can switch targets from the watch menu at the top right. Watch controls only the selected counter. Turning pages, hiding the panel or switching to another app keeps counting available while connected. Leaving the reader pauses collaboration. Return to the same note to resume. You can add or subtract repeatedly on Apple Watch. Predictable counts update immediately, and the pending count appears below. iPhone saves and confirms actions in order. Actions pause at a step that needs confirmation on iPhone and resume afterward. Check unconfirmed actions if you change targets or counting settings.
 

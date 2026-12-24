@@ -264,7 +264,7 @@ En patrones nuevos de varias piezas activa las referencias en Capas y mira las c
 
 En las medidas calcula la recogida por separado con el borde medido y los puntos por 10 cm. Compara menguados simétricos. Las nuevas mangas montadas usan el ancho desplegado. Compara las curvas antes de confirmar y revisa la holgura y las costuras.
 
-Durante el mantenimiento de la prueba puedes editar patrones 2D, crear gráficos y usar contadores. Revisa por separado las costuras, las medidas y los cruces.
+Si falla la comprobación 3D, puedes seguir editando el patrón, creando gráficos y usando contadores.
 
 En una pieza de dibujo libre confirmada, elige Continuar tejiendo en la tabla de medidas. Introduce las vueltas tejidas, el largo medido y la densidad para el resto. Revisa y guarda una copia. Se conservan el original y el historial. Si faltan vueltas, ajusta el largo o vuelve atrás.
 
@@ -296,28 +296,32 @@ Persona y referencias permite elegir medidas, imágenes y copias independientes 
 
 Vista previa → Comparar con patrón base parte de la pieza actual. Elige delantero/espalda y pieza entera/media. Marca eje central y altura correspondiente de pecho/cintura; alinea a 1:1 y bloquea la referencia. Un dedo mueve solo la referencia desbloqueada; dos navegan. Marca cuello/hombro, extremo del hombro, centro del cuello, axila y bajo del mismo lado para medir contornos reales, diferencias laterales y distancias. Intervalos múltiples o marcas ausentes no producen una anchura única. Toca un resultado para resaltarlo; confirma para guardar bases y posición, modifica y continúa. Atrás descarta cambios. La base puede incluir estimaciones: las diferencias no son holgura total, separación corporal, presión ni un juicio de ajuste.
 
-En la versión pública, al tocar la muestra 3D del editor de patrones aparece un aviso de mantenimiento.
+Abre la muestra 3D en Vista previa. Cuando las piezas unidas superen las comprobaciones de montaje, caída e intersecciones, podrás girar y ampliar la vista estática. Ciérrala para detener el cálculo. La forma mostrada no garantiza el ajuste.
 
-En las versiones Debug, coloca y fija piezas cerradas válidas en 3D, elige un tejido de punto de referencia e inicia, pausa o continúa la caída por gravedad; una muestra de una sola pieza no necesita costuras. El cuerpo y el material incluyen estimaciones: el resultado sirve para observar forma y caída, sin conclusiones precisas sobre ajuste o presión. Actualiza tras editar el contorno 2D y guarda imágenes solo de un resultado actual, válido y completado.
+Abre Vista previa → Prueba 3D. No se exportan imágenes sin verificar. Si las longitudes difieren, la simulación se pausa. Revisa las uniones en Montaje. Cuando aparezca «Ajustar uniones», podrás ver cómo se acortan los laterales y se profundizan las sisas. Pulsa Aplicar para cambiar las costuras. Puedes deshacerlo. Se siguen comprobando las colisiones y deformaciones. Si solo coses parte de un borde, repite la prueba después de mover los extremos de la costura. Comprueba que las piezas no se atraviesen ni se estiren demasiado en las esquinas. Espera a que el tejido se estabilice y supere las comprobaciones antes de valorar el resultado. Las piezas pueden superponerse brevemente al caer.
+
+Coloca y fija piezas cerradas válidas en 3D, elige un tejido de punto de referencia e inicia, pausa o continúa la caída por gravedad; una muestra de una sola pieza no necesita costuras. El cuerpo y el material incluyen estimaciones: el resultado sirve para observar forma y caída, sin conclusiones precisas sobre ajuste o presión. Actualiza tras editar el contorno 2D y guarda imágenes solo de un resultado actual, válido y completado.
 
 Exportar diseño controla por separado cuadrícula y Tips expandidos, numerados u ocultos. Guardar conserva líneas abiertas, notas, orden y papel. Cada documento restaura vista, herramienta, selección y comparación confirmada sin repetir órdenes ni recuperar Deshacer. Registros y archivos comparten la última vista completa guardada con éxito, no el último zoom o espacio vacío. Se protegen los datos antiguos legibles; los desconocidos no se sobrescriben con un documento vacío.
 
 Durante la beta, las estrategias integradas son gratuitas: chaleco básico, jersey de hombro caído y pieza en blanco. Las estrategias candidatas (raglán, chaqueta, canesú redondo/cuadrado, manga montada, bies) están ocultas; los proyectos existentes se abren, pero no se crean desde el catálogo. Las estrategias locales/importadas se pueden desbloquear individualmente sin membresía, o usar con una membresía activa; las plantillas y las herramientas de autor siguen siendo para miembros. La preparación es gratuita; crear gráficos y contadores comprueba la suscripción. Exportar la imagen y el PDF de ficha técnica es gratis. Los ajustes múltiples y la importación/exportación de paquetes siguen siendo para miembros.
 
-En las versiones Debug, las vistas previas 3D válidas se pueden guardar con el proyecto y restaurar si el patrón, el cuerpo y las condiciones de simulación siguen coincidiendo. Los cambios en los datos requieren una nueva simulación; los resultados fallidos o incompletos no sobrescriben la última vista previa válida guardada.
+Las vistas previas 3D válidas se pueden guardar con el proyecto y restaurar si el patrón, el cuerpo y las condiciones de simulación siguen coincidiendo. Los cambios en los datos requieren una nueva simulación; los resultados fallidos o incompletos no sobrescriben la última vista previa válida guardada.
 
 Tras actualizar el algoritmo de simulación, vuelve a calcular las vistas previas 3D anteriores. Se conservan las piezas en 2D, las medidas y las cantidades de puntos y vueltas.
 
-En modo Debug, introduce la estatura y el contorno de pecho para la prueba en el menú de persona. Las piezas libres sin coser aparecen a ambos lados del maniquí. En el montaje, coloca las piezas una a una u omítelas. Al recolocar una pieza se quitan sus alfileres. Las capas exteriores solo indican la posición. Usa los colores de comprobación para distinguir las piezas y únelas antes de guardar la vista previa de la prenda completa.
+Introduce la estatura y el contorno de pecho para la prueba en el menú de persona. Las piezas libres sin coser aparecen a ambos lados del maniquí. En el montaje, coloca las piezas una a una u omítelas. Al recolocar una pieza se quitan sus alfileres. Las capas exteriores solo indican la posición. Usa los colores de comprobación para distinguir las piezas y únelas antes de guardar la vista previa de la prenda completa.
 
-En el dibujo libre abre las uniones en Estructura. Elige dos piezas o la misma dos veces. Toca inicio y final en ambas y une A con A y B con B. Añade con +. Puedes deshacer después de aplicar. Los puntos empiezan en 1. Usa 2.5 a mitad entre 2 y 3. Un número final menor cruza el borde de cierre. Toca en la base la esquina inferior izquierda del aplique. Excluye la boca del bolsillo. Revisa las longitudes. Prueba solo en Debug.
+En el dibujo libre abre las uniones en Estructura. Elige dos piezas o la misma dos veces. Toca inicio y final en ambas y une A con A y B con B. Añade con +. Puedes deshacer después de aplicar. Los puntos empiezan en 1. Usa 2.5 a mitad entre 2 y 3. Un número final menor cruza el borde de cierre. Toca en la base la esquina inferior izquierda del aplique. Excluye la boca del bolsillo. Revisa las longitudes.
+
+La comprobación de montaje de la ficha del patrón muestra el número de línea y la diferencia de longitud de cada costura desigual. En las uniones, toca «Siguiente» para revisar los pares resaltados. El patrón se conserva y el exceso de longitud no se considera automáticamente holgura de montaje.
 
 <a id="knitting-chart"></a>
 ## Tablas de tejido
 
 El nombre del gráfico aparece en la parte superior del editor. Para ver el nombre completo o cambiarlo, abre Ajustes → Nombre.
 
-Los usuarios gratuitos pueden crear hasta 5 tablas de tejido. Después de llegar a 5, crear o importar otro gráfico requiere una suscripción; Los gráficos existentes permanecen disponibles para abrir y editar. La regla de membresía existente para lienzos de tejido grandes no ha cambiado.
+Los usuarios gratuitos pueden crear hasta 2 tablas de tejido. Después de llegar a 2, crear o importar otro gráfico requiere una suscripción; Los gráficos existentes permanecen disponibles para abrir y editar. La regla de membresía existente para lienzos de tejido grandes no ha cambiado.
 
 El editor de gráficos de tejido almacena colores y símbolos de puntadas en celdas de la cuadrícula. Es adecuado para diagramas de puntadas, trabajos en color trenzados, punto de cruz y pixel art.
 
@@ -389,7 +393,7 @@ El nombre del gráfico aparece en la parte superior del editor. Para ver el nomb
 
 Los diagramas de crochet integrados de Descubrir incluyen instrucciones paso a paso. En el editor de crochet, abre Instrucciones para seguir el patrón. Usa Anterior y Siguiente para recorrer los pasos, o selecciona Ver diagrama para consultar los símbolos del paso actual. También puedes tocar un símbolo del diagrama para encontrar el paso relacionado. La lectura de las instrucciones es independiente de los contadores del proyecto y no cambia sus valores. Abre Todos los pasos para editarlos. Durante la edición, toca o arrastra para seleccionar los elementos del diagrama y, después, elige Finalizar vínculo. Las notas existentes en los diagramas antiguos siguen disponibles para leer. Si los puntos y la disposición de un diagrama integrado guardado coinciden con el original, al abrir las instrucciones también se cargan sus pasos.
 
-Los usuarios gratuitos pueden crear hasta 5 diagramas de crochet. Después de llegar a 5, crear o importar otro gráfico requiere una suscripción, mientras que los gráficos existentes permanecen disponibles para abrir y editar.
+Los usuarios gratuitos pueden crear hasta 2 diagramas de crochet. Después de llegar a 2, crear o importar otro gráfico requiere una suscripción, mientras que los gráficos existentes permanecen disponibles para abrir y editar.
 
 El editor de crochet utiliza un lienzo gratuito y no se limita a la cuadrícula de tejido.
 
@@ -499,9 +503,16 @@ Un paquete de proyecto completo no reemplaza una copia de seguridad completa de 
 <a id="membership"></a>
 ## Afiliación
 
-La navegación básica y el acceso al contenido existente permanecen disponibles siempre que sea posible. La transferencia por lotes, los paquetes completos de proyectos, mayores asignaciones de creación y algunas acciones de edición profesional requieren membresía. El mensaje mostrado en el punto de uso es la fuente actual de verdad.
+Puede consultar gratis los contenidos guardados. La membresía permite exportar en lote, transferir proyectos completos, ampliar los límites y usar herramientas avanzadas. Consulte las indicaciones que aparecen al usar cada función.
 
-Los nuevos usuarios pueden recibir una prueba completa de 7 días al crear su primer proyecto. No hay cargo automático; al terminar, la app vuelve a la versión gratuita. Después de cambiar de dispositivo o reinstalar la aplicación, abra la página de membresía en Configuración y use Restaurar compras.
+- **Iniciar la prueba.** Si cumples los requisitos, la prueba de acceso completo de 7 días comienza automáticamente al abrir Inicio por primera vez. Toca el botón de inicio de la prueba para continuar. Al terminar, volverás a la versión gratuita sin cargos automáticos.
+- 1 proyecto, 1 patrón, 1 nota de tejido y 10 registros de hilo. 2 gráficos de punto y 2 de ganchillo. Cuadrícula de punto de hasta 16 × 16. Los ejemplos iniciales no cuentan.
+- La versión gratuita permite conservar un patrón a la vez. Los borradores vacíos no cuentan. Para crear un segundo patrón se necesita una membresía. Puedes seguir abriendo, editando, guardando y eliminando los patrones existentes.
+- **Usar una función de pago.** Toque la función para iniciar la prueba si está disponible o consultar los planes. Si cierra el aviso, vuelva a tocar la función para verlo de nuevo. Algunas acciones se reanudan automáticamente al activarse la prueba o la compra.
+- **Comparar planes.** «Membresía y compras» muestra las diferencias con la versión gratuita. El plan anual se cobra una vez al año. El coste mensual equivalente solo sirve para comparar. También puede elegir el plan mensual o pagar una sola vez por el acceso de por vida.
+- **Revisar la prueba.** Vuelva al espacio de trabajo durante los dos últimos días de la prueba y al finalizar para ver los editores que abrió en este dispositivo durante la prueba.
+
+Si cambia de dispositivo o reinstala la aplicación, abra «Membresía y compras» en los ajustes y toque «Restaurar compras».
 
 <a id="settings-help"></a>
 ## Configuraciones y ayuda
@@ -551,7 +562,11 @@ Mantén pulsado un elemento dentro de su grupo y arrástralo para reordenarlo. L
 
 ## Estrategias de patrones y jerseys completos.
 
-Patrones incluye creación, archivos, registros, plantillas, ajustes, muestras y personas. Elige dos agujas o ganchillo y después dibujo libre, patrón base corporal, estrategia o plantilla. Dibujo libre abre una cuadrícula vacía sin exigir persona ni tensión. Todos los métodos llevan al mismo lienzo. Se mantienen vínculos con proyectos y carpetas. Mantén pulsado un registro para borrarlo tras confirmación.
+Patrones incluye creación, archivos, registros, plantillas, ajustes, muestras y personas. En Inicio, abre Patrones → Nuevo patrón y elige dibujo libre, patrón base corporal, estrategia o plantilla. Dibujo libre abre una cuadrícula vacía sin exigir persona ni tensión. Todos los métodos llevan al mismo lienzo. Se mantienen vínculos con proyectos y carpetas. Mantén pulsado un registro para borrarlo tras confirmación.
+
+Si el contorno se cruza, pulsa **Localizar** y mueve un nodo cerca del círculo amarillo. Comprueba los extremos antes de unirlos. Al editar nodos, toca A, **Medir A–B** y B en la misma pieza. Ajusta la distancia horizontal o vertical según las flechas. Solo se mueve B. Pulsa **Terminar**.
+
+Toca un borde en cada pieza o sus dos extremos en orden. Comprueba las flechas A → B y la diferencia de longitud. Usa **Editar coordenadas** para precisar los tramos.
 
 “Mis estrategias de patrón” crea copias restringidas de elementos integrados. Puede cambiar el nombre, la versión, las dimensiones y el componente compatible con cuello redondo/en V y luego importar o exportar paquetes `.linepatternstrategy`. Los paquetes no pueden ejecutar scripts ni código de red y se validan en cuanto a tamaño, esquema, versión de conocimiento, gráfico de construcción y fábrica registrada. Los proyectos existentes conservan su instantánea de creación; Las actualizaciones de estrategia crean una copia en lugar de sobrescribir el original. El uso compartido de CloudKit no está incluido en esta versión.
 

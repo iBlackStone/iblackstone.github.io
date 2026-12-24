@@ -208,7 +208,7 @@ Pour plusieurs pièces, activez les références dans Calques et consultez les c
 
 Dans les mesures, estimez séparément le relevage avec la longueur mesurée et les mailles sur 10 cm. Comparez les diminutions symétriques. Les nouvelles manches montées utilisent la largeur dépliée. Comparez les courbes avant validation et vérifiez l’aisance et les coutures.
 
-Pendant la maintenance de l’essayage, le patron 2D, les grilles et les compteurs restent disponibles. Vérifiez séparément les coutures, les mensurations et les intersections.
+Si les contrôles 3D échouent, vous pouvez toujours modifier le patron, créer des grilles et utiliser les compteurs.
 
 Pour une pièce dessinée et confirmée, choisissez Reprendre le tricot dans le tableau des mesures. Indiquez les rangs tricotés, la longueur et la densité restante. Vérifiez puis enregistrez une copie. L’original et le journal restent intacts. S’il manque des rangs, ajustez la longueur ou revenez en arrière.
 
@@ -240,28 +240,32 @@ Personne et références choisit mesures, images et copies indépendantes du gab
 
 Aperçu → Comparer au gabarit part de la pièce actuelle. Choisissez le devant/dos et la pièce entière/demi-pièce. Marquez le centre et un niveau correspondant poitrine/taille, puis alignez à ce niveau en 1:1 et verrouillez la référence. Un doigt déplace seulement la référence déverrouillée ; deux naviguent. Marquez au besoin cou/épaule, bout d’épaule, centre du cou, aisselle et bas du même côté. Les contours réels donnent largeurs, écarts latéraux plans et distances. Aucun intervalle multiple ou repère manquant ne produit une largeur unique. Touchez un résultat pour le surligner ; confirmez pour enregistrer preuves et position, puis modifiez et reprenez. Retour abandonne les changements. Le gabarit peut inclure des estimations : ces écarts ne sont ni aisance totale, ni espace au corps, ni pression ou verdict d’ajustement.
 
-Dans la version publique, le bouton d’échantillon 3D de l’éditeur de patrons affiche un avis de maintenance.
+Dans Aperçu, ouvrez l’échantillon 3D. Une fois l’assemblage, le tombé et les intersections vérifiés, faites pivoter ou agrandissez le résultat fixe. Fermez la vue pour interrompre le calcul. La forme affichée ne garantit pas l’ajustement.
 
-Dans les versions Debug, placez et fixez des panneaux fermés valides en 3D, choisissez une maille de référence, puis démarrez, suspendez ou reprenez le drapé sous gravité ; un panneau seul ne nécessite aucune couture. Le corps et le matériau comportent des estimations : le résultat sert à observer forme et drapé, sans conclusion précise sur l’ajustement ou la pression. Actualisez après modification du contour 2D et enregistrez une image uniquement à partir d’un résultat actuel, valide et terminé.
+Ouvrez Aperçu → Essayage 3D. Les images non vérifiées ne sont pas exportables. Si les longueurs diffèrent, la simulation se met en pause. Vérifiez les coutures dans Assemblage. Si « Ajuster les jonctions » apparaît, prévisualisez les coutures latérales raccourcies et les emmanchures plus profondes. Appliquez pour modifier les coutures. Vous pouvez annuler. Les contrôles de collision et de déformation restent actifs. Si vous ne cousez qu’une partie du bord, relancez l’essayage après avoir déplacé les extrémités de la couture. Vérifiez aux angles que les pièces ne se traversent pas et que le tissu ne s’étire pas trop. Attendez que le tissu se stabilise et que les contrôles soient réussis avant de juger le résultat. Les pièces peuvent se chevaucher brièvement pendant la simulation.
+
+Placez et fixez des panneaux fermés valides en 3D, choisissez une maille de référence, puis démarrez, suspendez ou reprenez le drapé sous gravité ; un panneau seul ne nécessite aucune couture. Le corps et le matériau comportent des estimations : le résultat sert à observer forme et drapé, sans conclusion précise sur l’ajustement ou la pression. Actualisez après modification du contour 2D et enregistrez une image uniquement à partir d’un résultat actuel, valide et terminé.
 
 L’export règle séparément grille et Tips développés, numérotés ou masqués. L’enregistrement conserve tracés ouverts, annotations, ordre et papier. Chaque document restaure vue, outil, sélection et comparaison confirmée sans rejouer les commandes ni l’historique Annuler. Les listes de patrons et fichiers partagent le dernier aperçu complet enregistré avec succès, sans reprendre un zoom local ou une vue vide. Les données lisibles anciennes restent protégées ; les données inconnues ne sont pas écrasées par un document vide.
 
 Pendant la bêta, les stratégies intégrées sont gratuites : gilet de base, pull à épaules tombantes et pièce vierge. Les stratégies candidates (raglan, gilet, empiècement rond/carré, manche montée, biais) sont masquées ; les projets existants restent ouvrables, sans création depuis le catalogue. Les stratégies locales/importées peuvent être débloquées individuellement sans abonnement, ou utilisées avec un abonnement actif ; les modèles personnels et les outils de création restent réservés aux membres. La préparation est gratuite ; la création des grilles et compteurs vérifie l’abonnement. L’export de l’image et du PDF de fiche technique est gratuit. Les préréglages multiples et l’import/export de paquets restent réservés.
 
-Dans les versions Debug, les aperçus 3D valides peuvent être enregistrés avec un projet et restaurés si le patron, le corps et les conditions de simulation correspondent toujours. Toute modification des données nécessite une nouvelle simulation ; les résultats en échec ou inachevés ne remplacent pas le dernier aperçu valide enregistré.
+Les aperçus 3D valides peuvent être enregistrés avec un projet et restaurés si le patron, le corps et les conditions de simulation correspondent toujours. Toute modification des données nécessite une nouvelle simulation ; les résultats en échec ou inachevés ne remplacent pas le dernier aperçu valide enregistré.
 
 Après une mise à jour de l’algorithme de simulation, recalculez les anciens aperçus 3D. Les pièces en 2D, les mesures et les nombres de mailles et de rangs restent inchangés.
 
-En mode Debug, saisissez la taille et le tour de poitrine pour l’essayage dans le menu du mannequin. Les pièces libres non cousues apparaissent de part et d’autre du mannequin. Dans l’assemblage, placez les pièces une à une ou passez une pièce. Replacer une pièce efface ses épingles. Les couches extérieures indiquent seulement une position. Distinguez les pièces par les couleurs de contrôle et ajoutez les assemblages avant d’enregistrer le vêtement entier.
+Saisissez la taille et le tour de poitrine pour l’essayage dans le menu du mannequin. Les pièces libres non cousues apparaissent de part et d’autre du mannequin. Dans l’assemblage, placez les pièces une à une ou passez une pièce. Replacer une pièce efface ses épingles. Les couches extérieures indiquent seulement une position. Distinguez les pièces par les couleurs de contrôle et ajoutez les assemblages avant d’enregistrer le vêtement entier.
 
-Dans un dessin libre, ouvrez les assemblages sous Structure. Sélectionnez deux pièces ou deux fois la même. Touchez le début et la fin de chaque côté. Faites coïncider A avec A et B avec B. Ajoutez avec +. L’application est annulable. Les points commencent à 1. Saisissez 2.5 à mi-chemin entre 2 et 3. Un numéro final inférieur franchit le bord de fermeture. Placez le coin inférieur gauche de l’appliqué sur le fond. Ne sélectionnez pas l’ouverture de poche. Vérifiez les écarts de longueur. Essayage en mode Debug uniquement.
+Dans un dessin libre, ouvrez les assemblages sous Structure. Sélectionnez deux pièces ou deux fois la même. Touchez le début et la fin de chaque côté. Faites coïncider A avec A et B avec B. Ajoutez avec +. L’application est annulable. Les points commencent à 1. Saisissez 2.5 à mi-chemin entre 2 et 3. Un numéro final inférieur franchit le bord de fermeture. Placez le coin inférieur gauche de l’appliqué sur le fond. Ne sélectionnez pas l’ouverture de poche. Vérifiez les écarts de longueur.
+
+Le contrôle d’assemblage de la fiche du patron indique le numéro de ligne et l’écart de longueur de chaque couture concernée. Dans les assemblages, touchez « Suivant » pour examiner les bords en surbrillance. Le patron reste inchangé et le surplus ne compte pas automatiquement comme embu.
 
 <a id="knitting-chart"></a>
 ## Grilles de tricot
 
 Le nom de la grille s’affiche en haut de l’éditeur. Pour afficher le nom complet ou le modifier, ouvrez Réglages → Nom.
 
-Les utilisateurs gratuits peuvent créer jusqu’à 5 grilles de tricot. Une fois cette limite atteinte, la création ou l’importation d’une nouvelle grille nécessite un abonnement ; les grilles existantes restent accessibles et modifiables. La règle d’abonnement existante pour les grandes grilles ne change pas.
+Les utilisateurs gratuits peuvent créer jusqu’à 2 grilles de tricot. Une fois cette limite atteinte, la création ou l’importation d’une nouvelle grille nécessite un abonnement ; les grilles existantes restent accessibles et modifiables. La règle d’abonnement existante pour les grandes grilles ne change pas.
 
 L’éditeur enregistre couleurs et symboles dans des cellules. Il convient aux diagrammes de points, au jacquard, au point de croix et au pixel art.
 
@@ -320,7 +324,7 @@ Le nom du diagramme s’affiche en haut de l’éditeur. Pour afficher le nom co
 
 Les diagrammes de crochet intégrés de Découverte incluent des instructions étape par étape. Dans l’éditeur de crochet, ouvrez Instructions pour suivre le patron. Utilisez Précédent et Suivant pour parcourir les étapes, ou choisissez Voir le diagramme pour afficher les symboles de l’étape en cours. Vous pouvez aussi toucher un symbole du diagramme pour retrouver l’étape associée. La lecture des instructions est indépendante des compteurs du projet et ne modifie pas leur valeur. Ouvrez Toutes les étapes pour les modifier. Pendant la modification, touchez ou faites glisser pour sélectionner les éléments du diagramme, puis choisissez Terminer l’association. Les notes déjà présentes dans les anciens diagrammes restent consultables. Si les mailles et la disposition d’un diagramme intégré déjà enregistré correspondent à l’original, ses étapes intégrées s’affichent aussi à l’ouverture des instructions.
 
-Les utilisateurs gratuits peuvent créer jusqu’à 5 diagrammes de crochet. Une fois cette limite atteinte, la création ou l’importation d’un nouveau diagramme nécessite un abonnement ; les diagrammes existants restent accessibles et modifiables.
+Les utilisateurs gratuits peuvent créer jusqu’à 2 diagrammes de crochet. Une fois cette limite atteinte, la création ou l’importation d’un nouveau diagramme nécessite un abonnement ; les diagrammes existants restent accessibles et modifiables.
 
 L’éditeur de crochet utilise un canevas libre.
 
@@ -422,7 +426,16 @@ Pour utiliser une sauvegarde complète V3, mettez les deux appareils sur la mêm
 <a id="membership"></a>
 ## Abonnement
 
-La consultation de base et l’utilisation des contenus existants restent disponibles autant que possible. Les transferts en lot, les projets complets, des quotas de création supérieurs et certaines fonctions professionnelles nécessitent un abonnement. Le message affiché lors de l’action indique la règle actuelle. Les nouveaux utilisateurs peuvent bénéficier d’un essai complet de 7 jours lors de la création de leur premier projet. Aucun prélèvement automatique ; l’app revient à la version gratuite à la fin. Après un changement d’appareil, utilisez Restaurer les achats sur la page d’abonnement.
+La consultation des contenus enregistrés est gratuite. L’abonnement donne accès aux exports par lots, aux dossiers de projet complets, à des limites plus élevées et à certains outils avancés. Consultez les indications affichées pour chaque fonction.
+
+- **Commencer l’essai.** Si vous êtes éligible, les 7 jours d’essai de toutes les fonctionnalités commencent dès votre première visite à l’accueil. Touchez le bouton de démarrage pour continuer. Le retour à la version gratuite est automatique, sans prélèvement.
+- 1 projet, 1 patron, 1 note de tricot et 10 fiches de fil. 2 grilles de tricot et 2 diagrammes de crochet. Tricot limité à 16 × 16. Les exemples de démarrage ne comptent pas.
+- La version gratuite permet de conserver un seul patron à la fois. Les brouillons vides ne comptent pas. Créer un deuxième patron nécessite une adhésion. Vous pouvez toujours ouvrir, modifier, enregistrer et supprimer vos patrons existants.
+- **Utiliser une fonction réservée.** Touchez la fonction pour commencer l’essai si vous y avez droit ou consulter les offres. Touchez-la à nouveau pour rouvrir l’invitation. Certaines actions reprennent dès l’activation de l’essai ou de l’achat.
+- **Comparer les offres.** « Abonnement et achats » présente les différences avec la version gratuite. Le forfait annuel est facturé une fois par an. Le montant mensuel équivalent sert uniquement à comparer les offres. Vous pouvez aussi choisir le forfait mensuel ou acheter l’accès à vie en une seule fois.
+- **Consulter le bilan.** Revenez dans l’espace de travail pendant les deux derniers jours de l’essai et après son expiration pour voir les éditeurs ouverts sur cet appareil durant l’essai.
+
+Après un changement d’appareil ou une réinstallation, ouvrez « Abonnement et achats » dans les réglages et touchez « Restaurer les achats ».
 
 <a id="settings-help"></a>
 ## Réglages et aide
@@ -465,7 +478,11 @@ Maintenez un élément dans son groupe et faites-le glisser pour le réordonner.
 
 ## Stratégies de patron et pull complet
 
-Patrons regroupe création, fichiers, historique, modèles, préréglages, échantillons et personnes. Choisissez tricot ou crochet, puis dessin libre, patron de base, stratégie ou modèle. Le dessin libre ouvre immédiatement une grille vide ; personne et tension peuvent être ajoutées plus tard. Tous les départs mènent au même canevas. Les liens aux ouvrages et dossiers sont conservés. Un appui long sur une entrée permet sa suppression après confirmation.
+Patrons regroupe création, fichiers, historique, modèles, préréglages, échantillons et personnes. Depuis l’accueil, ouvrez Patrons → Nouveau patron et choisissez dessin libre, patron de base, stratégie ou modèle. Le dessin libre ouvre immédiatement une grille vide ; personne et tension peuvent être ajoutées plus tard. Tous les départs mènent au même canevas. Les liens aux ouvrages et dossiers sont conservés. Un appui long sur une entrée permet sa suppression après confirmation.
+
+Si le contour se croise, touchez **Localiser** et déplacez un point près du cercle jaune. Vérifiez les extrémités avant de les relier. En mode points, touchez A, **Mesurer A–B**, puis B sur la même pièce. Réglez la distance horizontale ou verticale selon les flèches. Seul B se déplace. Touchez **Terminer**.
+
+Touchez un bord par pièce ou ses deux extrémités dans l’ordre. Vérifiez les flèches A → B et l’écart de longueur. Utilisez **Modifier les coordonnées** pour préciser les segments.
 
 « Mes stratégies de patron » crée des copies limitées des stratégies intégrées. Vous pouvez modifier nom, version, dimensions et composant d’encolure ronde/V compatible, puis importer ou exporter des paquets `.linepatternstrategy`. Aucun script ni code réseau n’est exécuté ; taille, schema, version de connaissances, graphe et fabrique enregistrée sont validés. Les projets existants conservent leur instantané et une mise à niveau crée une copie. Le partage CloudKit n’est pas inclus dans cette version.
 

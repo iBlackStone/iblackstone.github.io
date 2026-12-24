@@ -11,7 +11,11 @@ hide_page_title: true
 <a id="create"></a>
 ## Create
 
-Pattern Design includes New Pattern, files, records, templates, presets, gauges and people. Choose knitting or crochet, then Free Draw, Body Block, Strategy or Template. Free Draw opens an empty grid immediately; a person, strategy and gauge are optional. Every starting method leads to the same editable canvas. Files retain project and folder links. Touch and hold a library record to delete it with confirmation.
+Pattern Design includes New Pattern, files, records, templates, presets, gauges and people. On Home, open Pattern Design → New Pattern and choose Free Draw, Body Block, Strategy or Template. Free Draw opens an empty grid immediately; a person, strategy and gauge are optional. Every starting method leads to the same editable canvas. Files retain project and folder links. Touch and hold a library record to delete it with confirmation.
+
+If the outline crosses itself, tap **Locate & fix** and move a node near the yellow ring. Check open ends before joining them. While editing nodes, tap A, choose **Measure A–B**, then tap B on the same piece. Set the horizontal or vertical distance in the direction shown. Only B moves. Tap **End measure** to finish.
+
+To join pieces, tap an edge on each piece or pick its endpoints in order. Check the A → B arrows and length difference. Use **Edit coordinates** for precise sections.
 
 <a id="canvas"></a>
 ## Canvas
@@ -36,7 +40,7 @@ For new multi-piece patterns, enable body references in Layers and view seams in
 
 In the stitch plan’s measurement ledger, estimate neckband pick-ups separately from the measured edge and stitches per 10 cm. Compare alternatives for repeated symmetric neckline decreases. New set-in sleeves use the full panel width. Compare cap and armhole lengths before confirming, then check ease and seams manually.
 
-During try-on maintenance you can still edit 2D patterns, create charts and use counters. Check seam direction, body measurements and fabric intersections separately.
+If 3D preview checks fail, you can still edit the pattern, create charts and use counters.
 
 For a confirmed freehand piece, choose Continue knitting in the measurement ledger. Enter rows worked, measured length and remaining row gauge, then preview and save a copy. The original and logs stay intact. If rows are missing, adjust the length or go back to an earlier row.
 
@@ -87,6 +91,8 @@ Person & References selects measurements, reference images or independent copies
 <a id="membership"></a>
 ## Free version and membership
 
+The free plan includes one pattern at a time. Empty drafts don’t count. You need membership to create a second pattern. You can still open, edit, save and delete existing patterns.
+
 Built-in strategies are free during Beta: Basic Vest, Basic Drop-Shoulder Pullover and Blank Custom Piece. Candidate strategies (raglan, cardigan, round/square yoke, fitted set-in and bias) are temporarily hidden; existing projects still open but cannot be created from the catalog. Local/imported strategies can be unlocked individually without membership, or used with an active membership; My Templates and authoring tools still require membership. Generation Prep is free; formal charts and counters check membership. Design-image and tech-pack PDF exports are free. Multiple presets and strategy-package import/export remain membership features.
 
 
@@ -110,9 +116,11 @@ Preview → Compare with Body Block starts from the current piece. Choose a fron
 <a id="try-on-3d"></a>
 ## 3D samples and reference material simulation
 
-In the release build, tapping the pattern editor’s 3D sample opens a maintenance notice. The 3D instructions below apply to Debug builds.
+Open the 3D sample in Preview. Once joined pieces pass assembly, drape and intersection checks, rotate and zoom the static preview. Close it at any time to stop the calculation. Use it to inspect shape only. It cannot predict fit.
 
-Open Preview → 3D Sample or the 3D workspace: Person, Assembly, Drape, Display, Camera and Adjust. Body blocks, 2D dimension comparisons and connection checks remain available. Bodies use saved measurement snapshots; choose neutral, female, male or child templates in person details. Templates estimate missing shape. Shoulder-point width is a positioning proxy; notes identify unfitted surface lengths. Changing people leaves panels unchanged.
+Open Preview → Live try-on to watch the fabric drape. Unverified frames cannot be exported. If lengths differ, the simulation pauses. Under Assembly → Edit connections, Adjust joins can preview shorter side seams and deeper armholes when available. Apply to change the seams or undo to restore them. Collision and distortion checks still apply. If you join only part of an edge, run the try-on again after moving the seam endpoints. Check the corners for intersecting fabric or excessive stretch. Wait until the fabric settles and passes the checks before judging the result. Panels may briefly overlap as they fall.
+
+Open Preview → Live try-on: Person, Assembly, Drape, Display, Camera and Adjust. Body blocks, 2D dimension comparisons and connection checks remain available. Bodies use saved measurement snapshots; choose neutral, female, male or child templates in person details. Templates estimate missing shape. Shoulder-point width is a positioning proxy; notes identify unfitted surface lengths. Changing people leaves panels unchanged.
 
 A valid closed panel works without gauge, panel roles or seams. In Assembly → Panel Placement and Pinning, select a panel, place it in front of the chest, behind the back or over either shoulder, then drag with one finger; two fingers navigate. Pin two top-edge points, tap to add/remove pins, rotate 90°, or reset. For a basic vest, confirm four shoulder and side joins, leaving neckline, armholes and hem open.
 
@@ -128,9 +136,11 @@ Valid 3D previews can be saved with a project and restored when the pattern, bod
 
 After a simulation algorithm update, recalculate older 3D previews. Your 2D pieces, measurements, stitch counts and row counts stay unchanged.
 
-In Debug, enter height and chest for try-on separately in the person menu. Unsewn freehand panels start beside the mannequin. In assembly, choose Place panels one by one. Skip panels to keep their positions. Repositioning clears the pins on that panel. Outer layers indicate placement only. Use diagnostic colors to tell panels apart. Add joins before saving a complete garment preview.
+Enter height and chest for try-on separately in the person menu. Unsewn freehand panels start beside the mannequin. In assembly, choose Place panels one by one. Skip panels to keep their positions. Repositioning clears the pins on that panel. Outer layers indicate placement only. Use diagnostic colors to tell panels apart. Add joins before saving a complete garment preview.
 
-In a free draft, open Structure → Knitting connections. Choose two panels or the same one twice. Tap a start and end on each. Match A to A and B to B. Add another seam with +. Apply supports undo. Points start at 1. Use 2.5 for halfway from point 2 to 3. A lower end number crosses the closing edge. For a patch, tap its lower left corner on the base. Only selected edges are sewn, so leave the pocket mouth out. Check mismatched lengths. Try-on remains in Debug.
+In a free draft, open Structure → Knitting connections. Choose two panels or the same one twice. Tap a start and end on each. Match A to A and B to B. Add another seam with +. Apply supports undo. Points start at 1. Use 2.5 for halfway from point 2 to 3. A lower end number crosses the closing edge. For a patch, tap its lower left corner on the base. Only selected edges are sewn, so leave the pocket mouth out. Check mismatched lengths.
+
+The assembly check on the pattern sheet lists each mismatched seam by line number and length difference. In Knitting connections, tap Next to inspect each highlighted pair. This leaves the pattern unchanged and does not automatically treat extra length as ease.
 
 <a id="piece-colorwork"></a>
 ## Piece colorwork

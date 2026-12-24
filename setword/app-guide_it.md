@@ -262,7 +262,7 @@ Per i nuovi modelli con più pezzi attiva i riferimenti in Livelli e vedi le cuc
 
 Nelle misure calcola la ripresa separatamente usando il bordo misurato e le maglie su 10 cm. Confronta le diminuzioni simmetriche. Le nuove maniche a giro usano la larghezza aperta. Prima di confermare confronta le curve e verifica agio e cuciture.
 
-Durante la manutenzione della prova puoi modificare i modelli 2D, creare schemi e usare i contatori. Verifica separatamente verso delle cuciture, misure e intersezioni.
+Se i controlli 3D falliscono, puoi comunque modificare il modello, creare schemi e usare i contatori.
 
 Per un pezzo disegnato e confermato scegli Riprendi il lavoro nella tabella delle misure. Inserisci i ferri lavorati, la lunghezza misurata e la densità per il resto. Controlla e salva una copia. Originale e cronologia restano invariati. Se mancano ferri, modifica la lunghezza o torna indietro.
 
@@ -294,28 +294,32 @@ Persona e riferimenti sceglie misure, immagini e copie indipendenti della base. 
 
 Anteprima → Confronta con la base parte dal pezzo attuale. Scegli base davanti/dietro e pezzo intero/metà. Indica asse centrale e altezza corrispondente petto/vita, allinea a 1:1 e blocca il riferimento. Un dito sposta solo il riferimento sbloccato; due navigano. Indica sullo stesso lato collo/spalla, punta spalla, centro collo, ascella e fondo per misurare contorni reali, differenze laterali e distanze. Più intervalli o riferimenti mancanti non producono una larghezza unica. Tocca il risultato per evidenziarlo; conferma per salvare basi e posizione, modifica il pezzo e riprendi. Indietro scarta le modifiche. La base può includere stime: differenze non equivalgono ad agio totale, spazio dal corpo, pressione o giudizio di vestibilità.
 
-Nella versione pubblica, toccando il campione 3D nell’editor del modello appare un avviso di manutenzione.
+In Anteprima apri il campione 3D. Quando i pezzi uniti superano i controlli di assemblaggio, caduta e intersezione, puoi ruotare e ingrandire la vista statica. Chiudila per interrompere il calcolo. La forma mostrata non garantisce la vestibilità.
 
-Nelle versioni Debug, posiziona e fissa pannelli chiusi validi in 3D, scegli una maglia di riferimento, quindi avvia, sospendi o riprendi il drappeggio per gravità; un campione con un solo pannello non richiede cuciture. Corpo e materiale includono stime: il risultato serve a osservare forma e drappeggio, senza conclusioni precise su vestibilità o pressione. Aggiorna dopo aver modificato il contorno 2D e salva immagini solo da un risultato attuale, valido e completato.
+Apri Anteprima → Prova 3D. Le immagini non verificate non si possono esportare. Se le lunghezze non coincidono, la simulazione si ferma. Controlla le giunzioni in Assemblaggio. Se disponibile, «Regola giunzioni» mostra in anteprima fianchi più corti e giromanica più profondi. Applica per cambiare le cuciture. Puoi annullare la modifica. Restano i controlli su collisioni e deformazioni. Se cuci solo una parte del bordo, ripeti la prova dopo aver spostato le estremità della cucitura. Controlla che negli angoli i pezzi non si compenetrino e il tessuto non si tenda troppo. Attendi che il tessuto si stabilizzi e superi i controlli prima di valutare il risultato. Durante la caduta i pezzi possono sovrapporsi per un istante.
+
+Posiziona e fissa pannelli chiusi validi in 3D, scegli una maglia di riferimento, quindi avvia, sospendi o riprendi il drappeggio per gravità; un campione con un solo pannello non richiede cuciture. Corpo e materiale includono stime: il risultato serve a osservare forma e drappeggio, senza conclusioni precise su vestibilità o pressione. Aggiorna dopo aver modificato il contorno 2D e salva immagini solo da un risultato attuale, valido e completato.
 
 L’esportazione regola separatamente griglia e Tips espansi, numerati o nascosti. Il salvataggio mantiene tracciati aperti, note, ordine e foglio. Ogni documento ripristina vista, strumento, selezione e confronto confermato senza rieseguire comandi o ripristinare Annulla. Elenchi e file condividono l’ultima anteprima completa salvata con successo, non l’ultimo dettaglio ingrandito o vuoto. I dati precedenti leggibili sono protetti e quelli ignoti non vengono sovrascritti da un documento vuoto.
 
 Durante la beta le strategie integrate sono gratuite: gilet base, pull con spalla scesa e pezzo vuoto. Le strategie candidate (raglan, cardigan, sprone rotondo/quadrato, manica a giro, sbieco) sono nascoste; i progetti esistenti restano apribili ma non creabili dal catalogo. Le strategie locali/importate possono essere sbloccate singolarmente senza abbonamento, oppure usate con un abbonamento attivo; i modelli personali e gli strumenti di creazione restano per i membri. La preparazione è gratuita; la creazione di schemi e contatori verifica l’abbonamento. L’esportazione di immagine e PDF tecnico è gratuita. Preset multipli e import/export di pacchetti restano per i membri.
 
-Nelle versioni Debug, le anteprime 3D valide possono essere salvate con un progetto e ripristinate se il modello, il corpo e le condizioni di simulazione corrispondono ancora. Le modifiche ai dati richiedono una nuova simulazione; i risultati non riusciti o incompleti non sovrascrivono l’ultima anteprima valida salvata.
+Le anteprime 3D valide possono essere salvate con un progetto e ripristinate se il modello, il corpo e le condizioni di simulazione corrispondono ancora. Le modifiche ai dati richiedono una nuova simulazione; i risultati non riusciti o incompleti non sovrascrivono l’ultima anteprima valida salvata.
 
 Dopo un aggiornamento dell’algoritmo di simulazione, ricalcola le anteprime 3D precedenti. I pezzi in 2D, le misure e i conteggi di maglie e ferri restano invariati.
 
-In modalità Debug puoi inserire altezza e circonferenza torace per la prova nel menu della persona. I pezzi liberi non cuciti appaiono ai lati del manichino. Nel montaggio posiziona un pezzo alla volta oppure saltalo. Riposizionare un pezzo ne rimuove gli spilli. Gli strati esterni indicano solo la posizione. Distingui i pezzi con i colori di controllo e uniscili prima di salvare l’anteprima del capo completo.
+Puoi inserire altezza e circonferenza torace per la prova nel menu della persona. I pezzi liberi non cuciti appaiono ai lati del manichino. Nel montaggio posiziona un pezzo alla volta oppure saltalo. Riposizionare un pezzo ne rimuove gli spilli. Gli strati esterni indicano solo la posizione. Distingui i pezzi con i colori di controllo e uniscili prima di salvare l’anteprima del capo completo.
 
-Nel disegno libero apri i collegamenti in Struttura. Scegli due pezzi o lo stesso due volte. Tocca inizio e fine su ciascuno, abbinando A con A e B con B. Aggiungi con +. Puoi annullare dopo aver applicato. I punti iniziano da 1. Usa 2.5 a metà fra 2 e 3. Un numero finale minore attraversa il bordo di chiusura. Tocca sulla base la posizione in basso a sinistra dell’applicazione. Escludi l’apertura della tasca. Controlla le lunghezze. Prova solo in Debug.
+Nel disegno libero apri i collegamenti in Struttura. Scegli due pezzi o lo stesso due volte. Tocca inizio e fine su ciascuno, abbinando A con A e B con B. Aggiungi con +. Puoi annullare dopo aver applicato. I punti iniziano da 1. Usa 2.5 a metà fra 2 e 3. Un numero finale minore attraversa il bordo di chiusura. Tocca sulla base la posizione in basso a sinistra dell’applicazione. Escludi l’apertura della tasca. Controlla le lunghezze.
+
+Il controllo di assemblaggio nella scheda del modello mostra il numero di riga e la differenza di lunghezza delle cuciture non corrispondenti. Nei collegamenti tocca «Avanti» per verificare i bordi evidenziati. Il modello rimane invariato e la lunghezza in eccesso non viene considerata automaticamente come agio di montaggio.
 
 <a id="knitting-chart"></a>
 ## Grafici di lavoro a maglia
 
 Il nome dello schema compare nella parte superiore dell’editor. Per leggere il nome completo o modificarlo, apri Impostazioni → Nome.
 
-Gli utenti gratuiti possono creare fino a 5 grafici a maglia. Dopo aver raggiunto 5, la creazione o l'importazione di un altro grafico richiede un abbonamento; i grafici esistenti rimangono disponibili per l'apertura e la modifica. La regola di adesione esistente per le grandi tele per maglieria è invariata.
+Gli utenti gratuiti possono creare fino a 2 grafici a maglia. Dopo aver raggiunto 2, la creazione o l'importazione di un altro grafico richiede un abbonamento; i grafici esistenti rimangono disponibili per l'apertura e la modifica. La regola di adesione esistente per le grandi tele per maglieria è invariata.
 
 L'editor del grafico a maglia memorizza i colori e i simboli del punto nelle celle della griglia. È adatto per grafici a punti, colori intrecciati, punto croce e pixel art.
 
@@ -387,7 +391,7 @@ Il nome dello schema compare nella parte superiore dell’editor. Per leggere il
 
 I diagrammi all’uncinetto integrati in Scopri includono istruzioni passo dopo passo. Nell’editor uncinetto, apri Istruzioni per seguire il modello. Usa Precedente e Successivo per passare da un passaggio all’altro oppure seleziona Vai al diagramma per vedere i simboli del passaggio corrente. Puoi anche toccare un simbolo del diagramma per trovare il passaggio associato. La lettura delle istruzioni è indipendente dai contatori del progetto e non ne modifica i valori. Apri Tutti i passaggi per modificarli. Durante la modifica, tocca o trascina per selezionare gli elementi del diagramma, quindi scegli Completa collegamento. Le note già presenti nei vecchi diagrammi restano consultabili. Se i punti e la disposizione di un diagramma integrato già salvato coincidono con l’originale, quando apri le istruzioni vengono caricati anche i passaggi integrati.
 
-Gli utenti gratuiti possono creare fino a 5 grafici all'uncinetto. Dopo aver raggiunto 5, la creazione o l'importazione di un altro grafico richiede un abbonamento, mentre i grafici esistenti rimangono disponibili per l'apertura e la modifica.
+Gli utenti gratuiti possono creare fino a 2 grafici all'uncinetto. Dopo aver raggiunto 2, la creazione o l'importazione di un altro grafico richiede un abbonamento, mentre i grafici esistenti rimangono disponibili per l'apertura e la modifica.
 
 L'editor all'uncinetto utilizza una tela libera e non è limitato alla griglia del lavoro a maglia.
 
@@ -497,9 +501,16 @@ Un pacchetto di progetto completo non sostituisce un backup completo della libre
 <a id="membership"></a>
 ## Appartenenza
 
-La navigazione di base e l'accesso ai contenuti esistenti rimangono disponibili ove possibile. Il trasferimento in batch, i pacchetti di progetto completi, le indennità di creazione più elevate e alcune azioni di modifica professionali richiedono l'iscrizione. Il messaggio mostrato al punto di utilizzo è l'attuale fonte di verità.
+Puoi consultare gratuitamente i contenuti salvati. L’iscrizione offre esportazione in blocco, pacchetti di progetto completi, limiti più alti e alcuni strumenti avanzati. Consulta le indicazioni che appaiono quando usi la funzione.
 
-I nuovi utenti possono ricevere una prova completa di 7 giorni quando creano il primo progetto. Nessun addebito automatico; al termine l’app torna alla versione gratuita. Dopo aver cambiato dispositivo o reinstallato l'app, apri la pagina dell'iscrizione in Impostazioni e usa Ripristina acquisti.
+- **Inizia la prova.** Se hai diritto alla prova, i 7 giorni di accesso completo iniziano automaticamente alla prima apertura della Home. Tocca il pulsante di avvio per proseguire. Al termine tornerai alla versione gratuita senza addebiti automatici.
+- 1 progetto, 1 cartamodello, 1 nota di lavoro e 10 schede filato. 2 schemi ai ferri e 2 all’uncinetto. Griglia ai ferri fino a 16 × 16. Gli esempi iniziali non contano.
+- La versione gratuita consente di conservare un cartamodello alla volta. Le bozze vuote non contano. Per creare un secondo cartamodello occorre essere membri. Puoi ancora aprire, modificare, salvare ed eliminare quelli esistenti.
+- **Usa una funzione riservata.** Tocca la funzione per avviare la prova se disponibile o vedere le offerte. Se chiudi l’invito, tocca di nuovo la funzione per riaprirlo. Alcune operazioni riprendono automaticamente quando la prova o l’acquisto diventano attivi.
+- **Confronta i piani.** In “Iscrizione e acquisti” puoi confrontare le funzioni gratuite e quelle riservate. Il piano annuale viene addebitato una volta all’anno. Il costo mensile equivalente serve solo per il confronto. Puoi anche scegliere il piano mensile o acquistare l’accesso a vita in un’unica soluzione.
+- **Rivedi la prova.** Torna nell’area di lavoro negli ultimi due giorni della prova e dopo la scadenza per vedere gli editor aperti su questo dispositivo durante la prova.
+
+Se cambi dispositivo o reinstalli l’app, apri “Iscrizione e acquisti” nelle impostazioni e tocca “Ripristina acquisti”.
 
 <a id="settings-help"></a>
 ## Impostazioni e aiuto
@@ -549,7 +560,11 @@ Tieni premuto un elemento nel gruppo e trascinalo per riordinarlo. Le modifiche 
 
 ## Strategie di modelli e pullover completi
 
-Cartamodelli include creazione, file, registrazioni, modelli, preimpostazioni, campioni e persone. Scegli ferri o uncinetto, poi disegno libero, modello base, strategia o modello salvato. Il disegno libero apre subito una griglia vuota; persona e tensione si aggiungono in seguito. Tutti i percorsi arrivano alla stessa tela. Restano i collegamenti a lavori e cartelle. Tieni premuta una voce della libreria per eliminarla dopo conferma.
+Cartamodelli include creazione, file, registrazioni, modelli, preimpostazioni, campioni e persone. Dalla schermata iniziale apri Cartamodelli → Nuovo modello e scegli disegno libero, modello base, strategia o modello salvato. Il disegno libero apre subito una griglia vuota; persona e tensione si aggiungono in seguito. Tutti i percorsi arrivano alla stessa tela. Restano i collegamenti a lavori e cartelle. Tieni premuta una voce della libreria per eliminarla dopo conferma.
+
+Se il contorno si incrocia, tocca **Individua** e sposta un punto vicino al cerchio giallo. Controlla le estremità prima di unirle. In modalità nodi, tocca A, **Misura A–B** e poi B sullo stesso pezzo. Imposta la distanza orizzontale o verticale secondo le frecce. Si muove solo B. Tocca **Fine misura**.
+
+Tocca un bordo per pezzo o i suoi estremi in ordine. Verifica le frecce A → B e la differenza di lunghezza. Usa **Modifica coordinate** per precisare i segmenti.
 
 "My Pattern Strategies" crea copie limitate di built-in. È possibile modificare il nome, la versione, le dimensioni e il componente compatibile con collo rotondo/V, quindi importare o esportare i pacchetti `.linepatternstrategy`. I pacchetti non possono eseguire script o codice di rete e sono convalidati per dimensioni, schema, versione di conoscenza, grafico di costruzione e fabbrica registrata. I progetti esistenti mantengono la loro istantanea di creazione; gli aggiornamenti della strategia creano una copia invece di sovrascrivere l'originale. La condivisione di CloudKit non è inclusa in questa versione.
 

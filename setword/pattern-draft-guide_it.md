@@ -11,7 +11,11 @@ hide_page_title: true
 <a id="create"></a>
 ## Creare
 
-Cartamodelli include creazione, file, registrazioni, modelli, preimpostazioni, campioni e persone. Scegli ferri o uncinetto, poi disegno libero, modello base, strategia o modello salvato. Il disegno libero apre subito una griglia vuota; persona e tensione si aggiungono in seguito. Tutti i percorsi arrivano alla stessa tela. Restano i collegamenti a lavori e cartelle. Tieni premuta una voce della libreria per eliminarla dopo conferma.
+Cartamodelli include creazione, file, registrazioni, modelli, preimpostazioni, campioni e persone. Dalla schermata iniziale apri Cartamodelli → Nuovo modello e scegli disegno libero, modello base, strategia o modello salvato. Il disegno libero apre subito una griglia vuota; persona e tensione si aggiungono in seguito. Tutti i percorsi arrivano alla stessa tela. Restano i collegamenti a lavori e cartelle. Tieni premuta una voce della libreria per eliminarla dopo conferma.
+
+Se il contorno si incrocia, tocca **Individua** e sposta un punto vicino al cerchio giallo. Controlla le estremità prima di unirle. In modalità nodi, tocca A, **Misura A–B** e poi B sullo stesso pezzo. Imposta la distanza orizzontale o verticale secondo le frecce. Si muove solo B. Tocca **Fine misura**.
+
+Tocca un bordo per pezzo o i suoi estremi in ordine. Verifica le frecce A → B e la differenza di lunghezza. Usa **Modifica coordinate** per precisare i segmenti.
 
 <a id="canvas"></a>
 ## Tela
@@ -36,7 +40,7 @@ Per i nuovi modelli con più pezzi attiva i riferimenti in Livelli e vedi le cuc
 
 Nelle misure calcola la ripresa separatamente usando il bordo misurato e le maglie su 10 cm. Confronta le diminuzioni simmetriche. Le nuove maniche a giro usano la larghezza aperta. Prima di confermare confronta le curve e verifica agio e cuciture.
 
-Durante la manutenzione della prova puoi modificare i modelli 2D, creare schemi e usare i contatori. Verifica separatamente verso delle cuciture, misure e intersezioni.
+Se i controlli 3D falliscono, puoi comunque modificare il modello, creare schemi e usare i contatori.
 
 Per un pezzo disegnato e confermato scegli Riprendi il lavoro nella tabella delle misure. Inserisci i ferri lavorati, la lunghezza misurata e la densità per il resto. Controlla e salva una copia. Originale e cronologia restano invariati. Se mancano ferri, modifica la lunghezza o torna indietro.
 
@@ -87,6 +91,8 @@ Persona e riferimenti sceglie misure, immagini e copie indipendenti della base. 
 <a id="membership"></a>
 ## Versione gratuita e abbonamento
 
+La versione gratuita consente di conservare un cartamodello alla volta. Le bozze vuote non contano. Per creare un secondo cartamodello occorre essere membri. Puoi ancora aprire, modificare, salvare ed eliminare quelli esistenti.
+
 Durante la beta le strategie integrate sono gratuite: gilet base, pull con spalla scesa e pezzo vuoto. Le strategie candidate (raglan, cardigan, sprone rotondo/quadrato, manica a giro, sbieco) sono nascoste; i progetti esistenti restano apribili ma non creabili dal catalogo. Le strategie locali/importate possono essere sbloccate singolarmente senza abbonamento, oppure usate con un abbonamento attivo; i modelli personali e gli strumenti di creazione restano per i membri. La preparazione è gratuita; la creazione di schemi e contatori verifica l’abbonamento. L’esportazione di immagine e PDF tecnico è gratuita. Preset multipli e import/export di pacchetti restano per i membri.
 
 
@@ -110,9 +116,11 @@ Anteprima → Confronta con la base parte dal pezzo attuale. Scegli base davanti
 <a id="try-on-3d"></a>
 ## Campioni 3D e simulazione con materiale di riferimento
 
-Nella versione pubblica, toccando il campione 3D nell’editor del modello appare un avviso di manutenzione. Le istruzioni 3D qui sotto si applicano alle versioni Debug.
+In Anteprima apri il campione 3D. Quando i pezzi uniti superano i controlli di assemblaggio, caduta e intersezione, puoi ruotare e ingrandire la vista statica. Chiudila per interrompere il calcolo. La forma mostrata non garantisce la vestibilità.
 
-Apri Anteprima → Campione 3D o lo spazio 3D: Persona, Assemblaggio, Drappeggio, Visualizzazione, Camera e Regola. Restano disponibili tutti i modelli base del corpo, i confronti dimensionali 2D e i controlli dei collegamenti. Il corpo usa un’istantanea salvata delle misure; nella scheda persona scegli un modello neutro, femminile, maschile o bambino. Le forme mancanti sono stimate dal modello. La distanza tra i punti delle spalle è un riferimento di posizionamento; le lunghezze di superficie non adattate mantengono le note. Cambiare persona non modifica i pannelli.
+Apri Anteprima → Prova 3D. Le immagini non verificate non si possono esportare. Se le lunghezze non coincidono, la simulazione si ferma. Controlla le giunzioni in Assemblaggio. Se disponibile, «Regola giunzioni» mostra in anteprima fianchi più corti e giromanica più profondi. Applica per cambiare le cuciture. Puoi annullare la modifica. Restano i controlli su collisioni e deformazioni. Se cuci solo una parte del bordo, ripeti la prova dopo aver spostato le estremità della cucitura. Controlla che negli angoli i pezzi non si compenetrino e il tessuto non si tenda troppo. Attendi che il tessuto si stabilizzi e superi i controlli prima di valutare il risultato. Durante la caduta i pezzi possono sovrapporsi per un istante.
+
+Apri Anteprima → Prova 3D: Persona, Assemblaggio, Drappeggio, Visualizzazione, Camera e Regola. Restano disponibili tutti i modelli base del corpo, i confronti dimensionali 2D e i controlli dei collegamenti. Il corpo usa un’istantanea salvata delle misure; nella scheda persona scegli un modello neutro, femminile, maschile o bambino. Le forme mancanti sono stimate dal modello. La distanza tra i punti delle spalle è un riferimento di posizionamento; le lunghezze di superficie non adattate mantengono le note. Cambiare persona non modifica i pannelli.
 
 Basta un pannello chiuso valido, senza campione di tensione, ruoli o cuciture preliminari. In Assemblaggio → Posizionamento e fissaggio dei pannelli, seleziona un pannello, mettilo davanti al torace, dietro la schiena o su una spalla, poi trascinalo con un dito; due dita controllano la vista. Fissa due punti superiori, aggiungi o rimuovi fissaggi con un tocco, ruota di 90° o ripristina. Per un gilet base, conferma quattro giunzioni su spalle e fianchi, lasciando aperti scollo, giromanica e orlo.
 
@@ -128,9 +136,11 @@ Le anteprime 3D valide possono essere salvate con un progetto e ripristinate se 
 
 Dopo un aggiornamento dell’algoritmo di simulazione, ricalcola le anteprime 3D precedenti. I pezzi in 2D, le misure e i conteggi di maglie e ferri restano invariati.
 
-In modalità Debug puoi inserire altezza e circonferenza torace per la prova nel menu della persona. I pezzi liberi non cuciti appaiono ai lati del manichino. Nel montaggio posiziona un pezzo alla volta oppure saltalo. Riposizionare un pezzo ne rimuove gli spilli. Gli strati esterni indicano solo la posizione. Distingui i pezzi con i colori di controllo e uniscili prima di salvare l’anteprima del capo completo.
+Puoi inserire altezza e circonferenza torace per la prova nel menu della persona. I pezzi liberi non cuciti appaiono ai lati del manichino. Nel montaggio posiziona un pezzo alla volta oppure saltalo. Riposizionare un pezzo ne rimuove gli spilli. Gli strati esterni indicano solo la posizione. Distingui i pezzi con i colori di controllo e uniscili prima di salvare l’anteprima del capo completo.
 
-Nel disegno libero apri i collegamenti in Struttura. Scegli due pezzi o lo stesso due volte. Tocca inizio e fine su ciascuno, abbinando A con A e B con B. Aggiungi con +. Puoi annullare dopo aver applicato. I punti iniziano da 1. Usa 2.5 a metà fra 2 e 3. Un numero finale minore attraversa il bordo di chiusura. Tocca sulla base la posizione in basso a sinistra dell’applicazione. Escludi l’apertura della tasca. Controlla le lunghezze. Prova solo in Debug.
+Nel disegno libero apri i collegamenti in Struttura. Scegli due pezzi o lo stesso due volte. Tocca inizio e fine su ciascuno, abbinando A con A e B con B. Aggiungi con +. Puoi annullare dopo aver applicato. I punti iniziano da 1. Usa 2.5 a metà fra 2 e 3. Un numero finale minore attraversa il bordo di chiusura. Tocca sulla base la posizione in basso a sinistra dell’applicazione. Escludi l’apertura della tasca. Controlla le lunghezze.
+
+Il controllo di assemblaggio nella scheda del modello mostra il numero di riga e la differenza di lunghezza delle cuciture non corrispondenti. Nei collegamenti tocca «Avanti» per verificare i bordi evidenziati. Il modello rimane invariato e la lunghezza in eccesso non viene considerata automaticamente come agio di montaggio.
 
 <a id="piece-colorwork"></a>
 ## Jacquard del pezzo

@@ -76,7 +76,7 @@ Touchez **Pages** dans la barre inférieure pour afficher les miniatures :
 - Touchez `...` sur la miniature sélectionnée pour ajouter, modifier ou supprimer son étiquette.
 - Chaque page ne peut avoir qu’une seule étiquette.
 
-Les utilisateurs gratuits peuvent créer jusqu’à trois étiquettes. Les étiquettes existantes restent modifiables et supprimables.
+Les utilisateurs gratuits peuvent créer jusqu’à deux étiquettes. Les étiquettes existantes restent modifiables et supprimables.
 
 ## Ajouter des composants
 
@@ -180,7 +180,7 @@ Chaque projet contient au moins un compteur.
 
 Une page horizontale affiche jusqu’à trois compteurs. Balayez horizontalement pour voir les suivants ; l’indicateur supérieur montre la page actuelle. Le bouton en haut à droite alterne entre hauteur complète et compacte.
 
-Les utilisateurs gratuits peuvent utiliser jusqu’à trois compteurs.
+Les utilisateurs gratuits peuvent utiliser jusqu’à deux compteurs.
 
 Dans les notes, ouvrez le menu d’un compteur ou maintenez-le enfoncé, puis choisissez Lier à l’Apple Watch. Une icône marque le compteur lié. Le menu montre en haut à droite permet de changer de cible. La montre commande uniquement le compteur sélectionné. Vous pouvez tourner les pages, masquer le panneau ou changer d’app tout en comptant si la connexion est maintenue. Quitter le lecteur met la collaboration en pause. Revenez à la même note pour reprendre. Vous pouvez augmenter ou diminuer le compteur plusieurs fois de suite sur l’Apple Watch. Les valeurs prévisibles s’affichent immédiatement et le nombre d’actions en attente apparaît en dessous. L’iPhone enregistre et confirme les actions dans l’ordre. Les actions se mettent en pause si une confirmation sur iPhone est nécessaire. Vérifiez les actions non confirmées si vous changez de cible ou de réglage.
 

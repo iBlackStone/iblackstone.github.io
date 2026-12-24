@@ -11,7 +11,11 @@ hide_page_title: true
 <a id="create"></a>
 ## Créer
 
-Patrons regroupe création, fichiers, historique, modèles, préréglages, échantillons et personnes. Choisissez tricot ou crochet, puis dessin libre, patron de base, stratégie ou modèle. Le dessin libre ouvre immédiatement une grille vide ; personne et tension peuvent être ajoutées plus tard. Tous les départs mènent au même canevas. Les liens aux ouvrages et dossiers sont conservés. Un appui long sur une entrée permet sa suppression après confirmation.
+Patrons regroupe création, fichiers, historique, modèles, préréglages, échantillons et personnes. Depuis l’accueil, ouvrez Patrons → Nouveau patron et choisissez dessin libre, patron de base, stratégie ou modèle. Le dessin libre ouvre immédiatement une grille vide ; personne et tension peuvent être ajoutées plus tard. Tous les départs mènent au même canevas. Les liens aux ouvrages et dossiers sont conservés. Un appui long sur une entrée permet sa suppression après confirmation.
+
+Si le contour se croise, touchez **Localiser** et déplacez un point près du cercle jaune. Vérifiez les extrémités avant de les relier. En mode points, touchez A, **Mesurer A–B**, puis B sur la même pièce. Réglez la distance horizontale ou verticale selon les flèches. Seul B se déplace. Touchez **Terminer**.
+
+Touchez un bord par pièce ou ses deux extrémités dans l’ordre. Vérifiez les flèches A → B et l’écart de longueur. Utilisez **Modifier les coordonnées** pour préciser les segments.
 
 <a id="canvas"></a>
 ## Canevas
@@ -36,7 +40,7 @@ Pour plusieurs pièces, activez les références dans Calques et consultez les c
 
 Dans les mesures, estimez séparément le relevage avec la longueur mesurée et les mailles sur 10 cm. Comparez les diminutions symétriques. Les nouvelles manches montées utilisent la largeur dépliée. Comparez les courbes avant validation et vérifiez l’aisance et les coutures.
 
-Pendant la maintenance de l’essayage, le patron 2D, les grilles et les compteurs restent disponibles. Vérifiez séparément les coutures, les mensurations et les intersections.
+Si les contrôles 3D échouent, vous pouvez toujours modifier le patron, créer des grilles et utiliser les compteurs.
 
 Pour une pièce dessinée et confirmée, choisissez Reprendre le tricot dans le tableau des mesures. Indiquez les rangs tricotés, la longueur et la densité restante. Vérifiez puis enregistrez une copie. L’original et le journal restent intacts. S’il manque des rangs, ajustez la longueur ou revenez en arrière.
 
@@ -87,6 +91,8 @@ Personne et références choisit mesures, images et copies indépendantes du gab
 <a id="membership"></a>
 ## Version gratuite et abonnement
 
+La version gratuite permet de conserver un seul patron à la fois. Les brouillons vides ne comptent pas. Créer un deuxième patron nécessite une adhésion. Vous pouvez toujours ouvrir, modifier, enregistrer et supprimer vos patrons existants.
+
 Pendant la bêta, les stratégies intégrées sont gratuites : gilet de base, pull à épaules tombantes et pièce vierge. Les stratégies candidates (raglan, gilet, empiècement rond/carré, manche montée, biais) sont masquées ; les projets existants restent ouvrables, sans création depuis le catalogue. Les stratégies locales/importées peuvent être débloquées individuellement sans abonnement, ou utilisées avec un abonnement actif ; les modèles personnels et les outils de création restent réservés aux membres. La préparation est gratuite ; la création des grilles et compteurs vérifie l’abonnement. L’export de l’image et du PDF de fiche technique est gratuit. Les préréglages multiples et l’import/export de paquets restent réservés.
 
 
@@ -110,9 +116,11 @@ Aperçu → Comparer au gabarit part de la pièce actuelle. Choisissez le devant
 <a id="try-on-3d"></a>
 ## Échantillons 3D et simulation avec un matériau de référence
 
-Dans la version publique, le bouton d’échantillon 3D de l’éditeur de patrons affiche un avis de maintenance. Les opérations 3D ci-dessous s’appliquent aux versions Debug.
+Dans Aperçu, ouvrez l’échantillon 3D. Une fois l’assemblage, le tombé et les intersections vérifiés, faites pivoter ou agrandissez le résultat fixe. Fermez la vue pour interrompre le calcul. La forme affichée ne garantit pas l’ajustement.
 
-Ouvrez Aperçu → Échantillon 3D ou l’espace 3D : Personne, Assemblage, Drapé, Affichage, Caméra et Ajuster. Les patrons de base, comparaisons de dimensions 2D et vérifications des connexions restent disponibles. Le corps utilise un instantané enregistré des mesures ; choisissez un modèle neutre, féminin, masculin ou enfant dans la fiche de la personne. Les formes manquantes sont estimées par le modèle. La distance entre les points d’épaule sert de repère de placement ; les longueurs de surface non ajustées restent annotées. Changer de personne ne modifie pas les panneaux.
+Ouvrez Aperçu → Essayage 3D. Les images non vérifiées ne sont pas exportables. Si les longueurs diffèrent, la simulation se met en pause. Vérifiez les coutures dans Assemblage. Si « Ajuster les jonctions » apparaît, prévisualisez les coutures latérales raccourcies et les emmanchures plus profondes. Appliquez pour modifier les coutures. Vous pouvez annuler. Les contrôles de collision et de déformation restent actifs. Si vous ne cousez qu’une partie du bord, relancez l’essayage après avoir déplacé les extrémités de la couture. Vérifiez aux angles que les pièces ne se traversent pas et que le tissu ne s’étire pas trop. Attendez que le tissu se stabilise et que les contrôles soient réussis avant de juger le résultat. Les pièces peuvent se chevaucher brièvement pendant la simulation.
+
+Ouvrez Aperçu → Essayage 3D : Personne, Assemblage, Drapé, Affichage, Caméra et Ajuster. Les patrons de base, comparaisons de dimensions 2D et vérifications des connexions restent disponibles. Le corps utilise un instantané enregistré des mesures ; choisissez un modèle neutre, féminin, masculin ou enfant dans la fiche de la personne. Les formes manquantes sont estimées par le modèle. La distance entre les points d’épaule sert de repère de placement ; les longueurs de surface non ajustées restent annotées. Changer de personne ne modifie pas les panneaux.
 
 Un panneau fermé valide suffit, sans jauge, rôle ni couture préalable. Dans Assemblage → Placement et fixation des panneaux, sélectionnez un panneau, placez-le devant la poitrine, dans le dos ou sur une épaule, puis déplacez-le avec un doigt ; deux doigts commandent la vue. Fixez deux points du bord supérieur, ajoutez ou retirez des fixations par toucher, tournez de 90° ou réinitialisez. Pour un débardeur simple, confirmez quatre assemblages aux épaules et aux côtés, en laissant encolure, emmanchures et ourlet ouverts.
 
@@ -128,9 +136,11 @@ Les aperçus 3D valides peuvent être enregistrés avec un projet et restaurés 
 
 Après une mise à jour de l’algorithme de simulation, recalculez les anciens aperçus 3D. Les pièces en 2D, les mesures et les nombres de mailles et de rangs restent inchangés.
 
-En mode Debug, saisissez la taille et le tour de poitrine pour l’essayage dans le menu du mannequin. Les pièces libres non cousues apparaissent de part et d’autre du mannequin. Dans l’assemblage, placez les pièces une à une ou passez une pièce. Replacer une pièce efface ses épingles. Les couches extérieures indiquent seulement une position. Distinguez les pièces par les couleurs de contrôle et ajoutez les assemblages avant d’enregistrer le vêtement entier.
+Saisissez la taille et le tour de poitrine pour l’essayage dans le menu du mannequin. Les pièces libres non cousues apparaissent de part et d’autre du mannequin. Dans l’assemblage, placez les pièces une à une ou passez une pièce. Replacer une pièce efface ses épingles. Les couches extérieures indiquent seulement une position. Distinguez les pièces par les couleurs de contrôle et ajoutez les assemblages avant d’enregistrer le vêtement entier.
 
-Dans un dessin libre, ouvrez les assemblages sous Structure. Sélectionnez deux pièces ou deux fois la même. Touchez le début et la fin de chaque côté. Faites coïncider A avec A et B avec B. Ajoutez avec +. L’application est annulable. Les points commencent à 1. Saisissez 2.5 à mi-chemin entre 2 et 3. Un numéro final inférieur franchit le bord de fermeture. Placez le coin inférieur gauche de l’appliqué sur le fond. Ne sélectionnez pas l’ouverture de poche. Vérifiez les écarts de longueur. Essayage en mode Debug uniquement.
+Dans un dessin libre, ouvrez les assemblages sous Structure. Sélectionnez deux pièces ou deux fois la même. Touchez le début et la fin de chaque côté. Faites coïncider A avec A et B avec B. Ajoutez avec +. L’application est annulable. Les points commencent à 1. Saisissez 2.5 à mi-chemin entre 2 et 3. Un numéro final inférieur franchit le bord de fermeture. Placez le coin inférieur gauche de l’appliqué sur le fond. Ne sélectionnez pas l’ouverture de poche. Vérifiez les écarts de longueur.
+
+Le contrôle d’assemblage de la fiche du patron indique le numéro de ligne et l’écart de longueur de chaque couture concernée. Dans les assemblages, touchez « Suivant » pour examiner les bords en surbrillance. Le patron reste inchangé et le surplus ne compte pas automatiquement comme embu.
 
 <a id="piece-colorwork"></a>
 ## Jacquard de pièce

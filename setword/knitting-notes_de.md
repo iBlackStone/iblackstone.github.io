@@ -76,7 +76,7 @@ Tippen Sie auf **Seiten**, um das Miniaturansichtsfeld zu öffnen:
 - Tippen Sie auf `...` auf der ausgewählten Miniaturansicht, um ein Label hinzuzufügen, zu bearbeiten oder zu löschen.
 - Jede Seite kann ein Etikett haben.
 
-Kostenlose Benutzer können bis zu drei Seitenbeschriftungen erstellen. Vorhandene Etiketten können weiterhin bearbeitet oder gelöscht werden.
+Kostenlose Benutzer können bis zu zwei Seitenbeschriftungen erstellen. Vorhandene Etiketten können weiterhin bearbeitet oder gelöscht werden.
 
 ## Seitenkomponenten hinzufügen
 
@@ -180,7 +180,7 @@ Jedes Stricknotizen-Projekt enthält mindestens einen Zähler.
 
 Jede horizontale Zählerseite zeigt bis zu drei Zähler an. Wischen Sie horizontal, wenn es mehr als drei sind; oben erscheint eine Seitenanzeige. Verwenden Sie die obere rechte Taste, um zwischen voller und kompakter Höhe zu wechseln.
 
-Kostenlose Benutzer können bis zu drei Zähler verwenden.
+Kostenlose Benutzer können bis zu zwei Zähler verwenden.
 
 Öffne in einer Stricknotiz das Zählermenü oder halte den Zähler gedrückt und wähle Mit Apple Watch verbinden. Ein Watch-Symbol markiert den verbundenen Zähler. Im Watch-Menü oben rechts kannst du das Ziel wechseln. Die Watch steuert nur den ausgewählten Zähler. Beim Umblättern, Ausblenden des Felds oder Wechsel zu einer anderen App kannst du bei bestehender Verbindung weiterzählen. Das Verlassen des Lesers pausiert die Zusammenarbeit. Kehre zur selben Notiz zurück, um fortzufahren. Auf der Apple Watch kannst du mehrmals hintereinander erhöhen oder verringern. Berechenbare Werte erscheinen sofort, offene Aktionen darunter. Das iPhone speichert und bestätigt die Aktionen der Reihe nach. Ist eine Bestätigung auf dem iPhone nötig, pausieren die Aktionen bis dahin. Prüfe unbestätigte Aktionen, wenn du Ziel oder Zähleinstellungen änderst.
 
