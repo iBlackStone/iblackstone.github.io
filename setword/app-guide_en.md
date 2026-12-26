@@ -240,6 +240,8 @@ Collaboration settings are separate for counters, knitting charts, notes and cro
 <a id="pattern-drafting"></a>
 ## Smart Pattern Drafting
 
+The CYC 2018 men’s back length ends at the hip. Measure to the waist separately. Check the prompt before changing standard sizes, as missing measurements will be cleared. Enter the child’s actual height for a child mannequin. Saving a profile creates a new snapshot and leaves existing patterns unchanged.
+
 Draw → Snapping uses the visible centimeter grid, adapting its step with zoom. Targets include piece/image/sketch edges and centers, guides and visible body-block center, chest and waist lines. Locked targets remain usable; hidden targets are excluded. Orange points and dashed lines show a match; dragging away releases it. Text aligns by its center, Tips/callouts by position. Brush strokes, curve handles and dimension labels remain free. Person, comparison, paper and object-property menus anchor to the selected row.
 
 One finger or a pen uses the active tool; two fingers pan and pinch to zoom. Select an object before dragging. Hold overlapping objects to choose one, or use the object panel. Draw → Geometry offers saved construction points, two-tap or dragged straight lines, polylines, rectangles and center-to-edge circles. Keep paths open, continue them or explicitly close them. In Edit → Nodes, drag a selected segment’s midpoint to bend it with endpoints fixed; square handles refine curves. Brush and eraser handle sketches. Convert a single sketch through preview and confirmation into an independent piece, retaining the stroke. Connecting open paths creates a previewed continuous copy and retains originals and annotations. Continuous actions can be undone.

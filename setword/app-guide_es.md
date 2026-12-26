@@ -242,6 +242,8 @@ Los ajustes se separan para contadores, gráficos de punto, notas y ganchillo. L
 <a id="pattern-drafting"></a>
 ## Redacción de patrones inteligentes
 
+La longitud de espalda masculina del CYC 2018 llega a la cadera. Mide hasta la cintura por separado. Revisa el aviso antes de cambiar de talla estándar, ya que se borrarán las medidas no incluidas. Para el maniquí infantil introduce la estatura real. Guardar el perfil crea una nueva instantánea y mantiene intactos los patrones existentes.
+
 Dibujar → Ajuste utiliza la cuadrícula visible en cm y adapta el paso al zoom. Incluye bordes y centros de piezas, imágenes y bocetos, guías y líneas centrales/de pecho/cintura del patrón base visible. Los destinos bloqueados siguen disponibles; los ocultos se excluyen. Puntos naranjas y líneas discontinuas indican el ajuste; arrastra lejos para soltarlo. Texto por centro, Tips y llamadas por posición. Pincel, controles de curva y etiquetas quedan libres. Los menús de persona, comparación, papel y propiedades se anclan a la fila pulsada.
 
 Un dedo o el lápiz usa la herramienta activa; dos dedos desplazan y amplían. Selecciona antes de arrastrar; mantén pulsado o usa el panel para elegir objetos superpuestos. Dibujar → Geometría ofrece puntos guardados, rectas con dos toques o arrastre, polilíneas, rectángulos y círculos desde el centro. Conserva abierto, continúa o cierra explícitamente el trazado. Editar → Nodos permite curvar el punto medio con extremos fijos y afinar con controles cuadrados. Pincel y goma trabajan sobre bocetos. Un trazo se convierte en pieza independiente tras confirmar la vista previa, conservando el original. Unir trazados abiertos crea una copia continua y conserva originales y notas. Las acciones continuas se pueden deshacer.

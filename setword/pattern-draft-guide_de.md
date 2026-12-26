@@ -11,6 +11,8 @@ Hide_page_title: wahr
 <a id="create"></a>
 ## Schaffen
 
+Die Rückenlänge für Herren nach CYC 2018 reicht bis zur Hüfte. Miss die Länge bis zur Taille separat. Prüfe vor dem Größenwechsel den Hinweis, da fehlende Maße gelöscht werden. Gib für die Kinderfigur die tatsächliche Körpergröße ein. Das Speichern des Profils erzeugt einen neuen Stand und lässt bestehende Schnittmuster unverändert.
+
 Schnittmuster umfasst neue Entwürfe, Dateien, Einträge, Vorlagen, Voreinstellungen, Maschenproben und Personen. Wähle auf der Startseite unter Schnittmuster → Neues Muster freies Zeichnen, Körpergrundschnitt, Strategie oder Vorlage. Freies Zeichnen öffnet sofort ein leeres Raster; Person und Maschenprobe sind optional. Alle Wege führen zur gleichen Zeichenfläche. Projekt- und Ordnerverknüpfungen bleiben erhalten. Einträge lassen sich nach langem Drücken mit Bestätigung löschen.
 
 Kreuzt sich die Kontur, tippe auf **Stelle zeigen** und verschiebe einen Punkt am gelben Kreis. Prüfe offene Enden vor dem Verbinden. Tippe im Punktmodus auf A, **A–B messen** und B am selben Teil. Gib den waagerechten oder senkrechten Abstand in Pfeilrichtung ein. Nur B bewegt sich. Tippe auf **Messung beenden**.

@@ -240,6 +240,8 @@ Le impostazioni sono separate per contatori, schemi ai ferri, note e uncinetto. 
 <a id="pattern-drafting"></a>
 ## Redazione di modelli intelligenti
 
+La lunghezza del dorso da uomo CYC 2018 arriva ai fianchi. Misura a parte fino alla vita. Prima di cambiare taglia standard, controlla l’avviso perché i valori mancanti verranno cancellati. Per il manichino bambino inserisci l’altezza effettiva. Salvando il profilo si crea una nuova istantanea senza modificare i cartamodelli esistenti.
+
 Disegno → Aggancio usa la griglia visibile in cm e adatta il passo allo zoom. Bordi e centri di pezzi, immagini e schizzi, guide e linee centrali/torace/vita del modello base visibile sono destinazioni valide. I riferimenti bloccati restano utilizzabili; quelli nascosti sono esclusi. Punti arancioni e tratteggi mostrano l’allineamento; trascinare lontano lo libera. Testo al centro, Tips e richiami per posizione. Pennello, maniglie delle curve ed etichette restano liberi. I menu di persona, confronto, foglio e proprietà si ancorano alla riga scelta.
 
 Un dito o la penna usa lo strumento attivo; due dita spostano e ingrandiscono. Seleziona prima di trascinare; pressione lunga o pannello scelgono gli oggetti sovrapposti. Disegna → Geometria offre punti salvati, rette con due tocchi o trascinamento, polilinee, rettangoli e cerchi dal centro. Mantieni aperto, continua o chiudi esplicitamente un tracciato. Modifica → Nodi curva il punto medio con estremi fissi; le maniglie quadrate rifiniscono le curve. Pennello e gomma lavorano sugli schizzi. Un tratto diventa pezzo indipendente dopo anteprima e conferma, conservando l’originale. Collegare tracciati aperti crea una copia continua mantenendo originali e note. Le azioni continue si annullano.

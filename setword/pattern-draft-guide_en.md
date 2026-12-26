@@ -11,6 +11,8 @@ hide_page_title: true
 <a id="create"></a>
 ## Create
 
+The CYC 2018 men’s back length ends at the hip. Measure to the waist separately. Check the prompt before changing standard sizes, as missing measurements will be cleared. Enter the child’s actual height for a child mannequin. Saving a profile creates a new snapshot and leaves existing patterns unchanged.
+
 Pattern Design includes New Pattern, files, records, templates, presets, gauges and people. On Home, open Pattern Design → New Pattern and choose Free Draw, Body Block, Strategy or Template. Free Draw opens an empty grid immediately; a person, strategy and gauge are optional. Every starting method leads to the same editable canvas. Files retain project and folder links. Touch and hold a library record to delete it with confirmation.
 
 If the outline crosses itself, tap **Locate & fix** and move a node near the yellow ring. Check open ends before joining them. While editing nodes, tap A, choose **Measure A–B**, then tap B on the same piece. Set the horizontal or vertical distance in the direction shown. Only B moves. Tap **End measure** to finish.

@@ -11,6 +11,8 @@ hide_page_title: true
 <a id="create"></a>
 ## Creare
 
+La lunghezza del dorso da uomo CYC 2018 arriva ai fianchi. Misura a parte fino alla vita. Prima di cambiare taglia standard, controlla l’avviso perché i valori mancanti verranno cancellati. Per il manichino bambino inserisci l’altezza effettiva. Salvando il profilo si crea una nuova istantanea senza modificare i cartamodelli esistenti.
+
 Cartamodelli include creazione, file, registrazioni, modelli, preimpostazioni, campioni e persone. Dalla schermata iniziale apri Cartamodelli → Nuovo modello e scegli disegno libero, modello base, strategia o modello salvato. Il disegno libero apre subito una griglia vuota; persona e tensione si aggiungono in seguito. Tutti i percorsi arrivano alla stessa tela. Restano i collegamenti a lavori e cartelle. Tieni premuta una voce della libreria per eliminarla dopo conferma.
 
 Se il contorno si incrocia, tocca **Individua** e sposta un punto vicino al cerchio giallo. Controlla le estremità prima di unirle. In modalità nodi, tocca A, **Misura A–B** e poi B sullo stesso pezzo. Imposta la distanza orizzontale o verticale secondo le frecce. Si muove solo B. Tocca **Fine misura**.

@@ -11,6 +11,8 @@ hide_page_title: true
 <a id="create"></a>
 ## Crear
 
+La longitud de espalda masculina del CYC 2018 llega a la cadera. Mide hasta la cintura por separado. Revisa el aviso antes de cambiar de talla estándar, ya que se borrarán las medidas no incluidas. Para el maniquí infantil introduce la estatura real. Guardar el perfil crea una nueva instantánea y mantiene intactos los patrones existentes.
+
 Patrones incluye creación, archivos, registros, plantillas, ajustes, muestras y personas. En Inicio, abre Patrones → Nuevo patrón y elige dibujo libre, patrón base corporal, estrategia o plantilla. Dibujo libre abre una cuadrícula vacía sin exigir persona ni tensión. Todos los métodos llevan al mismo lienzo. Se mantienen vínculos con proyectos y carpetas. Mantén pulsado un registro para borrarlo tras confirmación.
 
 Si el contorno se cruza, pulsa **Localizar** y mueve un nodo cerca del círculo amarillo. Comprueba los extremos antes de unirlos. Al editar nodos, toca A, **Medir A–B** y B en la misma pieza. Ajusta la distancia horizontal o vertical según las flechas. Solo se mueve B. Pulsa **Terminar**.

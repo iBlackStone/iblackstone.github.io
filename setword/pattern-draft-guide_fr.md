@@ -11,6 +11,8 @@ hide_page_title: true
 <a id="create"></a>
 ## Créer
 
+La longueur du dos pour homme du CYC 2018 s’arrête aux hanches. Mesurez séparément jusqu’à la taille. Vérifiez le message avant de changer de taille standard, car les mesures absentes seront effacées. Pour un mannequin enfant, indiquez sa taille réelle. Enregistrer le profil crée un nouvel instantané et conserve les patrons existants.
+
 Patrons regroupe création, fichiers, historique, modèles, préréglages, échantillons et personnes. Depuis l’accueil, ouvrez Patrons → Nouveau patron et choisissez dessin libre, patron de base, stratégie ou modèle. Le dessin libre ouvre immédiatement une grille vide ; personne et tension peuvent être ajoutées plus tard. Tous les départs mènent au même canevas. Les liens aux ouvrages et dossiers sont conservés. Un appui long sur une entrée permet sa suppression après confirmation.
 
 Si le contour se croise, touchez **Localiser** et déplacez un point près du cercle jaune. Vérifiez les extrémités avant de les relier. En mode points, touchez A, **Mesurer A–B**, puis B sur la même pièce. Réglez la distance horizontale ou verticale selon les flèches. Seul B se déplace. Touchez **Terminer**.
