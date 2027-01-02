@@ -509,7 +509,7 @@ Puoi consultare gratuitamente i contenuti salvati. L’iscrizione offre esportaz
 - 1 progetto, 1 cartamodello, 1 nota di lavoro e 10 schede filato. 2 schemi ai ferri e 2 all’uncinetto. Griglia ai ferri fino a 16 × 16. Gli esempi iniziali non contano.
 - La versione gratuita consente di conservare un cartamodello alla volta. Le bozze vuote non contano. Per creare un secondo cartamodello occorre essere membri. Puoi ancora aprire, modificare, salvare ed eliminare quelli esistenti.
 - **Usa una funzione riservata.** Tocca la funzione per avviare la prova se disponibile o vedere le offerte. Se chiudi l’invito, tocca di nuovo la funzione per riaprirlo. Alcune operazioni riprendono automaticamente quando la prova o l’acquisto diventano attivi.
-- **Confronta i piani.** In “Iscrizione e acquisti” puoi confrontare le funzioni gratuite e quelle riservate. Il piano annuale viene addebitato una volta all’anno. Il costo mensile equivalente serve solo per il confronto. Puoi anche scegliere il piano mensile o acquistare l’accesso a vita in un’unica soluzione.
+- **Confronta i piani.** In “Iscrizione e acquisti” puoi consultare i vantaggi per i membri e scegliere un piano. Il piano annuale viene addebitato una volta all’anno. Il costo mensile equivalente serve solo per il confronto. Puoi anche scegliere il piano mensile o acquistare l’accesso a vita in un’unica soluzione.
 - **Rivedi la prova.** Torna nell’area di lavoro negli ultimi due giorni della prova e dopo la scadenza per vedere gli editor aperti su questo dispositivo durante la prova.
 
 Se cambi dispositivo o reinstalli l’app, apri “Iscrizione e acquisti” nelle impostazioni e tocca “Ripristina acquisti”.
@@ -548,6 +548,9 @@ L'azione è una funzione membro o la sua indennità gratuita è stata raggiunta.
 ### Come dovrei segnalare un problema?
 
 Apri Impostazioni → Feedback. Includi i passaggi, il risultato atteso, il risultato effettivo e uno screenshot per problemi visivi o di layout.
+
+Puoi lasciare un indirizzo email, un ID WeChat o un numero di telefono per le domande e gli aggiornamenti dello sviluppatore. Se il recapito è vuoto, appare un promemoria prima dell’invio; puoi anche scegliere “Invia senza contatto”.
+
 ## Cartelle per progetti e grafici
 
 Progetti, bozze di modelli, grafici di lavoro a maglia, grafici all'uncinetto e note di lavoro a maglia hanno ciascuno le proprie cartelle. Gli strumenti Pattern Draft, uncinetto e knitting-note mantengono una voce di gestione file dedicata come il modo consigliato per trovare, organizzare e gestire i contenuti; i record rimangono disponibili come elenco classico secondario. Collegando una risorsa esistente a un progetto o scegliendo il materiale esistente all'interno di un bancone, una nota di lavoro a maglia o una bozza di modello, si apre il selettore di file corrispondente. La modalità di selezione mantiene cartelle, ricerca e ordinamento, ma nasconde le azioni di spostamento, eliminazione e gestione delle cartelle.

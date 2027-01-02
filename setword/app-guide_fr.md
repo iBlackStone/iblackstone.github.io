@@ -434,7 +434,7 @@ La consultation des contenus enregistrés est gratuite. L’abonnement donne acc
 - 1 projet, 1 patron, 1 note de tricot et 10 fiches de fil. 2 grilles de tricot et 2 diagrammes de crochet. Tricot limité à 16 × 16. Les exemples de démarrage ne comptent pas.
 - La version gratuite permet de conserver un seul patron à la fois. Les brouillons vides ne comptent pas. Créer un deuxième patron nécessite une adhésion. Vous pouvez toujours ouvrir, modifier, enregistrer et supprimer vos patrons existants.
 - **Utiliser une fonction réservée.** Touchez la fonction pour commencer l’essai si vous y avez droit ou consulter les offres. Touchez-la à nouveau pour rouvrir l’invitation. Certaines actions reprennent dès l’activation de l’essai ou de l’achat.
-- **Comparer les offres.** « Abonnement et achats » présente les différences avec la version gratuite. Le forfait annuel est facturé une fois par an. Le montant mensuel équivalent sert uniquement à comparer les offres. Vous pouvez aussi choisir le forfait mensuel ou acheter l’accès à vie en une seule fois.
+- **Comparer les offres.** « Abonnement et achats » présente les avantages membres et les offres disponibles. Le forfait annuel est facturé une fois par an. Le montant mensuel équivalent sert uniquement à comparer les offres. Vous pouvez aussi choisir le forfait mensuel ou acheter l’accès à vie en une seule fois.
 - **Consulter le bilan.** Revenez dans l’espace de travail pendant les deux derniers jours de l’essai et après son expiration pour voir les éditeurs ouverts sur cet appareil durant l’essai.
 
 Après un changement d’appareil ou une réinstallation, ouvrez « Abonnement et achats » dans les réglages et touchez « Restaurer les achats ».
@@ -466,6 +466,9 @@ Il est installé une seule fois lors de la première vérification d’une bibli
 ### Comment signaler un problème ?
 
 Ouvrez Réglages → Avis. Indiquez les étapes, le résultat attendu et le résultat obtenu ; ajoutez une capture d’écran pour un problème d’affichage.
+
+Vous pouvez laisser une adresse e-mail, un identifiant WeChat ou un numéro de téléphone pour faciliter les questions et le suivi du développeur. Sans coordonnées, un rappel apparaît avant l’envoi ; vous pouvez aussi choisir « Envoyer sans contact ».
+
 ## Dossiers des projets et diagrammes
 
 Les projets, patrons, grilles de tricot, grilles de crochet et notes disposent chacun de leurs propres dossiers. Les outils Patron, Crochet et Notes conservent une entrée Gestion des fichiers comme accès recommandé pour rechercher, classer et gérer le contenu ; la liste classique reste disponible comme accès secondaire. L’association d’une ressource existante à un projet, ainsi que le choix d’un élément dans un compteur, une note ou un patron, utilisent le sélecteur correspondant. Le mode de sélection conserve les dossiers, la recherche et le tri, mais masque le déplacement, la suppression et la gestion des dossiers.

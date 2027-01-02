@@ -511,7 +511,7 @@ Puede consultar gratis los contenidos guardados. La membresía permite exportar 
 - 1 proyecto, 1 patrón, 1 nota de tejido y 10 registros de hilo. 2 gráficos de punto y 2 de ganchillo. Cuadrícula de punto de hasta 16 × 16. Los ejemplos iniciales no cuentan.
 - La versión gratuita permite conservar un patrón a la vez. Los borradores vacíos no cuentan. Para crear un segundo patrón se necesita una membresía. Puedes seguir abriendo, editando, guardando y eliminando los patrones existentes.
 - **Usar una función de pago.** Toque la función para iniciar la prueba si está disponible o consultar los planes. Si cierra el aviso, vuelva a tocar la función para verlo de nuevo. Algunas acciones se reanudan automáticamente al activarse la prueba o la compra.
-- **Comparar planes.** «Membresía y compras» muestra las diferencias con la versión gratuita. El plan anual se cobra una vez al año. El coste mensual equivalente solo sirve para comparar. También puede elegir el plan mensual o pagar una sola vez por el acceso de por vida.
+- **Comparar planes.** «Membresía y compras» muestra las ventajas de la membresía y los planes disponibles. El plan anual se cobra una vez al año. El coste mensual equivalente solo sirve para comparar. También puede elegir el plan mensual o pagar una sola vez por el acceso de por vida.
 - **Revisar la prueba.** Vuelva al espacio de trabajo durante los dos últimos días de la prueba y al finalizar para ver los editores que abrió en este dispositivo durante la prueba.
 
 Si cambia de dispositivo o reinstala la aplicación, abra «Membresía y compras» en los ajustes y toque «Restaurar compras».
@@ -550,6 +550,9 @@ La acción es una característica de miembro o se ha alcanzado su asignación gr
 ### ¿Cómo debo informar un problema?
 
 Abra Configuración → Comentarios. Incluya los pasos, el resultado esperado, el resultado real y una captura de pantalla para problemas visuales o de diseño.
+
+Puedes dejar un correo, un ID de WeChat o un teléfono para facilitar las preguntas y el seguimiento del desarrollador. Si no indicas un contacto, aparece un recordatorio antes de enviar; también puedes elegir «Enviar sin contacto».
+
 ## Carpetas para proyectos y gráficos.
 
 Los proyectos, los borradores de patrones, las tablas de tejido, las tablas de crochet y las notas de tejido tienen cada uno sus propias carpetas. Las herramientas de borrador de patrones, crochet y notas de tejido mantienen una entrada dedicada a la administración de archivos como la forma recomendada de buscar, organizar y administrar contenido; Los registros permanecen disponibles como una lista clásica secundaria. Al vincular un recurso existente a un proyecto, o elegir material existente dentro de un mostrador, nota de tejido o borrador de patrón, se abre el selector de archivos coincidentes. El modo de selección mantiene las carpetas, la búsqueda y la clasificación, pero oculta las acciones de mover, eliminar y administrar carpetas.

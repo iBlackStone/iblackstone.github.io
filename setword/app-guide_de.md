@@ -509,7 +509,7 @@ Gespeicherte Inhalte können Sie kostenlos ansehen. Mit einer Mitgliedschaft kö
 - 1 Projekt, 1 Schnittmuster, 1 Stricknotiz und 10 Garneinträge. Je 2 Strick- und Häkelschriften. Strickraster bis 16 × 16. Einstiegsbeispiele zählen nicht mit.
 - In der kostenlosen Version können Sie ein Schnittmuster aufbewahren. Leere Entwürfe zählen nicht. Für ein zweites Schnittmuster benötigen Sie eine Mitgliedschaft. Bestehende Schnittmuster können Sie weiterhin öffnen, bearbeiten, speichern und löschen.
 - **Mitgliederfunktion nutzen.** Tippen Sie auf eine gesperrte Funktion, um die Testphase zu starten, sofern verfügbar, oder die Tarife anzusehen. Sie können den Hinweis jederzeit durch erneutes Tippen öffnen. Manche Vorgänge werden nach Freischaltung der Testphase oder des Kaufs automatisch fortgesetzt.
-- **Tarife vergleichen.** Unter „Mitgliedschaft & Käufe“ sehen Sie die Unterschiede zur kostenlosen Version. Beim Jahrestarif zahlen Sie einmal im Jahr. Der umgerechnete Monatspreis dient nur zum Vergleich. Sie können auch monatlich zahlen oder den dauerhaften Zugang einmalig kaufen.
+- **Tarife vergleichen.** Unter „Mitgliedschaft & Käufe“ sehen Sie die Mitgliedsvorteile und verfügbaren Tarife. Beim Jahrestarif zahlen Sie einmal im Jahr. Der umgerechnete Monatspreis dient nur zum Vergleich. Sie können auch monatlich zahlen oder den dauerhaften Zugang einmalig kaufen.
 - **Rückblick ansehen.** In den letzten zwei Tagen der Testphase und nach ihrem Ende sehen Sie bei der Rückkehr zum Arbeitsbereich, welche Editoren Sie während der Testphase auf diesem Gerät geöffnet haben.
 
 Öffnen Sie nach Gerätewechsel oder Neuinstallation in den Einstellungen „Mitgliedschaft & Käufe“ und tippen Sie auf „Käufe wiederherstellen“.
@@ -548,6 +548,9 @@ Die Aktion ist eine Mitgliederfunktion oder ihr Freibetrag wurde erreicht. Vorha
 ### Wie soll ich ein Problem melden?
 
 Einstellungen öffnen → Feedback. Fügen Sie die Schritte, das erwartete Ergebnis, das tatsächliche Ergebnis und einen Screenshot für visuelle oder Layoutprobleme hinzu.
+
+Sie können eine E-Mail-Adresse, eine WeChat-ID oder eine Telefonnummer für Rückfragen und Informationen zum Fortschritt angeben. Ohne Kontaktdaten erscheint vor dem Senden ein Hinweis; Sie können auch „Ohne Kontakt senden“ wählen.
+
 ## Ordner für Projekte und Diagramme
 
 Projekte, Musterentwürfe, Strickdiagramme, Häkeldiagramme und Stricknotizen haben jeweils eigene Ordner. Die Werkzeuge Musterentwurf, Häkeln und Stricknotizen behalten einen speziellen Dateiverwaltungseintrag als empfohlene Möglichkeit, Inhalte zu finden, zu organisieren und zu verwalten; Aufzeichnungen sind weiterhin als sekundäre klassische Liste verfügbar. Wenn Sie eine vorhandene Ressource mit einem Projekt verknüpfen oder vorhandenes Material in einer Theke, einer Stricknotiz oder einem Musterentwurf auswählen, wird die passende Dateiauswahl geöffnet. Der Auswahlmodus speichert Ordner, suchen und sortieren, aber Bewegungen werden verschoben, gelöscht und Ordnerverwaltung ausgeblendet.

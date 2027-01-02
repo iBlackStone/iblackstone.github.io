@@ -507,7 +507,7 @@ You can browse existing content for free. Membership unlocks batch exports, comp
 - 1 project, 1 pattern, 1 knitting note and 10 yarn records. Up to 2 knitting charts and 2 crochet charts. Knitting grids up to 16 × 16. Starter samples don’t count.
 - The free plan includes one pattern at a time. Empty drafts don’t count. You need membership to create a second pattern. You can still open, edit, save and delete existing patterns.
 - **Use a member feature.** Tap a locked feature to start the trial if eligible or view plans. If you dismiss the offer, tap the feature again to reopen it. Some actions resume automatically once your trial or purchase takes effect.
-- **Compare plans.** Membership & Purchases compares free and member features. The annual plan is billed yearly. Its monthly equivalent is shown for comparison only. You can also pay monthly or buy lifetime access once.
+- **Compare plans.** Membership & Purchases shows membership benefits and available plans. The annual plan is billed yearly. Its monthly equivalent is shown for comparison only. You can also pay monthly or buy lifetime access once.
 - **Review your trial.** Return to the workspace during the last two days of your trial and after it ends to see which editors you opened on this device during the trial.
 
 After switching devices or reinstalling the app, open Membership & Purchases in Settings and tap Restore Purchases.
@@ -546,6 +546,9 @@ The action is a member feature or its free allowance has been reached. Existing 
 ### How should I report a problem?
 
 Open Settings → Feedback. Include the steps, expected result, actual result, and a screenshot for visual or layout issues.
+
+Consider leaving an email address, WeChat ID or phone number so the developer can ask follow-up questions and share progress. If contact details are blank, a reminder appears before submission; you can also choose “Submit without contact”.
+
 ## Folders for projects and charts
 
 Projects, Pattern Drafts, knitting charts, crochet charts, and knitting notes each have their own folders. Pattern Draft, crochet, and knitting-note tools keep a dedicated File Management entry as the recommended way to find, organize, and manage content; Records remains available as a secondary classic list. Linking an existing resource to a project, or choosing existing material inside a counter, knitting note, or Pattern Draft, opens the matching file selector. Selection mode keeps folders, search, and sorting, but hides move, delete, and folder-management actions.
